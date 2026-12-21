@@ -1,9 +1,12 @@
 // Проверяет данные в папке data/ и собирает site/data.js
 // Запуск: node tools/build.mjs        (только проверка: node tools/build.mjs --check)
-import {readFileSync,writeFileSync} from 'node:fs';
+import {readFileSync,writeFileSync,readdirSync} from 'node:fs';
 const root=new URL('..',import.meta.url);
 const read=f=>JSON.parse(readFileSync(new URL('data/'+f,root),'utf8'));
 const levels=read('levels.json'),skills=read('skills.json'),professions=read('professions.json'),countries=read('countries.json');
+
+const i18nDir=new URL('data/i18n/',root),ui=read('i18n/ui.json'),langs={};
+for(const f of readdirSync(i18nDir))if(/^[a-z]{2}\.json$/.test(f)&&f!=='ui.json')langs[f.slice(0,2)]=read('i18n/'+f);
 const errors=[],warns=[],ids=new Map(),MAXL=levels.length-1,ID=/^[A-Za-z][A-Za-z0-9_]*$/;
 const err=(where,msg)=>errors.push(`✗ ${where}: ${msg}`),warn=(where,msg)=>warns.push(`! ${where}: ${msg}`);
 for(const[kind,list]of[['навык',skills],['профессия',professions]])for(const x of list){
@@ -36,7 +39,9 @@ for(const s of skills)if(!used.has(s.id))warn(`навык "${s.id}"`,'ни к ч
 for(const c of countries){const w=`страна "${c.code}"`;if(!c.name||!c.currency||!(c.avgMonthly>0)||!(c.perEuro>0))err(w,'нужны name, currency, avgMonthly и perEuro');
   for(const k of Object.keys(c.payFactors||{}))if(ids.get(k)?.kind!=='профессия')err(w,`payFactors: неизвестная профессия "${k}"`);
   for(const[k,v]of Object.entries(c.salaries||{})){if(ids.get(k)?.kind!=='профессия')err(w,`salaries: неизвестная профессия "${k}"`);if(!(v>0))err(w,`salaries.${k}: нужна зарплата числом в месяц`)}}
+for(const[l,t]of Object.entries(langs)){const miss=[...skills.filter(x=>!t.skills?.[x.id]).map(x=>x.id),...professions.filter(x=>!t.professions?.[x.id]).map(x=>x.id)];if(miss.length)warn(`перевод ${l}`,`нет перевода для ${miss.length}: ${miss.slice(0,8).join(', ')}${miss.length>8?'…':''}`);
+ for(const id of [...Object.keys(t.skills||{}),...Object.keys(t.professions||{})])if(!ids.has(id))err(`перевод ${l}`,`лишний id "${id}", такого навыка или профессии нет`)}
 warns.forEach(m=>console.log(m));errors.forEach(m=>console.error(m));
 console.log(`\nНавыков: ${skills.length}, профессий: ${professions.length}, стран: ${countries.length}. Ошибок: ${errors.length}, предупреждений: ${warns.length}.`);
 if(errors.length)process.exit(1);
-if(!process.argv.includes('--check')){writeFileSync(new URL('site/data.js',root),'// Собрано из data/*.json командой node tools/build.mjs. Не редактируйте вручную.\nwindow.SKILL_DATA='+JSON.stringify({levels,skills,professions,countries})+';\n');console.log('Готово: site/data.js');}
+if(!process.argv.includes('--check')){writeFileSync(new URL('site/data.js',root),'// Собрано из data/*.json командой node tools/build.mjs. Не редактируйте вручную.\nwindow.SKILL_DATA='+JSON.stringify({levels,skills,professions,countries,i18n:{ui,langs}})+';\n');console.log('Готово: site/data.js');}

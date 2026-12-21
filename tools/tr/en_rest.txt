@@ -1,0 +1,329 @@
+P_em|Electromechanic
+P_devops|DevOps engineer
+P_neteng|Network engineer
+P_da|Data analyst
+P_nurse|Nurse
+P_doc|Family doctor (GP)
+P_pharm|Pharmacy technician
+P_welder|Welder
+P_electric|Electrician
+P_automech|Car mechanic
+P_cook|Cook
+P_design|Designer
+P_photo|Photographer
+P_video|Video editor
+P_sales|Sales manager
+P_mkt|Marketer
+P_law|Lawyer
+P_biz|Entrepreneur
+P_pilot|Pilot
+P_avtech|Aircraft technician
+P_fire|Firefighter
+P_police|Police officer
+P_mil|Soldier (basic service)
+P_operator|Alarm monitoring operator
+P_mason|Bricklayer
+P_arch|Architect
+P_foreman|Site foreman
+P_bio|Biologist
+P_chemlab|Lab chemist
+P_astro|Astronomer
+P_agro|Agronomist
+P_farmer|Farmer
+P_sailor|Sailor
+P_shipmech|Marine engineer
+P_captain|Ship captain
+P_psy|Psychologist
+P_journ|Journalist
+P_transl|Translator
+P_hair|Hairdresser
+P_plumb|Plumber
+P_vet|Veterinarian
+P_dent|Dentist
+P_bank|Bank specialist
+P_logist|Logistics specialist
+P_steward|Flight attendant
+P_train|Train driver
+P_tractor|Tractor driver
+P_social|Social worker
+P_econ|Economist
+P_game|Game designer
+P_master|Master electrician
+P_lead|Development team lead
+P_cto|Chief technology officer (CTO)
+P_chiefdoc|Chief physician
+P_kvs|Aircraft captain
+P_director|School principal
+P_secchief|Head of alarm monitoring
+P_chef|Head chef
+P_chiefeng|Chief engineer
+P_ciso|Head of information security (CISO)
+P_blogger|Video blogger
+P_esport|Esports player
+P_drone|Drone operator
+P_solar|Solar installer
+P_alp|Rope access technician
+P_3d|3D modeller and animator
+P_ai|AI engineer
+P_prompt|Prompt engineer
+P_robot|Robotics engineer
+P_store|Storekeeper
+P_forklift|Forklift driver
+P_customs|Customs broker
+P_eco|Ecologist
+P_coach|Fitness trainer
+P_jewel|Jeweller
+P_dog|Dog handler
+P_surg|Surgeon
+P_anest|Anaesthesiologist
+P_cardio|Cardiologist
+P_neuro|Neurologist
+P_ped|Paediatrician
+P_obgyn|Obstetrician-gynaecologist
+P_ophth|Ophthalmologist
+P_psychiatrist|Psychiatrist
+P_radio|Radiologist
+P_emerg|Emergency physician
+P_paramed|Paramedic
+P_qa|QA tester
+P_ux|UX designer
+P_dba|Database administrator
+P_massage|Massage therapist
+P_bar|Bartender
+P_pastry|Pastry chef
+P_stylist|Stylist
+P_bee|Beekeeper
+P_restor|Restorer
+P_sound|Studio sound engineer
+P_live|Live sound engineer
+P_sdesign|Sound designer
+P_voice|Voice-over artist
+P_cctv|CCTV installer
+P_lowv|Low-voltage systems engineer
+P_bus|Bus driver
+P_taxi|Taxi driver
+P_courier|Courier (on foot or bike)
+P_courierCar|Courier by car
+P_atc|Air traffic controller
+P_lep|Power line electrician
+P_boiler|Boiler operator
+P_nuke|Nuclear power plant engineer
+P_notary|Notary
+P_judge|Judge
+P_invest|Investigator
+P_kinder|Kindergarten teacher
+P_logoped|Speech therapist
+P_roof|Roofer
+P_tile|Tiler
+P_gas|Gas fitter
+P_mobile|Mobile developer
+P_onec|1C programmer
+P_docker|Dock worker
+P_seapilot|Marine pilot
+P_realtor|Real estate agent
+P_insur|Insurance agent
+P_aqa|Test automation engineer (AQA)
+P_seam|Seamstress
+P_tailor|Tailor
+P_carp|Carpenter
+P_furn|Furniture maker
+P_midwife|Midwife
+P_orderly|Hospital orderly
+P_medlab|Medical lab technician
+P_cnc|CNC machine operator
+P_repair|Device repair technician
+P_guard|Licensed security guard
+P_cit|Cash-in-transit guard
+P_rescuer|Rescuer
+P_guardShop|Supermarket security guard
+P_parking|Car park attendant
+P_laborer|General labourer
+P_carwash|Car washer
+P_promo|Promoter
+P_maid|Housekeeper
+P_hotelAdm|Hotel receptionist
+P_nanny|Nanny
+P_carer|Caregiver
+P_nails|Nail technician
+P_florist|Florist
+P_guide|Tour guide
+P_crane|Crane operator
+P_windows|Window installer
+P_geodesist|Surveyor
+P_meteo|Meteorologist
+P_landscape|Landscape designer
+P_hr|HR manager
+P_ba|Business analyst
+P_pm|Project manager
+P_product|Product manager
+P_audit|Auditor
+P_callc|Call centre operator
+P_barista|Barista
+P_baker|Baker
+P_somm|Sommelier
+P_cosmet|Cosmetologist
+P_makeup|Make-up artist
+P_tattoo|Tattoo artist
+P_interior|Interior designer
+P_librarian|Librarian
+P_copy|Copywriter
+P_seo|SEO specialist
+P_hvac|Air conditioning technician
+P_lift|Lift mechanic
+P_groom|Pet groomer
+P_signint|Sign language interpreter
+P_taxidisp|Taxi dispatcher
+P_butcher|Butcher
+P_fisher|Fisherman
+P_forester|Forester
+P_sportcoach|Sports coach
+P_counselor|Camp counsellor
+P_postman|Postal worker
+P_taster|Taster (tea, coffee)
+P_perfumer|Perfumer
+P_diverweld|Underwater welder
+P_gamekeeper|Gamekeeper
+P_lighthouse|Lighthouse keeper
+P_queenbreed|Queen bee breeder
+P_mattress|Mattress tester
+P_slidetester|Water slide tester
+P_entomologist|Forensic entomologist
+P_organtuner|Organ tuner
+P_stunt|Stunt performer
+P_prosecutor|Prosecutor
+P_advocate|Defence lawyer (advocate)
+P_detective|Detective
+P_customsOff|Customs officer
+P_border|Border guard
+P_civil|Civil servant
+P_deputy|Local council member
+P_diplomat|Diplomat
+P_forensic|Forensic expert
+P_clerk|Court clerk
+P_bailiff|Enforcement officer
+P_fireInsp|Fire inspector
+P_formed|Forensic pathologist
+P_epid|Epidemiologist
+P_corrections|Corrections officer
+P_depAssist|Assistant to a member of parliament
+P_mp|Member of parliament
+P_mayor|Mayor
+P_minister|Minister
+P_press|Government press secretary
+P_legalDrafter|Legislative drafter
+P_taxInsp|Tax inspector
+P_cnap|Public service centre administrator
+P_election|Election commission member
+P_stateAudit|State auditor
+P_socInsp|Social inspector
+P_ombud|Ombudsman's office officer
+P_referee|Sports referee
+P_actor|Actor
+P_musician|Musician
+P_artist|Artist
+P_animator2d|2D animator
+P_partyAnim|Party entertainer
+P_geneticist|Geneticist
+P_embedded|Embedded software developer
+P_winemaker|Winemaker
+P_ispolkom|City council executive officer
+P_archivist|State archivist
+P_migr|Migration officer
+P_employment|Employment service specialist
+P_registrar|Property registrar
+P_laborInsp|Labour safety inspector
+P_sanDoc|Public health doctor
+P_treasury|Treasury officer
+P_patrol|Patrol officer
+P_district|Community police officer
+P_juvenile|Juvenile police officer
+P_policeDog|Police dog handler
+P_eod|Bomb disposal technician
+P_swat|Special forces operator
+P_onco|Oncologist
+P_derm|Dermatologist
+P_endo|Endocrinologist
+P_uro|Urologist
+P_ent|ENT doctor
+P_trauma|Orthopaedic trauma surgeon
+P_dentSurg|Oral surgeon
+P_ortho|Orthodontist
+P_physio|Physiotherapist
+P_diet|Dietitian
+P_clinPsy|Clinical psychologist
+P_provizor|Pharmacist (pharmacy manager)
+P_rifleman|Rifleman
+P_tanker|Tank crewman
+P_artillery|Artilleryman
+P_combatMedic|Combat medic
+P_signaler|Military signaller
+P_milDrone|Military drone operator
+P_officer|Officer
+P_commander|Unit commander
+P_filmDir|Film director
+P_dop|Cinematographer
+P_producer|Producer
+P_radioHost|Radio host
+P_geologist|Geologist
+P_archaeologist|Archaeologist
+P_oceanologist|Oceanographer
+P_sec|Cybersecurity specialist
+P_hack|Ethical hacker (pentester)
+P_ds|Data scientist
+P_acc|Accountant
+P_chacc|Chief accountant
+P_truck|Long-haul truck driver
+P_eng|Design engineer
+P_load|Loader
+P_rigger|Rigger
+P_clean|Street sweeper
+P_cleaner|Cleaner
+P_cashier|Shop assistant and cashier
+P_waiter|Waiter
+P_teach|Teacher
+P_lect|University lecturer
+P_prof|University professor
+P_asu|Industrial automation engineer
+P_sys|System administrator
+P_dev|Programmer
+P_eln|Electronics engineer
+P_chem|Process engineer
+P_cosmo|Astronaut
+#levels
+0|Grade 9
+1|High school: grades 10–11
+2|Vocational school, courses, permits
+3|College
+4|University
+5|Master's, residency, specialisation
+6|Doctorate and top qualification
+#countries
+UA|Ukraine
+PL|Poland
+CZ|Czechia
+DE|Germany
+LU|Luxembourg
+DK|Denmark
+IE|Ireland
+BE|Belgium
+AT|Austria
+FI|Finland
+SE|Sweden
+FR|France
+SI|Slovenia
+ES|Spain
+MT|Malta
+IT|Italy
+LT|Lithuania
+CY|Cyprus
+EE|Estonia
+HR|Croatia
+PT|Portugal
+LV|Latvia
+SK|Slovakia
+RO|Romania
+HU|Hungary
+GR|Greece
+BG|Bulgaria
+US|United States|CA=California,MA=Massachusetts,WA=Washington,NY=New York,TX=Texas,FL=Florida,MS=Mississippi
+CA|Canada|ON=Ontario,AB=Alberta,BC=British Columbia,QC=Quebec

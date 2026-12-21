@@ -1,0 +1,404 @@
+math9|Mathematics (grade 9)|Fractions, equations, functions, geometry, Pythagorean theorem
+phys9|Physics (grade 9)|Mechanics, electricity, Ohm's law, pressure, heat
+chem9|Chemistry (grade 9)|Periodic table, reactions, acids and bases
+eng|English A2|Basic grammar, 1000 words, simple conversations
+fit|Sport and health|Regular exercise, sleep, nutrition, endurance
+math11|Algebra and calculus|Trigonometry, logarithms, derivatives, integrals
+phys11|Physics (grade 11)|Electromagnetism, optics, oscillations, atomic physics
+chem11|Chemistry (grade 11)|Organic chemistry, solutions, stoichiometry
+draw|Technical drawing|ISO drawings, projections, sections, tolerances
+elbase|Electrical basics|DC and AC circuits, power, schematics
+engB|English B1+|Reading documentation freely, correspondence, interviews
+elmach|Electric machines|Motors, generators, transformers and their repair
+safe|Electrical safety|Safety clearance levels, grounding, live work
+electr|Electronics|Transistors, chips, soldering, oscilloscope, Arduino
+prog|Programming|Python or C#, algorithms, Git, data structures
+hmath|Higher mathematics|Calculus, linear algebra, differential equations
+med|Medical check, stamina|Medical exam, physical fitness, g-forces
+plc|Automation and PLC|Siemens/Schneider PLCs, sensors, SCADA, relay logic
+net|Networks and servers|TCP/IP, DNS, DHCP, VLAN, Windows Server, MikroTik
+mech|Theoretical mechanics|Statics, dynamics, strength of materials
+chemE|Chemical engineering|Reactors, processes and equipment, quality control
+aero|Aerodynamics|Lift, drag, flight stability
+space|Spacecraft systems|Orbits, life support, communications, spacecraft engines
+pilot|Flight training|Flight school, flight hours, navigation, radio
+pc|Basic computer skills|Office, email, files, online safety
+comm|Communication and teamwork|Negotiation, teamwork, conflict resolution
+labor|Workplace safety|Safety briefings, PPE, site safety rules
+drive|Driving licence B|Driving school, traffic rules, exam
+econ|Economics basics|Supply and demand, cost, budgeting
+acc|Accounting|Bookkeeping entries, balance sheet, primary documents, 1C/BAS or SAP
+tax|Taxes and law|Tax code, reporting, labour law
+manage|People management|Planning, delegation, motivation, feedback
+driveCE|Driving licence C+E|Category C, then E, exams, trailer practice
+tacho|Tachograph, EU rules, Code 95|Tachograph, driving and rest hours, Code 95, CMR
+cad|CAD|AutoCAD, SolidWorks or KOMPAS, 3D models
+pedag|Pedagogy|Developmental psychology, teaching methods, lesson plans
+pract|Teaching practice|Lessons under a mentor, homeroom duties
+research|Research work|Methodology, experiments, papers, academic English
+phd|Dissertation (PhD)|3–4 years of doctoral study, own research, defence
+linux|Linux and command line|Bash, permissions, systemd, packages, SSH
+sql|Databases and SQL|SELECT, JOIN, indexes, PostgreSQL
+secbase|Information security basics|Threats, encryption, firewalls, logs, ISO 27001
+pentest|Ethical hacking (pentest)|Kali, Nmap, Burp, OWASP Top 10, CTF
+stats|Statistics and probability|Distributions, hypotheses, regression, A/B tests
+ml|Machine learning|Pandas, scikit-learn, neural networks, PyTorch
+cloud|Cloud and containers|Docker, Kubernetes, AWS/Azure, CI/CD
+route|Routing (CCNA level)|OSPF, BGP, switching, CCNA course
+bi|Data visualisation (BI)|Power BI or Tableau, dashboards, Excel pivots
+bio9|Biology (grade 9)|Cells, the human body, plants, animals
+art|Drawing and composition|Pencil, perspective, colour, composition
+bio11|Biology (grade 11)|Genetics, evolution, ecology, biochemistry
+anat|Anatomy and physiology|Body structure, organs, physiology of systems
+nursing|Nursing|Patient care, injections, IV drips, medical records
+medfac|Medical university|6 years: internal medicine, surgery, paediatrics, licensing exam
+intern|Internship|1–3 years of hospital work in the specialty
+pharma|Pharmacology|Drugs, dosages, interactions
+weld|Welding|MMA, MIG/MAG, TIG, reading weld drawings
+autodev|Car design and systems|Engine, transmission, suspension, brakes
+diag|Car diagnostics|OBD scanner, car electrics, troubleshooting
+cook|Culinary skills|Knife skills, sauces, hot kitchen, baking
+haccp|Food safety (HACCP)|Food storage, hygiene, critical control points
+graphic|Graphic design|Figma, Photoshop, Illustrator, typography, logos
+photo|Photography|Exposure, light, lenses, genres
+photoed|Photo editing|Lightroom, retouching, colour correction
+vedit|Video editing|Premiere or DaVinci, editing, sound, colour
+sales|Sales and negotiation|Scripts, handling objections, CRM
+mkt|Marketing|Target audience, positioning, 4P
+digital|Digital marketing|Targeted ads, SEO, search ads, analytics
+lawbase|Law basics|Constitution, civil and labour law
+lawfac|Law school|4–6 years: codes, case law, bar exam
+aviaeng|Aircraft and engines|Aircraft structure, engines, avionics
+part66|EASA Part-66 licence|EASA modules, exams, maintenance experience
+atpl|EASA pilot licence|PPL, then CPL and ATPL, 1500 flight hours
+firstaid|First aid|CPR, bleeding, burns
+fireTech|Fire and rescue training|Firefighting, rescue, breathing apparatus
+police|Police academy|Law, tactics, firearms and physical training
+milTrain|Military training|Basic combined-arms training, tactics, battlefield medicine
+alarm|Security alarm systems|Ajax, Hikvision, Tiras, sensors, installation and setup
+ops|Alarm monitoring and response|Receiving alarms, working with response teams, procedures, logs
+masonry|Bricklaying|Bricks, blocks, mortar, level and plumb line
+build|Construction technology|Foundations, estimates, building codes, site supervision
+archFac|Architecture school|Building design, history of architecture, ArchiCAD/Revit
+lab|Laboratory practice|Titration, spectrometers, test reports
+biofac|Biology faculty|Microbiology, genetics, field research
+astro|Astrophysics|Stars, galaxies, telescopes, data processing
+agro|Agronomy|Soils, fertilisers, crop rotation, plant protection
+farm|Crop and livestock farming|Sowing, animal care, machinery, the seasonal cycle
+lit|Literature and native language|Literacy, style, reading classics, essays
+hist|History and society|National and world history, society, politics
+swim|Swimming and water survival|Swimming, life-saving equipment, survival
+stcw|STCW maritime training|Basic safety, fire on board, medical care
+navig|Ship navigation|Charts, ECDIS, radar, COLREGs, meteorology
+shipEng|Marine engines|Diesels, pumps, the ship's power plant
+seaExp|Sea service time|Time at sea needed to upgrade your certificate
+psyFac|Psychology faculty|4–6 years: general, clinical, developmental psychology
+psyPract|Practice and supervision|Working with clients under supervision, personal therapy
+writing|Journalism and editing|Genres, interviews, fact-checking, editing
+lang2|Second foreign language|German, Polish or Spanish to B1
+transl|Translation theory|Interpreting and written translation, CAT tools
+hair|Hairdressing|Haircuts, colouring, styling, working with clients
+plumb|Plumbing and piping|Pipes, heating, water supply, soldering, PP welding
+vetfac|Veterinary faculty|5–6 years: animal anatomy, surgery, diseases
+dentfac|Dentistry faculty|5 years: dental treatment, surgery, prosthetics
+finance|Finance and banking|Loans, deposits, risks, financial reporting
+logist|Logistics and supply chains|Warehousing, routes, customs, ERP systems
+publish|Publications and grants|Journal papers, grants, conferences
+rail|Railway operations|Locomotives, signalling, traffic rules
+tractor|Tractor licence|Tractor licence, farm machinery maintenance
+social|Social work|Social law, helping families, case management
+gamedes|Game design|Unity or Unreal, mechanics, balance, level design
+smm|Social media and audience|Platform algorithms, content plan, analytics
+speech|Speaking and on-camera work|Diction, storytelling, confidence on camera
+gaming|Gaming experience and reflexes|Thousands of hours in the game, reaction time, reviewing your mistakes
+esTeam|Team tactics in games|Roles, communication, strategy, scheduled practice
+droneLic|Drone pilot certificate|EASA A1/A3 and A2 certificate, flight rules
+droneTech|Building and repairing drones|Soldering, flight controllers, FPV, repair
+solar|Solar plants and inverters|Panels, inverters, LiFePO4 batteries, installation and sizing
+rope|Work-at-height clearance|Climbing gear, belaying, height work permit
+model3d|3D modelling|Blender or Maya, topology, UV, textures
+anim|Animation|Rigging, keyframes, timing, motion capture
+dl|Deep learning and LLMs|Transformers, PyTorch, fine-tuning, RAG
+prompt|Prompt engineering|Prompt structure, examples, evaluating answers, agents
+robot|Robotics|ROS, kinematics, sensors, actuators, microcontrollers
+wms|Warehouse management|Receiving, stocktaking, WMS systems, scanners
+forklift|Forklift licence|Forklift design, safety, licence exam
+customs|Customs procedures|HS codes, declarations, Incoterms, customs clearance
+ecology|Ecology and conservation|Monitoring, regulations, impact assessment, waste
+coach|Training methods|Exercise physiology, training programmes, nutrition
+jewel|Jewellery making|Metals, soldering, casting, stone setting
+cyn|Dog handling|Dog behaviour, obedience training, service dogs
+famMed|Family medicine|Common illnesses, prevention, patients of all ages
+surg|Residency: surgery|Operations, anatomy, assisting, on-call shifts
+anest|Residency: anaesthesiology|Anaesthesia, resuscitation, intensive care
+cardio|Residency: cardiology|ECG, heart ultrasound, hypertension, arrhythmias
+neuro|Residency: neurology|Nervous system, strokes, epilepsy, MRI
+ped|Residency: paediatrics|Child development, childhood diseases, vaccinations
+obgyn|Residency: obstetrics and gynaecology|Pregnancy, childbirth, women's health, ultrasound
+ophth|Residency: ophthalmology|Vision, lenses, eye microsurgery
+psychiatry|Residency: psychiatry|Mental disorders, medication, psychotherapy
+radio|Residency: radiology|X-ray, CT, MRI, ultrasound, reading scans
+emerg|Residency: emergency medicine|Emergency department, trauma, triage
+paramed|Paramedic training|Emergency care, call-outs, transport, ECG, IV drips
+qa|Software testing|What testing is, test types, bug reports, Postman
+ux|UX research and prototypes|User interviews, journey maps, Figma prototypes, usability tests
+dbadmin|Database administration|Backups, replication, permissions, PostgreSQL and MS SQL tuning
+massage|Massage and muscle anatomy|Classic and sports massage, contraindications
+bar|Bartending|Cocktails, coffee, drinks, service behind the bar
+pastry|Pastry making|Dough, creams, chocolate, cake decoration
+style|Style and image|Colour types, wardrobe, trends, working with clients
+bee|Beekeeping|Hives, queens, bee diseases, harvesting and selling honey
+restor|Restoration|Materials, conservation, art history
+music|Music theory and ear training|Notation, rhythm, harmony, ear training
+acoust|Acoustics|Sound waves, reflections, room acoustics, soundproofing
+sound|Recording and DAW|Pro Tools, Cubase, Reaper or Ableton, microphones, multitrack recording
+mix|Mixing|EQ, compression, reverbs, panning, balance
+master|Mastering|Loudness, limiters, LUFS, preparing tracks for streaming
+live|Live sound|Mixing desks, monitors, patching, concert soundchecks
+post|Sound for film and games|Voice-over, foley, sound design, Wwise and FMOD
+media|Media practice and portfolio|Newsroom internship, publications, your own portfolio
+voice|Diction and voice-over|Voice training, breathing, microphone technique
+cctv|CCTV installation|IP cameras, NVR, PoE, Hikvision and Dahua, crimping twisted pair
+lowv|Low-voltage systems|Structured cabling, access control, fire alarms, design
+driveD|Driving licence D|Buses, passenger transport, Code 95
+taxi|City and passengers|City navigation, taxi apps, service
+atc|Air traffic control|ICAO phraseology, radar, separation, simulators
+lep|Power line work|High-voltage lines, tower installation, electrical safety permits
+boiler|Boiler plants|Boilers, gas equipment, water treatment, permits
+nuke|Nuclear power engineering|Reactors, radiation safety, thermal engineering
+notary|Notarial practice|Transactions, inheritance, powers of attorney, registries, traineeship
+judgeTr|Judicial qualification exam|Legal experience, exams, school for judges
+invest|Criminalistics and investigation|Criminal procedure, interviews, forensic tests, evidence
+preschool|Preschool education|Child development up to age 6, play, daily routine
+speechth|Speech therapy|Sound production, articulation, speech correction
+roof|Roofing|Metal tiles, soft roofing, waterproofing, work at height
+tile|Tiling|Surface preparation, layout, grouting, large-format tiles
+gas|Gas equipment|Gas pipes, boilers, water heaters, gas service permit
+mobile|Mobile development|Kotlin, Swift or Flutter, publishing to App Store and Google Play
+onec|1C/BAS programming|1C language, configurations, reports, data exchange
+port|Port machinery|Gantry cranes, reach stackers, container loading
+pilotSea|Marine pilot training|Local fairways, piloting ships, exams
+realty|Real estate and deals|Valuation, contracts, document checks, listing properties
+insur|Insurance|Types of insurance, risk assessment, issuing policies
+rigging|Rigging and slinging|Slinging, crane signals, rigger certificate
+loadTech|Loading and securing cargo|Pallet jacks and trolleys, securing loads in trucks, damage records
+dogTrain|Obedience and protection course|General obedience course, protection work
+dogPract|Dog handler practice and certification|Working with different breeds, kennel club exams
+llmBasics|How language models work|Tokens, context, temperature, limits and hallucinations
+evals|Quality evaluation and agents|Test sets, auto-evaluation, APIs, tool-using agents
+massCourse|Certified massage course|2–6 month course: therapeutic and sports massage, certificate
+massPract|Practice and your own clients|100+ hours of practice, hygiene, booking clients
+journFac|Journalism school|Genres, interviews, editing copy, working with sources
+mediaLaw|Media law and ethics|Copyright, defamation, protecting sources
+netBasic|Networking for cameras|IP address, subnet mask, PoE, router, port forwarding
+cctvSoft|Recorder and software setup|Hik-Connect, iVMS, remote access, archive and detection
+beeCourse|Beekeeping courses|Bee breeds, equipment, spring and autumn work
+apiary|Your own apiary: season and sales|Overwintering, swarming, veterinary records, selling honey
+agroTech|Farm machinery|Tractor, attachments, machinery maintenance
+farmBiz|Farm business and grants|Registering a farm, subsidies, accounting, selling the harvest
+incoterms|Foreign trade and Incoterms|Delivery terms, invoices, cargo insurance
+logSoft|Logistics software|1C, SAP or TMS, Excel, route planning
+autoElec|Car electrics|Wiring, sensors, ECU, multimeter and oscilloscope
+autoTools|Workshop practice at a garage|Lift, tools, replacing parts, 6–12 months of practice
+opsSoft|Alarm monitoring software|Site cards, alarm logs, contact with response teams
+stress|Working to procedures under stress|Call scripts, alarm priorities, shift work
+railSafe|Railway rules and signalling|Technical operation rules, signals, procedures
+railPract|Assistant driver: experience|1–2 years as an assistant, driving licence exams
+esStudy|Game review and analytics|Reviewing replays, statistics, the meta, working with a coach
+esComp|Tournaments and ranking|Ranked ladder, online leagues, a team, a contract
+testDesign|Test design and bug tracking|Equivalence classes, boundary values, checklists, Jira
+autoTest|Test automation|Python or Java, pytest, Selenium or Playwright, CI
+color|Colour grading|DaVinci Resolve, LUTs, white balance, the look
+motion|Motion graphics|After Effects, titles, logo animation
+inventory|Stocktaking and accountability|Reports, shortages, waybills, financial responsibility
+gem|Gemmology|Identifying stones, cutting, certificates
+jewelPract|Workshop practice|Repairs, polishing, setting, working with clients
+boilerCert|Boiler operator certificate|Exam and permit for gas boilers, shift log
+roofTypes|Pitched and flat roofs|Rafters, membranes, gutters, insulation
+icao4|ICAO English, level 4+|Aviation phraseology, ICAO exam
+atcSchool|ATC training centre and on-the-job training|Simulator, position training, controller licence
+sew|Sewing and cutting|Sewing machine, overlocker, patterns, fitting
+tailor|Garment construction|Drafting patterns, made-to-measure tailoring, fittings
+wood|Carpentry and joinery|Wood, machines, joints, finishing
+furn|Furniture making|Chipboard, cutting, fittings, assembling cabinet furniture
+midwife|Midwifery|Pregnancy care, childbirth, newborn care
+medlab|Clinical laboratory diagnostics|Blood and urine tests, microscopy, analysers
+cnc|CNC programming|G-code, CAM software, setup, measuring tools
+repair|Phone and computer repair|Soldering, replacing screens and batteries, diagnostics, installing an OS
+guardLic|Security guard licence and training|Legal basics, special equipment, physical training, security company course
+cit|Cash-in-transit and firearms|Firearms permit, routes, rules for transporting valuables
+rescue|Emergency rescue training|Clearing rubble, water and height rescue, rescue service equipment
+care|Caring for the elderly and sick|Hygiene, feeding, moving bedridden patients, monitoring wellbeing
+hotel|Hotel service|Bookings, hotel software, check-in, handling complaints
+nails|Manicure and pedicure|Machine manicure, gel polish, sterilising tools
+flora|Floristry|Bouquets and arrangements, flower care, purchasing
+guide|Tour guiding|Routes, city history, presentation, guide licence
+crane|Crane operation|Tower and mobile cranes, crane operator licence, signals
+windows|Window and door installation|Measuring, foam, reveals, sills, installation standards
+geo|Surveying|Total station, GPS receivers, topographic surveys, setting out
+meteo|Meteorology|The atmosphere, synoptic charts, forecast models
+landscape|Landscape design|Site planning, plant selection, irrigation, visualisation
+elInstall|Electrical installation|Wiring, panels, breakers, RCDs, wiring regulations
+salesPract|CRM and the sales funnel|CRM systems, funnel, cold calls, sales targets
+hr|Recruitment and HR|Sourcing candidates, interviews, labour law, onboarding
+ba|Business analysis|Requirements gathering, BPMN and UML, working with clients
+pm|Project management|Scrum, Kanban, Jira, deadlines, budget and risks
+product|Product management|User research, metrics, prioritisation, roadmap
+audit|Audit and IFRS|Reviewing financial statements, IFRS and audit standards, ACCA
+coffee|Barista course|Espresso, milk, latte art, coffee machine care
+bake|Bread baking|Dough, sourdough, ovens, recipe cards
+wine|Wine and tasting|Regions and grapes, tasting, food pairing, WSET courses
+cosmet|Cosmetology|Skin care, facials, peels, device treatments
+makeup|Make-up artistry|Skin types, make-up techniques, cosmetics, make-up for shoots
+tattoo|Tattoo artistry|Sketches, tattoo machines, sterility, healing
+interior|Interior design|Floor plans, lighting, materials, 3D visualisation
+library|Library science|Cataloguing, collections, working with readers, e-databases
+copy|Copywriting|Sales copy, brand voice, headlines, editing
+seo|SEO|Keywords, technical SEO, links, analytics
+hvac|Air conditioning and refrigeration|Refrigerants, split-system installation, recharging, diagnostics
+lift|Lift equipment|How lifts work, maintenance, emergency evacuation, permits
+groom|Pet grooming|Breed cuts, tools, bathing, animal behaviour
+sign|Sign language|Sign language, fingerspelling, interpreting practice
+butcher|Meat cutting|Breaking down carcasses, meat cuts, knives, sanitation
+fish|Fishing|Gear and nets, small boats, fishing rules
+forest|Forestry|Tree planting, forest protection, fire safety, inventory
+sportCoach|Coaching methods|Technique of your sport, working with children, competitions
+taste|Sensory analysis and tasting|Taste and smell training, grading standards, protocols
+perfume|Perfumery|Thousands of scents, fragrance chemistry, composition, perfumery school
+dive|Diving training|Equipment, decompression, underwater work, diver licence
+uwWeld|Underwater welding|Wet welding and cutting, inspecting welds underwater
+hunt|Game management|Wildlife counts, protecting hunting grounds, firearms, anti-poaching
+lighthouse|Lighthouse maintenance|Lights and radio beacons, off-grid power, weather observations
+queen|Queen bee rearing|Selection, grafting larvae, mating nucs
+slideTest|Ride testing|Checking slides, safety standards, reports
+forensicEnt|Forensic entomology|Insect life cycles, crime scene work, expert reports
+organ|Organ tuning|Pipes and stops, organ mechanics, restoration
+stunt|Stunt training|Falls, staged fights, stunt driving, pyrotechnics
+prosec|Prosecutor training|Criminal procedure, prosecuting cases, overseeing investigations
+advocacy|Bar exam and traineeship|Exam, traineeship with an advocate, court defence, ethics
+operative|Criminal investigation work|Manhunts, informants, surveillance, lawful conduct
+customsOff|Customs service|Inspections, tariffs, fighting smuggling, civil service oath
+border|Border guard training|Passport control, guarding the border, documents, service dogs
+civil|Public administration|Civil service law, document flow, budget, exam
+diplo|International relations|International law, protocol, negotiation, languages
+forensic|Forensic examination|Traces, ballistics, handwriting, expert reports
+court|Court procedure|Hearing records, procedural deadlines, court systems
+enforce|Enforcement proceedings|Debt recovery, seizing property, working with debtors
+fireInsp|Fire safety inspection|Fire safety codes, site inspections, orders
+forMed|Forensic medicine|Autopsies, injury examination, reports for court
+epid|Epidemiology|Disease outbreaks, sanitary control, vaccination, statistics
+legis|Lawmaking|Drafting bills, committee work, parliamentary procedure
+municip|Municipal management|Local budget, utilities, community development strategy
+publicPolicy|Public policy|Sector reforms, inter-agency work, public accountability
+pr|PR and public relations|Press releases, briefings, crisis communication
+adminServ|Administrative services|Passports, registration, certificates, public registers
+humRights|Human rights|European Convention, citizens' complaints, monitoring violations
+referee|Sports refereeing|Rules of the sport, referee grade, officiating at competitions
+acting|Acting|Stage speech, movement, working on a role, drama school
+instrument|Playing an instrument|Technique, repertoire, solfège, daily practice
+painting|Painting and academic drawing|Oil, watercolour, composition, art school or academy
+anim2d|2D animation|Storyboards, frame-by-frame animation, Toon Boom or Adobe Animate
+genetics|Genetics and bioinformatics|DNA, sequencing, Python for biological data, CRISPR
+mcu|Microcontrollers and embedded systems|C language, STM32 and ESP32, UART, SPI, I2C, RTOS
+vine|Viticulture and winemaking|Grape varieties, fermentation, ageing, lab control
+archive|Archive management|Storing documents, inventories, digitisation, access rules
+migration|Migration law|Passports, residence permits, document checks
+realtyReg|Property registration|Register of rights, document checks, processing transactions
+laborInsp|Labour safety inspection|Company inspections, accident investigations, orders
+treasury|Treasury services|Budget execution, government payments, reporting
+districtWork|Community policing|Meeting residents, crime prevention, handling complaints
+juvenile|Work with minors|Juvenile law, prevention, working with schools and families
+policeDog|Police dog handling|Detecting drugs and explosives, apprehension, keeping service dogs
+eod|Explosive ordnance disposal|Types of munitions, demining, protective gear, robots
+swat|Special forces training|Assault tactics, firearms training, hostage rescue
+onco|Residency: oncology|Tumours, chemotherapy, radiotherapy, caring for seriously ill patients
+derm|Residency: dermatology|Skin diseases, dermatoscopy, allergies, venereology
+endo|Residency: endocrinology|Diabetes, thyroid, hormones
+uro|Residency: urology|Kidneys, urinary tract, endoscopic surgery
+ent|Residency: otolaryngology|Ear, nose, throat, hearing, endoscopy
+trauma|Residency: trauma and orthopaedics|Fractures, joints, osteosynthesis, joint replacement
+dentSurg|Residency: oral surgery|Tooth extraction, implants, oral surgery
+ortho|Residency: orthodontics|Bite, braces, aligners, treatment planning
+physio|Physical therapy and rehabilitation|Exercise therapy, rehab after injuries and strokes, manual techniques
+diet|Nutrition and dietetics|Metabolism, diets for illnesses, clinical guidelines
+clinPsy|Clinical psychology|Psychological assessment, helping hospital patients, tests
+provizor|Pharmacy faculty: pharmacist|Compounding, drug quality control, running a pharmacy
+infantry|Infantry specialisation|Unit tactics, field training, serving in a squad
+tankCrew|Armoured vehicle crew training|Vehicle systems, driving, working as a crew
+artillery|Artillery training|Topography, calculations, working in a gun crew
+milMed|Tactical medicine|Care under fire, evacuating the wounded, stabilisation
+signal|Military communications|Radios, secure communications, setting up comms nodes
+milDrone|Military drone operator|FPV and reconnaissance drones, aerial reconnaissance, teamwork
+officerSchool|Military academy|Command, tactics, military history, leadership
+command|Command and staff training|Planning, staff work, commanding large units
+directing|Film directing|Script, working with actors, storyboards, film school
+camera|Cinematography|Camera, lighting, framing, camera movement
+produce|Producing|Project budget, raising funds, the team, rights and distribution
+radioHost|Radio broadcasting|Hosting on air, improvisation, using the desk, interviews
+geology|Geology|Minerals, fieldwork, mineral exploration, geophysics
+archaeo|Archaeology|Excavations, dating, field expeditions, museum work
+ocean|Oceanography|Currents, marine biology, expeditions, data processing
+weldCert|Welder certification|Exam, test welds, grade, ISO 9606 certificate
+weldPract|Practice in production|6–12 months as an assistant: steel structures, pipes
+cookSchool|Culinary college or cook courses|Cooking technology, recipe cards, cook grades
+kitchenPract|Working in a restaurant kitchen|Prep, the pass, speed, training under a sous-chef
+designPortf|Portfolio and branding|Brand identity, layouts for print and web, 10–15 pieces
+designTools|Layout and prepress|InDesign, colour profiles, prepress
+photoLight|Studio lighting|Strobes, lighting setups, portraits
+photoBiz|Portfolio and working with clients|Commissioned shoots, contracts, pricing
+salesNeg|B2B negotiation and key accounts|Tenders, commercial proposals, long sales cycles
+fireAcad|Emergency service training centre|Rescue equipment, standards
+fireDuty|Shifts at a fire station|Traineeship, call-outs with a mentor
+policeIntern|Patrol traineeship|Working in a pair with a mentor, basic service skills
+masonPract|Construction site practice|Laying walls and partitions, reinforcement, grade
+hairCourse|Hairdressing courses|Basic cuts, styling, certificate
+colorist|Hair colouring|Mixing dyes, complex colouring
+plumbPract|Installation practice|Pipework, water heaters, drainage, working with clients
+socPract|Social services practice|Family visits, paperwork, working with other services
+alpCert|Rope access certification|Levels 1–3 (e.g. IRATA), rescue at height
+render3d|Rendering and lighting|Cycles or V-Ray, materials, lighting
+whSoft|Warehouse software and scanners|Stock in 1C or a WMS, handheld terminals
+forkPract|Warehouse traineeship|Loading pallets, high racking, safe driving
+uiDesign|UI design and design systems|Grids, components, responsive layouts, Auto Layout in Figma
+uxCase|Portfolio case studies|3–5 projects from problem to result
+barCourse|Bartending courses|Classic cocktails, technique, stock control
+barPract|Behind-the-bar traineeship|Speed, bar standards, working with guests
+styleCourse|Stylist and image consultant courses|Body types, capsule wardrobe, personal shopping
+restorPract|Restoration workshop practice|Working under a master, conservation materials
+voiceStudio|Working in a voice-over studio|Dubbing, ads, audiobooks, demo reel
+busPract|Route traineeship|The route, serving passengers, driving experience
+taxiPract|Working for a taxi service|Registration, vehicle inspection, rating, safety
+kinderPract|Kindergarten practice|Daily routine, activities, working with parents
+tilePract|Tiling practice|Bathrooms, facades, large formats, grade
+portCert|Port machine operator certificate|Exam, signals, port safety
+sewPract|Garment factory work|Production-line sewing, output norms, equipment
+woodPract|Carpentry workshop practice|Doors, stairs, custom furniture
+hotelPract|Working at reception|Shifts, cash desk, handling guest complaints
+carerCourse|Care assistant courses|Bedridden care, preventing bedsores, giving prescribed medicine
+nailsCourse|Certified manicure course|Technique, sterilisation, certificate
+nailsDesign|Nail design and extensions|Gel, acrylic, nail art, French manicure
+floraCourse|Floristry courses|Bouquets, wedding floristry, decoration
+floraPract|Working in a flower shop|Purchasing, storage, sales
+winPract|Installation crew traineeship|Standard-compliant installation, work at height, warranty
+hrTools|HR records and analytics|HR paperwork, HRM systems, hiring metrics
+pmCert|PMP or Scrum Master certification|Exam and practice on real projects
+baristaPract|Coffee shop practice|Speed, standards, alternative brewing methods
+sommCert|Sommelier certificate (WSET 2–3)|Exams, blind tastings, wine list
+makeupCourse|Make-up artist courses|Day, evening and bridal make-up
+makeupPract|Portfolio: weddings and shoots|Working with photographers, on-location jobs
+tattooApp|Tattoo studio apprenticeship|Working under a master, practising on synthetic skin
+libDigital|Digital collections and databases|E-catalogues, bibliographic databases, digitisation
+hvacCert|Refrigerant handling certificate|F-gas certificate, safety, refrigerant disposal
+groomCourse|Grooming courses|Breed cuts, show standards
+signPract|Interpreting practice and certification|Interpreting at events, on TV, in court
+fishBoat|Small boat skipper licence|Exam, navigation, water safety
+forestCollege|Forestry college|Forest inventory, tree diseases, forestry machinery
+tasteCert|Taster certification|Coffee Q grader or tea sommelier
+stuntSchool|Stunt school|High falls, fire, water, working on set
+courtPract|Court traineeship|Recording hearings, case files, archive
+corrTrain|Corrections officer training|Prison regime, escorting, rehabilitation
+refCat|Referee grade|Seminars, exams, officiating tournaments
+theaterSchool|Drama school or studio|Stage speech, movement, singing, performances
+musicSchool|Music college or academy|Theory, ensemble, concert practice
+artAcad|Academy of arts|Composition, art history, exhibitions
+animPortf|Showreel and portfolio|Short clips, studio practice
