@@ -1,0 +1,388 @@
+[
+  {
+    "code": "UA",
+    "name": "Украина",
+    "currency": "грн",
+    "avgMonthly": 33502,
+    "perEuro": 51.4,
+    "source": "Держстат, октябрь 2026",
+    "payFactors": {
+      "P_dev": 2.6,
+      "P_devops": 3,
+      "P_ds": 2.8,
+      "P_lead": 3.5,
+      "P_cto": 4.5,
+      "P_sec": 2.2,
+      "P_hack": 2.4,
+      "P_da": 2,
+      "P_game": 2.2,
+      "P_sys": 1.4,
+      "P_truck": 2,
+      "P_mason": 1.9,
+      "P_doc": 1,
+      "P_nurse": 0.6,
+      "P_teach": 0.65,
+      "P_lect": 0.75,
+      "P_prof": 1,
+      "P_pilot": 2.5,
+      "P_sailor": 2.5,
+      "P_shipmech": 5,
+      "P_captain": 7,
+      "P_chiefdoc": 1.4,
+      "P_drone": 1.6,
+      "P_alp": 1.6,
+      "P_solar": 1.4,
+      "P_ai": 3.2,
+      "P_3d": 1.8,
+      "P_prompt": 2,
+      "P_paramed": 0.7,
+      "P_qa": 1.9,
+      "P_embedded": 2.4,
+      "P_ba": 2.2,
+      "P_product": 2.8,
+      "P_pm": 2.2,
+      "P_seo": 1.6,
+      "P_aqa": 2.4,
+      "P_ux": 2.2,
+      "P_dba": 2.4,
+      "P_tile": 2,
+      "P_roof": 1.6,
+      "P_mobile": 2.6,
+      "P_onec": 2.2,
+      "P_seapilot": 4
+    }
+  },
+  {
+    "code": "PL",
+    "name": "Польша",
+    "currency": "zł",
+    "avgMonthly": 9563,
+    "perEuro": 4.25,
+    "source": "GUS, 1 квартал 2026",
+    "payFactors": {
+      "P_dev": 1.9,
+      "P_devops": 2.1,
+      "P_ds": 2.1,
+      "P_lead": 2.6,
+      "P_cto": 3.4
+    }
+  },
+  {
+    "code": "CZ",
+    "name": "Чехия",
+    "currency": "Kč",
+    "avgMonthly": 50282,
+    "perEuro": 24.5,
+    "source": "ČSÚ, 1 квартал 2026",
+    "payFactors": {
+      "P_dev": 1.8,
+      "P_devops": 2,
+      "P_ds": 2
+    }
+  },
+  {
+    "code": "DE",
+    "name": "Германия",
+    "currency": "€",
+    "avgMonthly": 4851,
+    "perEuro": 1,
+    "source": "Destatis, 2025, полная занятость",
+    "payFactors": {
+      "P_doc": 1.9,
+      "P_pilot": 2,
+      "P_fire": 0.85,
+      "P_dev": 1.25,
+      "P_devops": 1.4,
+      "P_ds": 1.4,
+      "P_lead": 1.6,
+      "P_cto": 2.3,
+      "P_teach": 1.15,
+      "P_nurse": 0.85
+    }
+  },
+  {
+    "code": "LU",
+    "name": "Люксембург",
+    "currency": "€",
+    "avgMonthly": 7134,
+    "perEuro": 1,
+    "source": "Eurostat, 2025, в евро"
+  },
+  {
+    "code": "DK",
+    "name": "Дания",
+    "currency": "€",
+    "avgMonthly": 6125,
+    "perEuro": 1,
+    "source": "Eurostat, 2025, в евро"
+  },
+  {
+    "code": "IE",
+    "name": "Ирландия",
+    "currency": "€",
+    "avgMonthly": 5366,
+    "perEuro": 1,
+    "source": "Eurostat, 2025, в евро"
+  },
+  {
+    "code": "BE",
+    "name": "Бельгия",
+    "currency": "€",
+    "avgMonthly": 5165,
+    "perEuro": 1,
+    "source": "Eurostat, 2025, в евро"
+  },
+  {
+    "code": "AT",
+    "name": "Австрия",
+    "currency": "€",
+    "avgMonthly": 5061,
+    "perEuro": 1,
+    "source": "Eurostat, 2025, в евро"
+  },
+  {
+    "code": "FI",
+    "name": "Финляндия",
+    "currency": "€",
+    "avgMonthly": 4247,
+    "perEuro": 1,
+    "source": "Eurostat, 2025, в евро"
+  },
+  {
+    "code": "SE",
+    "name": "Швеция",
+    "currency": "€",
+    "avgMonthly": 4135,
+    "perEuro": 1,
+    "source": "Eurostat, 2025, в евро"
+  },
+  {
+    "code": "FR",
+    "name": "Франция",
+    "currency": "€",
+    "avgMonthly": 3728,
+    "perEuro": 1,
+    "source": "Eurostat, 2025, в евро"
+  },
+  {
+    "code": "SI",
+    "name": "Словения",
+    "currency": "€",
+    "avgMonthly": 3132,
+    "perEuro": 1,
+    "source": "Eurostat, 2025, в евро"
+  },
+  {
+    "code": "ES",
+    "name": "Испания",
+    "currency": "€",
+    "avgMonthly": 2927,
+    "perEuro": 1,
+    "source": "Eurostat, 2025, в евро"
+  },
+  {
+    "code": "MT",
+    "name": "Мальта",
+    "currency": "€",
+    "avgMonthly": 2917,
+    "perEuro": 1,
+    "source": "Eurostat, 2025, в евро"
+  },
+  {
+    "code": "IT",
+    "name": "Италия",
+    "currency": "€",
+    "avgMonthly": 2851,
+    "perEuro": 1,
+    "source": "Eurostat, 2025, в евро"
+  },
+  {
+    "code": "LT",
+    "name": "Литва",
+    "currency": "€",
+    "avgMonthly": 2681,
+    "perEuro": 1,
+    "source": "Eurostat, 2025, в евро"
+  },
+  {
+    "code": "CY",
+    "name": "Кипр",
+    "currency": "€",
+    "avgMonthly": 2462,
+    "perEuro": 1,
+    "source": "Eurostat, 2025, в евро"
+  },
+  {
+    "code": "EE",
+    "name": "Эстония",
+    "currency": "€",
+    "avgMonthly": 2318,
+    "perEuro": 1,
+    "source": "Eurostat, 2025, в евро"
+  },
+  {
+    "code": "HR",
+    "name": "Хорватия",
+    "currency": "€",
+    "avgMonthly": 2244,
+    "perEuro": 1,
+    "source": "Eurostat, 2025, в евро"
+  },
+  {
+    "code": "PT",
+    "name": "Португалия",
+    "currency": "€",
+    "avgMonthly": 2184,
+    "perEuro": 1,
+    "source": "Eurostat, 2025, в евро"
+  },
+  {
+    "code": "LV",
+    "name": "Латвия",
+    "currency": "€",
+    "avgMonthly": 1891,
+    "perEuro": 1,
+    "source": "Eurostat, 2025, в евро"
+  },
+  {
+    "code": "SK",
+    "name": "Словакия",
+    "currency": "€",
+    "avgMonthly": 1805,
+    "perEuro": 1,
+    "source": "Eurostat, 2025, в евро"
+  },
+  {
+    "code": "RO",
+    "name": "Румыния",
+    "currency": "€",
+    "avgMonthly": 1735,
+    "perEuro": 1,
+    "source": "Eurostat, 2025, в евро"
+  },
+  {
+    "code": "HU",
+    "name": "Венгрия",
+    "currency": "€",
+    "avgMonthly": 1678,
+    "perEuro": 1,
+    "source": "Eurostat, 2025, в евро"
+  },
+  {
+    "code": "GR",
+    "name": "Греция",
+    "currency": "€",
+    "avgMonthly": 1564,
+    "perEuro": 1,
+    "source": "Eurostat, 2025, в евро"
+  },
+  {
+    "code": "BG",
+    "name": "Болгария",
+    "currency": "€",
+    "avgMonthly": 1350,
+    "perEuro": 1,
+    "source": "Eurostat, 2025, в евро"
+  },
+  {
+    "code": "US",
+    "name": "США",
+    "currency": "$",
+    "avgMonthly": 5814,
+    "perEuro": 1.16,
+    "source": "BLS OEWS, май 2025",
+    "payFactors": {
+      "P_doc": 3.2,
+      "P_nurse": 1.45,
+      "P_dev": 2,
+      "P_devops": 2.2,
+      "P_ds": 2.1,
+      "P_lead": 2.8,
+      "P_cto": 4,
+      "P_pilot": 3,
+      "P_kvs": 4,
+      "P_teach": 1,
+      "P_truck": 0.95,
+      "P_dent": 2.8,
+      "P_pharm": 2,
+      "P_law": 2.2,
+      "P_vet": 1.7,
+      "P_ai": 3
+    },
+    "regions": [
+      {
+        "code": "CA",
+        "name": "Калифорния",
+        "avgMonthly": 6724
+      },
+      {
+        "code": "MA",
+        "name": "Массачусетс",
+        "avgMonthly": 7134
+      },
+      {
+        "code": "WA",
+        "name": "Вашингтон",
+        "avgMonthly": 6944
+      },
+      {
+        "code": "NY",
+        "name": "Нью-Йорк",
+        "avgMonthly": 6872
+      },
+      {
+        "code": "TX",
+        "name": "Техас",
+        "avgMonthly": 5479
+      },
+      {
+        "code": "FL",
+        "name": "Флорида",
+        "avgMonthly": 5389
+      },
+      {
+        "code": "MS",
+        "name": "Миссисипи",
+        "avgMonthly": 4234
+      }
+    ]
+  },
+  {
+    "code": "CA",
+    "name": "Канада",
+    "currency": "C$",
+    "avgMonthly": 5798,
+    "perEuro": 1.6,
+    "source": "Statistics Canada, 2026, средний недельный заработок × 52 / 12",
+    "payFactors": {
+      "P_doc": 3,
+      "P_nurse": 1.3,
+      "P_dev": 1.6,
+      "P_dent": 2.5,
+      "P_pharm": 1.7,
+      "P_ai": 2.4
+    },
+    "regions": [
+      {
+        "code": "ON",
+        "name": "Онтарио",
+        "avgMonthly": 6048
+      },
+      {
+        "code": "AB",
+        "name": "Альберта",
+        "avgMonthly": 6087
+      },
+      {
+        "code": "BC",
+        "name": "Британская Колумбия",
+        "avgMonthly": 5936
+      },
+      {
+        "code": "QC",
+        "name": "Квебек",
+        "avgMonthly": 5604
+      }
+    ]
+  }
+]

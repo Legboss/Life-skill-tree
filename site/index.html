@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Древо навыков жизни</title>
+<meta name="claude:search" content="Интерактивное древо навыков в стиле MMORPG для реальной жизни. Человек отмечает, что уже выучил (школа, техникум, увлечения), видит, какие навыки открылись, и выбирает профессию-цель, чтобы подсветить путь к ней. Круговое древо: в центре школа, кольцами навыки, по краю профессии, как дерево талантов в RPG, плюс вращаемая 3D-сфера навыков, средние зарплаты по странам и подсказки, что изучать.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef3f1;--panel:#ffffff;--ink:#10201b;--mute:#5b6f68;--line:#c3d2cc;--got:#2fbf84;--open:#1f7fc4;--goal:#d1307a;--glow:#ffffff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0d1714;--panel:#15231f;--ink:#e6f2ed;--mute:#8fa79f;--line:#2a3d37;--open:#6ec6ff;--goal:#ff5fa2;--glow:#1b302a}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0d1714;--panel:#15231f;--ink:#e6f2ed;--mute:#8fa79f;--line:#2a3d37;--open:#6ec6ff;--goal:#ff5fa2;--glow:#1b302a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Russo One",Rubik,sans-serif;font-weight:400;line-height:1.05;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+button,select{font:inherit;font-size:16px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:0 14px;cursor:pointer}
+button:focus-visible,select:focus-visible,.node:focus-visible{outline:3px solid var(--open);outline-offset:2px}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{padding:22px 0 12px}
+header h1{font-size:clamp(30px,5vw,48px)}
+header p{color:var(--mute);margin:8px 0 0;max-width:68ch}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 0}
+.dd{position:relative}.pick .panel{width:min(92vw,380px)}.plist{overflow:auto;max-height:50vh;display:flex;flex-direction:column;gap:2px}.plist button{text-align:left;border:0;border-radius:8px;min-height:38px;background:transparent;padding:0 10px}.plist button:hover,.plist button:focus{background:var(--bg)}.plist .cur{color:var(--got);font-weight:700}.pbtn{max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.panel input[type=search]{min-height:44px;font-size:16px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px}.panel{position:absolute;z-index:20;top:calc(100% + 6px);left:0;width:min(92vw,440px);max-height:70vh;display:flex;flex-direction:column;gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px;box-shadow:0 12px 40px rgba(0,0,0,.35)}.panel[hidden]{display:none}.list{overflow:auto;flex:1;min-height:120px}.list h3{font:400 13px "Russo One",sans-serif;color:var(--mute);margin:12px 0 4px}.list label{display:flex;gap:10px;align-items:center;min-height:36px;cursor:pointer}.list input{width:20px;height:20px;accent-color:var(--got);flex:none}.pfoot{display:flex;gap:8px}.pfoot button{flex:1}.presets{display:flex;flex-wrap:wrap;gap:6px;font-size:13px;color:var(--mute);align-items:center}.presets button{min-height:36px;font-size:14px;padding:0 10px}.presets button[aria-pressed=true]{background:var(--got);border-color:var(--got);color:#04140d;font-weight:700}#skillsQ{min-height:44px;font-size:16px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px}
+.bar label{color:var(--mute);font-size:14px}.msg{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:50;background:var(--panel);border:1px solid var(--got);border-radius:10px;padding:10px 16px;font-size:15px;color:var(--got);font-weight:500;box-shadow:0 8px 30px rgba(0,0,0,.35);max-width:90vw}.msg:empty{display:none}.bar{flex-wrap:wrap}
+.legend{align-items:center;display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--mute);padding-bottom:8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+</style>
+<header class="wrap">
+  <h1>Древо навыков жизни</h1>
+</header>
+<div class="wrap">
+  <div class="bar">
+    <div class="dd" id="dd"><button id="skillsBtn" aria-expanded="false" aria-controls="skillsPanel">Мои навыки <span id="skillsCount"></span> ▾</button>
+     <div id="skillsPanel" class="panel" hidden>
+      <input id="skillsQ" type="search" placeholder="Найти навык" aria-label="Найти навык">
+      <div class="presets">Быстро отметить (повторный клик снимает): <button data-p="s9">9 классов</button><button data-p="s11">11 классов</button><button data-p="tech">Техникум: электромеханик</button></div>
+      <div id="skillsList" class="list"></div>
+      <div class="pfoot"><button id="skillsClear">Сбросить все навыки</button><button id="skillsDone">Готово</button></div>
+     </div></div>
+    <label for="countryBtn">Страна:</label>
+    <select id="country"></select>
+    <label for="region" id="regionL" hidden>Регион:</label>
+    <select id="region" hidden></select>
+    <label for="goalBtn">Цель:</label>
+    <select id="goal"></select>
+    <button id="undo" title="Убрать цель: ничего не будет подсвечено">Сброс профессии</button>
+    <button id="reset" title="Снять все зелёные отметки изученных навыков">Снять все отметки</button>
+    <span id="msg" class="msg" role="status"></span>
+    <span class="views" role="group" aria-label="Вид"><button id="tTree" aria-pressed="true">Древо</button><button id="tSphere" aria-pressed="false">Сфера</button></span>
+  </div>
+  <div class="legend">
+    <span><i style="background:var(--got)"></i>Изучено</span>
+    <span><i style="background:var(--open)"></i>Можно изучать</span>
+    <span><i style="background:var(--goal)"></i>Путь к цели</span>
+    <span><i style="background:var(--line)"></i>Закрыто</span>
+    <label class="spin">Размер текста <input id="txtS" type="range" min="0.6" max="2.5" step="0.1" value="1" aria-label="Размер всего текста на древе и сфере"><output id="txtV">100%</output></label>
+    <label class="spin">Текст пути к цели <input id="ptxtS" type="range" min="0.6" max="2.5" step="0.1" value="1" aria-label="Размер текста на пути к выбранной профессии"><output id="ptxtV">100%</output></label>
+  </div>
+</div>
+
+<style>
+.board{background:radial-gradient(circle at 50% 50%,var(--glow),var(--panel) 75%);border-block:1px solid var(--line);position:relative}
+.board canvas{display:block;width:100%;height:min(82vh,880px);cursor:grab;touch-action:none;user-select:none}
+.board canvas.grab{cursor:grabbing}
+.ttip{position:absolute;pointer-events:none;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:13px;max-width:260px;display:none;z-index:5}
+.ring{fill:none;stroke:var(--line);stroke-dasharray:2 6;opacity:.6}
+.node{cursor:pointer}
+.node circle{fill:var(--bg);stroke:var(--mute);stroke-width:1.5}
+.node.prof circle{stroke-width:2;fill:var(--panel)}
+.node.open circle{stroke:var(--open);stroke-width:2.5}
+.node.got circle{fill:var(--got);stroke:var(--got)}
+.node.need circle{stroke:var(--goal);stroke-width:3;fill:var(--goal)}
+.node circle.halo{fill:none;stroke:var(--goal);stroke-width:2.5}
+.node text{pointer-events:none;paint-order:stroke;stroke:var(--panel);stroke-width:3px;stroke-linejoin:round}
+.node .pl{fill:var(--ink);font:500 11px Rubik,sans-serif}
+.node .sl{fill:var(--mute);font:500 9.5px Rubik,sans-serif;display:none}
+svg.zoomed .sl,.node.got .sl,.node.need .sl,.node.goal .sl,.node:hover .sl,.node:focus .sl{display:block}
+.node.got text{fill:var(--got)}.node.need text,.node.goal text{fill:var(--goal);font-weight:700}
+.node.goal .pl{font-size:14px}
+.node.dim{opacity:.22}
+.edge{fill:none;stroke:var(--line);stroke-width:1;opacity:.7}
+.edge.got{stroke:var(--got);opacity:.9;stroke-width:1.5}.edge.need{stroke:var(--goal);stroke-width:2.5;opacity:1}.edge.dim{opacity:.08}
+.col{fill:var(--mute);font:400 12px "Russo One",sans-serif}
+.zoomBtns{position:absolute;right:12px;top:12px;display:flex;gap:6px}
+.zoomBtns button{min-width:44px;padding:0 10px;background:var(--panel)}
+.hint{font-size:13px;color:var(--mute);padding:6px 0 0}
+.cmp{padding-bottom:40px}.cmp h2{font-size:24px;margin-bottom:6px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:8px}
+.ccard{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.ccard h3{margin:0 0 6px;font:400 20px "Russo One",sans-serif}.ccard .big{font-size:28px;font-weight:700;color:var(--got)}
+.ccard ul{margin:6px 0 0;padding-left:1.2em}.ccard li{padding:2px 0}.ccard .m{color:var(--mute);font-size:14px}
+
+</style>
+<div class="wrap tabs"><span class="hint" id="tabHint"></span><label id="spinL" class="spin" hidden>Скорость вращения <input id="spin" type="range" min="0" max="5" step="0.5" value="1" aria-label="Скорость вращения сферы"><output id="spinV">1×</output></label><label id="fadeL" class="spin" hidden>Видимость остального <input id="fade" type="range" min="0" max="100" step="5" value="10" aria-label="Видимость навыков вне пути к цели"><output id="fadeV">10%</output></label></div>
+<style>
+.tabs{padding-bottom:6px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}.spin{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mute)}.spin[hidden]{display:none}.spin input{width:160px;accent-color:var(--got);min-height:44px}.spin output{min-width:3em;color:var(--ink)}.views{margin-left:auto;display:flex;gap:6px}.views button[aria-pressed=true]{background:var(--got);border-color:var(--got);color:#04140d;font-weight:700}
+
+#sphereBox{position:relative;background:radial-gradient(circle at 50% 45%,var(--glow),var(--bg) 70%);border-block:1px solid var(--line);touch-action:none}
+#sphere{display:block;width:100%;height:min(78vh,720px);cursor:grab}
+#tip{position:absolute;pointer-events:none;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:13px;max-width:260px;display:none}
+</style>
+<section id="sphereBox" hidden><canvas id="sphere"></canvas><div id="tip"></div></section>
+<section class="board">
+  <canvas id="treeC" aria-label="Древо навыков: в центре база, по краю профессии. Отмечать навыки можно и кнопкой «Мои навыки»."></canvas><div id="ttip" class="ttip"></div><div class="zoomBtns"><button id="zIn" aria-label="Приблизить">+</button><button id="zOut" aria-label="Отдалить">−</button><button id="zFit">Вписать</button></div>
+</section>
+</div>
+<div class="wrap"><p class="hint" id="src"></p><p class="hint">Навыки, связи и зарплаты примерные. Нашли неточность или знаете, чего не хватает? Предложите правку в репозитории проекта: инструкция в CONTRIBUTING.md.</p></div>
+
+<style>
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px;padding:24px 0 48px}
+.panels h2{font-size:24px;margin-bottom:12px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 3.5em;gap:10px;align-items:center;padding:6px 0;cursor:pointer}
+.sortbar{display:flex;gap:8px;align-items:center;margin-bottom:8px}.sortbar label{color:var(--mute);font-size:14px}.more{margin-top:10px;width:100%}.row b{font-weight:500}.row small{display:block;font-weight:400;font-size:13px;color:var(--mute)}.pay{margin:-4px 0 12px;font-weight:500;color:var(--got)}.yrs{margin:-8px 0 12px;font-weight:500;color:var(--open)}
+.track{grid-column:1/-1;height:8px;border-radius:4px;background:var(--line);overflow:hidden}
+.track span{display:block;height:100%;background:var(--got)}
+.row.sel b{color:var(--goal)}
+ol{margin:0;padding-left:1.4em}
+ol li{padding:4px 0}
+ol li small{display:block;color:var(--mute);font-size:14px}ol li b{font-weight:500}ol li em{font-style:normal;font-size:13px;color:var(--open)}
+.done{color:var(--got);font-weight:700;font-size:20px}
+</style>
+<div class="wrap panels">
+  <div><h2>Куда ты ближе всего</h2><p class="hint">Процент показывает, какая часть пути пройдена, а срок учёбы примерный: техникум около 3 лет, университет 4, медуниверситет 6, плюс опыт для карьерных ступеней. Продвинутые навыки весят больше школьных: вуз и практика стоят дороже, чем 9 классов. Простые работы, вроде дворника, грузчика или охранника в магазине, открыты сразу после школы, научат на месте.</p><div class="sortbar"><label for="sortBy">Сортировка:</label><select id="sortBy"><option value="near">Ближе к цели</option><option value="nearpay">Ближе к цели, затем по зарплате</option><option value="pay">По зарплате</option><option value="fast">Быстрее всего выучиться</option><option value="abc">По алфавиту</option></select></div><div id="profs"></div><button id="more" class="more"></button></div>
+  <div><h2 id="planH">План к цели</h2><p class="pay" id="planPay"></p><p class="yrs" id="planYrs"></p><div id="plan"></div></div>
+</div>
+
+<script src="data.js"></script>
+<script>
+{
+const DATA=window.SKILL_DATA;
+const N=[...DATA.skills.map(x=>({id:x.id,name:x.name,req:x.requires,prof:false,lv:x.level,years:x.years})),...DATA.professions.map(x=>({id:x.id,name:x.name,req:x.requires,prof:true}))];
+const M=Object.fromEntries(N.map(n=>[n.id,n]));
+const depth=n=>n.d??(n.d=n.req.length?1+Math.max(...n.req.map(r=>depth(M[r]))):0);
+N.forEach(depth);
+const maxD=Math.max(...N.filter(n=>!n.prof).map(n=>n.d));
+// education levels come from data/levels.json; professions sit on the outer ring
+const LVN=DATA.levels.map(l=>l.name),MAXL=LVN.length-1;N.forEach(n=>{if(n.prof)n.lv=MAXL+1});
+const pd=n=>n.pd??(n.pd=Math.max(maxD+1,...n.req.map(r=>M[r].prof?pd(M[r])+1:0)));
+N.forEach(n=>{if(n.prof)n.d=pd(n)});
+const cols=['Школа','Старшие классы','Техникум / колледж','Специализация','Вуз','Глубокая наука','Мастерство'];
+const colName=i=>i>maxD?(['Профессии','Карьерный рост','Вершина карьеры'][i-maxD-1]||''):(cols[i]||'Мастерство');
+const byCol=[];N.forEach(n=>(byCol[n.d]??=[]).push(n));
+// radial layout: base skills in the centre, professions on the outer ring
+const TAU=Math.PI*2,pol=(a,r)=>[r*Math.cos(a),r*Math.sin(a)],f1=v=>Math.round(v*10)/10;
+const deep=x=>x.req.length?M[[...x.req].sort((a,b)=>(M[b].prof-M[a].prof)||(M[b].d-M[a].d))[0]]:null;
+const keyOf=n=>{const k=[];let x=n;while(x){k.unshift(x.name);x=deep(x)}return k.join(' / ')};
+const RP=N.filter(n=>n.prof).map(n=>({n,k:keyOf(n)})).sort((a,b)=>a.k.localeCompare(b.k,'ru')).map(o=>o.n);
+RP.forEach((n,i)=>n.a=-Math.PI/2+TAU*i/RP.length);
+{const acc={};RP.forEach(p=>{const seen=new Set();const go=id=>{if(seen.has(id))return;seen.add(id);(acc[id]??=[]).push(p.a);M[id].req.forEach(go)};p.req.forEach(go)});
+ N.filter(n=>!n.prof).forEach(n=>{const L=acc[n.id]||[0];const sx=L.reduce((t,a)=>t+Math.cos(a),0),sy=L.reduce((t,a)=>t+Math.sin(a),0);n.a=Math.atan2(sy,sx)})}
+const ringCnt=[];N.filter(n=>!n.prof).forEach(n=>ringCnt[n.lv]=(ringCnt[n.lv]||0)+1);
+const needR=d=>(ringCnt[d]||1)*17/TAU;
+let R0=Math.max(520,RP.length*15/TAU,...ringCnt.map((c,d)=>needR(d)+170));
+const ringR=[];for(let d=0;d<=MAXL;d++)ringR[d]=Math.max(d?ringR[d-1]+75:60,needR(d));R0=Math.max(R0,ringR[MAXL]+170);
+for(let d=0;d<=MAXL;d++){const ring=N.filter(n=>!n.prof&&n.lv===d).map(n=>(n.a=((n.a%TAU)+TAU)%TAU,n)).sort((a,b)=>a.a-b.a),k=ring.length;if(!k)continue;const r=ringR[d],g=Math.min(TAU/k*.95,20/r);
+ for(let it=0;it<120;it++)for(let q=0;q<k;q++){const A=ring[q],B=ring[(q+1)%k];let df=B.a-A.a;if(q===k-1)df+=TAU;if(df<g&&k>1){const m=(g-df)/2;A.a-=m;B.a+=m}}
+ ring.forEach(n=>n.r=r)}
+RP.forEach(n=>n.r=R0);N.forEach(n=>{[n.x,n.y]=pol(n.a,n.r)});
+const SPAN=2*(R0+280);
+
+
+const C=Object.fromEntries(DATA.countries.map(c=>[c.code,{name:c.name,cur:c.currency,avg:c.avgMonthly,eur:c.perEuro,src:c.source,o:c.payFactors,abs:c.salaries,reg:c.regions&&Object.fromEntries(c.regions.map(r=>[r.code,{name:r.name,avg:r.avgMonthly}]))}]));
+const K=Object.fromEntries(DATA.professions.map(p=>[p.id,p.payFactor]));
+const SB=Object.fromEntries(DATA.professions.filter(p=>p.payLike).map(p=>[p.id,p.payLike]));
+const fmt=new Intl.NumberFormat('ru-RU');
+const round=v=>v>=10000?Math.round(v/500)*500:Math.round(v/50)*50;
+function payVal(id){const c=C[st.country];if(!c)return 0;if(c.abs?.[id]&&!c.reg?.[st.region])return c.abs[id];const r=c.reg?.[st.region],m=(c.o?.[id]??(SB[id]&&c.o?.[SB[id]]?K[id]*c.o[SB[id]]/K[SB[id]]:K[id])??1);return round((r?r.avg:c.avg)*m)}
+function pay(id){const c=C[st.country];if(!c)return '';const v=payVal(id);return fmt.format(v)+' '+c.cur+(c.cur==='€'?'':' (≈ '+fmt.format(round(v/c.eur))+' €)')}
+
+const D=Object.fromEntries(DATA.skills.map(x=>[x.id,x.learn]));
+const YDEF=DATA.levels.map(l=>l.years),YO={};
+const yOf=n=>n.years??YDEF[n.lv]??1;
+function yearsTo(id,onlyLeft){const got=new Set(st.got),a=new Set();const go=x=>{if(a.has(x))return;a.add(x);M[x].req.forEach(go)};M[id].req.forEach(go);
+ let lv=[0,0,0,0,0,0,0],l2=0,exp=0;for(const x of a){const n=M[x];if(onlyLeft&&got.has(x))continue;if(n.prof){exp+=3;continue}const y=yOf(n);if(n.lv===2)l2+=y;else if(n.lv>0)lv[n.lv]=Math.max(lv[n.lv],y)}
+ const uni=lv[4]>0;return lv[1]+Math.min(l2,3)+(uni?lv[4]:lv[3])+lv[5]+lv[6]+exp}
+function yFmt(y){if(y<=0)return 'уже готово';if(y<1)return 'меньше года';const v=Math.round(y*2)/2,t=String(v).replace('.',','),w=Number.isInteger(v)?(v%10===1&&v%100!==11?'год':[2,3,4].includes(v%10)&&![12,13,14].includes(v%100)?'года':'лет'):'года';return '≈ '+t+' '+w}
+const PRESET=['math9','phys9','chem9','eng','elbase','draw','elmach','safe','phys11'];
+let st={got:[],goal:'',country:''},hist=[];
+const h=window.claude?.hot;
+try{const s=JSON.parse(localStorage.getItem('lifeTree')||'null');if(s)st=s}catch(e){}
+st.got=(st.got||[]).filter(i=>M[i]);if(st.country&&!C[st.country])st.country='';if(st.goal&&!M[st.goal])st.goal='';
+const save=()=>{try{localStorage.setItem('lifeTree',JSON.stringify(st))}catch(e){}};
+h?.snapshot(()=>st);
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+function wrap(t){if(t.length<=21)return[t];const w=t.split(' ');let a='',b='';for(const x of w)((a+' '+x).trim().length<=21&&!b?a=(a+' '+x).trim():b=(b+' '+x).trim());return[a,b]}
+function needSet(goal,got){const s=new Set();const go=id=>{if(got.has(id)||s.has(id))return;s.add(id);M[id].req.forEach(go)};go(goal);return s}
+function order(set){return N.filter(n=>set.has(n.id)).sort((a,b)=>a.d-b.d)}
+
+const tc=document.getElementById('treeC'),ttip=document.getElementById('ttip');let treeState=null;
+function draw(){
+ const got=new Set(st.got),need=st.goal?needSet(st.goal,got):new Set();
+ const open=n=>!got.has(n.id)&&n.req.every(r=>got.has(r));
+ treeState={got,need,open};reqTree();
+
+ const profs=N.filter(n=>n.prof).map(p=>{const all=new Set();const go=id=>{if(all.has(id))return;all.add(id);M[id].req.forEach(go)};go(p.id);all.delete(p.id);
+  const wt=i=>1+2*M[i].lv,tot=[...all].reduce((a,i)=>a+wt(i),0),have=[...all].filter(i=>got.has(i)).length;return{p,have,pct:Math.round(100*[...all].filter(i=>got.has(i)).reduce((a,i)=>a+wt(i),0)/tot),pv:payVal(p.id)}}).sort(st.sort==='fast'?(a,b)=>yearsTo(a.p.id,true)-yearsTo(b.p.id,true)||b.pv-a.pv:st.sort==='pay'?(a,b)=>b.pv-a.pv:st.sort==='nearpay'?(a,b)=>b.pct-a.pct||b.pv-a.pv:st.sort==='abc'?(a,b)=>byName(a.p,b.p):(a,b)=>b.pct-a.pct||b.have-a.have||b.pv-a.pv);
+ const shown=st.all?profs:profs.slice(0,12);
+ document.getElementById('more').textContent=st.all?'Свернуть':'Показать все ('+profs.length+')';document.getElementById('sortBy').value=st.sort||'near';
+ document.getElementById('profs').innerHTML=shown.map(({p,pct})=>`<div class="row ${p.id===st.goal?'sel':''}" data-goal="${p.id}"><b>${esc(p.name)}<small>${C[st.country]?esc(pay(p.id))+' в мес. · ':''}учиться ${esc(yFmt(yearsTo(p.id,true)))}</small></b><span>${pct}%</span><div class="track"><span style="width:${pct}%"></span></div></div>`).join('');
+
+ const g=M[st.goal];document.getElementById('planYrs').textContent=g?'Учиться ещё: '+yFmt(yearsTo(g.id,true))+' · весь путь после 9 классов: '+(yearsTo(g.id,false)>0?yFmt(yearsTo(g.id,false)):'можно сразу'):'';if(!g){document.getElementById('planH').textContent='План к цели';document.getElementById('planPay').textContent='';document.getElementById('plan').innerHTML='<p class="hint">Цель не выбрана, поэтому ничего не подсвечено. Выбери профессию в списке «Цель» или нажми на неё в списке рядом. Повторный клик по выбранной профессии снимает цель.</p>'}else{document.getElementById('planH').textContent='План: '+g.name;document.getElementById('planPay').textContent=C[st.country]?'Средняя зарплата: '+pay(g.id)+' в месяц, '+C[st.country].name+(C[st.country].reg?.[st.region]?', '+C[st.country].reg[st.region].name:''):'Выбери страну, чтобы увидеть зарплату';
+ const steps=order(need).filter(n=>n.id!==g.id);
+ document.getElementById('plan').innerHTML=got.has(g.id)?'<p class="done">Профессия получена!</p>':steps.length?`<ol>${steps.map(n=>`<li><b>${esc(n.name)}</b>${open(n)?' <em>можно начинать сейчас</em>':''}${D[n.id]?`<small>${esc(D[n.id])}</small>`:''}</li>`).join('')}</ol><p class="hint">Шагов осталось: ${steps.length}</p>`:'<p class="done">Всё готово, можно брать профессию!</p>';}
+ document.getElementById('goal').value=st.goal;(window.pickSyncs||[]).forEach(f=>f());document.getElementById('country').value=st.country;fillRegion();document.getElementById('src').textContent=C[st.country]?'Зарплаты: средняя по '+(C[st.country].reg?.[st.region]?'региону':'стране')+' ('+C[st.country].src+'), умноженная на примерный коэффициент профессии. Это грубая оценка, брутто, до налогов.':'Зарплаты появятся, когда выберешь страну.';
+ save();
+ if(typeof syncSkills==='function')syncSkills();
+ if(typeof sphereDraw==='function')sphereDraw();
+}
+const byName=(a,b)=>a.name.localeCompare(b.name,'ru');
+function fillRegion(){const c=C[st.country],el=document.getElementById('region'),has=!!c?.reg;el.hidden=!has;document.getElementById('regionL').hidden=!has;if(!has)return;if(el.dataset.c!==st.country){el.dataset.c=st.country;el.innerHTML='<option value="">В среднем по стране</option>'+Object.entries(c.reg).sort((a,b)=>byName(a[1],b[1])).map(([k,r])=>`<option value="${k}">${esc(r.name)}</option>`).join('')}el.value=c.reg[st.region]?st.region:''}
+document.getElementById('sortBy').addEventListener('change',e=>{st.sort=e.target.value;draw()});
+document.getElementById('more').addEventListener('click',()=>{st.all=!st.all;draw()});
+document.getElementById('region').addEventListener('change',e=>set(()=>st.region=e.target.value));
+document.getElementById('country').innerHTML='<option value="">Не выбрано</option>'+Object.entries(C).sort((a,b)=>byName(a[1],b[1])).map(([k,c])=>`<option value="${k}">${esc(c.name)}</option>`).join('');
+document.getElementById('country').addEventListener('change',e=>set(()=>{st.country=e.target.value;st.region=''}));
+var KWR={intern:'врач медицина медик доктор',dentfac:'стоматология врач зубы медицина',nursing:'медицина медик',anat:'медицина',pharma:'аптека медицина лекарства',police:'полиция правоохранительные силовые',milTrain:'армия военный всу оборона',lawfac:'право юрист суд',lawbase:'право',prog:'it айти программирование разработка',net:'it айти сети',sql:'it айти данные',elbase:'электрика техника',labor:'рабочая профессия',cook:'еда кухня общепит',art:'творчество искусство',stcw:'море моряк флот',aero:'авиация',civil:'госслужба государство чиновник',fireTech:'спасатели гсчс',drive:'водитель транспорт',econ:'экономика бизнес финансы',bio11:'наука биология',research:'наука учёный',sales:'продажи бизнес',pedag:'образование учитель педагог',agro:'село сельское хозяйство',farm:'село сельское хозяйство',beeCourse:'село пасека',fit:'спорт'};
+var kwCache={};function kw(n){if(kwCache[n.id])return kwCache[n.id];const a=new Set();const go=x=>{if(a.has(x))return;a.add(x);M[x].req.forEach(go)};go(n.id);const t=[...a].map(x=>(KWR[x]||'')+' '+M[x].name).join(' ').toLowerCase();return kwCache[n.id]=t}
+document.getElementById('goal').innerHTML='<option value="">Не выбрано</option>'+N.filter(n=>n.prof).sort(byName).map(n=>`<option value="${n.id}" data-k="${esc(kw(n))}">${esc(n.name)}</option>`).join('');
+function profInfo(id){const n=M[id];if(!n)return null;const got=new Set(st.got),all=new Set();const go=x=>{if(all.has(x))return;all.add(x);M[x].req.forEach(go)};go(id);all.delete(id);
+ const wt=i=>1+2*M[i].lv,tot=[...all].reduce((a,i)=>a+wt(i),0),have=[...all].filter(i=>got.has(i)).reduce((a,i)=>a+wt(i),0);const left=[...all].filter(i=>!got.has(i));return{n,all,left:new Set(left),pct:tot?Math.round(100*have/tot):100}}
+function drawCmp(){const out=document.getElementById('cmpOut');const A=profInfo(st.cmpA),B=profInfo(st.cmpB);
+ if(!A||!B){out.innerHTML='<p class="hint">Выбери две профессии, и здесь появится, сколько каждой осталось учить, общие навыки и зарплата.</p>';return}
+ const common=[...A.left].filter(i=>B.left.has(i)),onlyA=[...A.left].filter(i=>!B.left.has(i)),onlyB=[...B.left].filter(i=>!A.left.has(i));
+ const li=ids=>ids.length?`<ul>${order(new Set(ids)).map(n=>`<li>${esc(n.name)}</li>`).join('')}</ul>`:'<p class="m">Ничего, всё уже изучено</p>';
+ const card=(X,only)=>`<div class="ccard"><h3>${esc(X.n.name)}</h3><div class="big">${X.pct}%</div><p class="m">пройдено пути · осталось шагов: ${X.left.size} · учиться ${esc(yFmt(yearsTo(X.n.id,true)))}${C[st.country]?' · '+esc(pay(X.n.id))+' в мес.':''}</p><p><b>Только для неё:</b></p>${li(only)}</div>`;
+ out.innerHTML=`<div class="cgrid">${card(A,onlyA)}${card(B,onlyB)}<div class="ccard"><h3>Общее для обеих</h3><div class="big">${common.length}</div><p class="m">навыков пригодятся сразу в обеих профессиях</p>${li(common)}</div></div>`}
+function picker(id){const sel=document.getElementById(id),wrap=document.createElement('div');wrap.className='dd pick';
+ wrap.innerHTML=`<button type="button" class="pbtn" id="${id}Btn" aria-haspopup="listbox" aria-expanded="false"></button><div class="panel" hidden><input type="search" placeholder="Название или направление: врач, IT, армия" aria-label="Поиск"><div class="plist" role="listbox"></div></div>`;
+ sel.after(wrap);sel.hidden=true;const b=wrap.querySelector('button'),pn=wrap.querySelector('.panel'),q=wrap.querySelector('input'),ls=wrap.querySelector('.plist');
+ const sync=()=>{b.textContent=(sel.selectedOptions[0]?.text||'Не выбрано')+' ▾'};
+ const render=()=>{const t=q.value.trim().toLowerCase(),sc=o=>!t?1:o.text.toLowerCase().includes(t)?2:(o.dataset.k||'').includes(t)?1:0,opts=[...sel.options].map(o=>[o,sc(o)]).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]).map(x=>x[0]);ls.innerHTML=opts.map(o=>`<button type="button" role="option" data-v="${esc(o.value)}" class="${o.value===sel.value?'cur':''}">${esc(o.text)}</button>`).join('')||'<p class="hint">Ничего не найдено</p>'};
+ const show=v=>{pn.hidden=!v;b.setAttribute('aria-expanded',v);if(v){q.value='';render();q.focus();ls.querySelector('.cur')?.scrollIntoView({block:'nearest'})}};
+ b.addEventListener('click',()=>show(pn.hidden));q.addEventListener('input',render);
+ q.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();ls.querySelector('button')?.click()}else if(e.key==='Escape'){show(false);b.focus()}else if(e.key==='ArrowDown'){e.preventDefault();ls.querySelector('button')?.focus()}});
+ ls.addEventListener('keydown',e=>{const a=document.activeElement;if(e.key==='ArrowDown'){e.preventDefault();a.nextElementSibling?.focus()}else if(e.key==='ArrowUp'){e.preventDefault();(a.previousElementSibling||q).focus()}else if(e.key==='Escape'){show(false);b.focus()}});
+ ls.addEventListener('click',e=>{const o=e.target.closest('[data-v]');if(!o)return;sel.value=o.dataset.v;sel.dispatchEvent(new Event('change'));show(false);sync()});
+ document.addEventListener('pointerdown',e=>{if(!pn.hidden&&!wrap.contains(e.target))show(false)});
+ sync();(window.pickSyncs??=[]).push(sync)}
+picker('country');picker('goal');
+
+const set=f=>{hist.push(JSON.stringify(st));if(hist.length>50)hist.shift();f();draw()};
+function toggle(id){set(()=>{const g=new Set(st.got);if(g.has(id)){const drop=x=>{g.delete(x);N.filter(n=>n.req.includes(x)).forEach(n=>drop(n.id))};drop(id)}else g.add(id);st.got=[...g]})}
+let cam=null,moving=false,idleT=0,rafT=0,tHover=null,tDown=null,tMoved=0;const ptrs=new Map();
+function fitTree(){const W=tc.clientWidth||900,H=tc.clientHeight||800;cam={x:0,y:0,k:Math.min(W,H)/SPAN}}
+function reqTree(){if(!rafT)rafT=requestAnimationFrame(()=>{rafT=0;treeDraw()})}
+function nudge(){moving=true;clearTimeout(idleT);idleT=setTimeout(()=>{moving=false;reqTree()},160);reqTree()}
+function zoomAt(f,sx,sy){const W=tc.clientWidth,H=tc.clientHeight,wx=cam.x+(sx-W/2)/cam.k,wy=cam.y+(sy-H/2)/cam.k;cam.k=Math.max(Math.min(W,H)/SPAN*.6,Math.min(6,cam.k*f));cam.x=wx-(sx-W/2)/cam.k;cam.y=wy-(sy-H/2)/cam.k;nudge()}
+function treeDraw(){
+ if(board.hidden||!treeState)return;const dpr=devicePixelRatio||1,W=tc.clientWidth,H=tc.clientHeight;if(!W)return;if(tc.width!==Math.round(W*dpr)||tc.height!==Math.round(H*dpr)){tc.width=Math.round(W*dpr);tc.height=Math.round(H*dpr)}
+ if(!cam)fitTree();const g=tc.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);
+ const{got,need,open}=treeState,k=cam.k,cx=W/2-cam.x*k,cy=H/2-cam.y*k,X=x=>cx+x*k,Y=y=>cy+y*k;
+ const path=new Set();if(st.goal&&M[st.goal]){const go=x=>{if(path.has(x))return;path.add(x);M[x].req.forEach(go)};go(st.goal)}const foc=path.size>0;
+ const Cc={got:col('--got'),open:col('--open'),goal:col('--goal'),line:col('--line'),ink:col('--ink'),mute:col('--mute'),bg:col('--bg'),panel:col('--panel')};
+ // rings
+ g.setLineDash([2,6]);g.strokeStyle=Cc.line;g.globalAlpha=.6;g.lineWidth=1;for(const r of [...ringR,R0]){g.beginPath();g.arc(cx,cy,r*k,0,TAU);g.stroke()}g.setLineDash([]);
+ if(!moving){g.globalAlpha=1;g.fillStyle=Cc.mute;g.font='400 12px "Russo One",sans-serif';g.textAlign='center';ringR.forEach((r,d)=>g.fillText(LVN[d],cx,cy-r*k-8))}
+ // edges batched by style
+ const bat={plain:new Path2D(),got:new Path2D(),need:new Path2D()};
+ for(const n of N)for(const r of n.req){const a=M[r],on=path.has(r)&&path.has(n.id),gg=got.has(r)&&got.has(n.id),t=gg?'got':on?'need':'plain';if(moving&&t==='plain')continue;
+  const rm=(a.r+n.r)/2,[c1x,c1y]=pol(a.a,rm),[c2x,c2y]=pol(n.a,rm),P=bat[t];P.moveTo(X(a.x),Y(a.y));P.bezierCurveTo(X(c1x),Y(c1y),X(c2x),Y(c2y),X(n.x),Y(n.y))}
+ g.lineWidth=1;g.strokeStyle=Cc.line;g.globalAlpha=foc?.08:.7;g.stroke(bat.plain);
+ g.strokeStyle=Cc.got;g.globalAlpha=.9;g.lineWidth=1.5;g.stroke(bat.got);g.strokeStyle=Cc.goal;g.globalAlpha=1;g.lineWidth=2.5;g.stroke(bat.need);
+ // nodes
+ const vis=[];for(const n of N){const x=X(n.x),y=Y(n.y);if(x<-250||y<-250||x>W+250||y>H+250)continue;const imp=got.has(n.id)||need.has(n.id)||open(n)||path.has(n.id);if(moving&&!n.prof&&!imp)continue;vis.push({n,x,y})}
+ for(const{n,x,y}of vis){const r=n.prof?6:4.5,dim=foc&&!path.has(n.id);g.globalAlpha=dim?.22:1;g.beginPath();g.arc(x,y,r,0,TAU);
+  const isG=got.has(n.id),isN=need.has(n.id),isO=open(n);g.fillStyle=isG?Cc.got:isN?Cc.goal:(n.prof?Cc.panel:Cc.bg);g.fill();g.lineWidth=isN?3:isO?2.5:n.prof?2:1.5;g.strokeStyle=isG?Cc.got:isN?Cc.goal:isO?Cc.open:Cc.mute;g.stroke();
+  if(n.id===st.goal){g.globalAlpha=1;g.lineWidth=2.5;g.strokeStyle=Cc.goal;g.beginPath();g.arc(x,y,13,0,TAU);g.stroke()}}
+ // profession labels: radial, size follows spacing
+ const pfs=Math.max(4,Math.min(12,TAU*R0*k/RP.length*.85));
+ g.lineJoin='round';
+ for(const{n,x,y}of vis){if(!n.prof)continue;const on=path.has(n.id);if(moving&&!on)continue;if(pfs*(st.txt??1)<5&&!on&&n!==tHover)continue;
+  const TS=st.txt??1,PS=st.ptxt??1,fs=(n.id===st.goal?Math.max(14,pfs):on?Math.max(11,pfs):pfs)*TS*(on?PS:1),left=Math.cos(n.a)<0,ang=left?n.a+Math.PI:n.a;
+  g.save();g.translate(x,y);g.rotate(ang);g.textAlign=left?'right':'left';g.textBaseline='middle';g.font=(on?'700 ':'500 ')+fs+'px Rubik,sans-serif';g.globalAlpha=foc&&!on?.22:1;
+  const tx=left?-12:12;g.lineWidth=3;g.strokeStyle=Cc.panel;g.strokeText(n.name,tx,0);g.fillStyle=got.has(n.id)?Cc.got:on?Cc.goal:Cc.ink;g.fillText(n.name,tx,0);g.restore()}
+ // skill labels with collision avoidance in screen space
+ if(!moving){const zoomed=k>.75,fs=Math.max(9,Math.min(12,9.5*k*1.2));const items=[];
+  for(const o of vis){const n=o.n;if(n.prof)continue;const p=n.id===st.goal?5:need.has(n.id)||path.has(n.id)?4:got.has(n.id)?3:open(n)?2:n===tHover?6:zoomed?1:0;if(!p)continue;items.push({...o,p})}
+  items.sort((a,b)=>b.p-a.p);const placed=[];g.textAlign='center';g.textBaseline='alphabetic';
+  for(const o of items){const n=o.n,bold=o.p>=3,f=fs*(st.txt??1)*(path.has(n.id)?(st.ptxt??1):1);g.font=(bold?'600 ':'500 ')+f+'px Rubik,sans-serif';const w=g.measureText(n.name).width+6,h=f+4;let pos=null;
+   for(const dy of [f+8,-9,f+8+h,-9-h,f+8+2*h,-9-2*h]){const b={x:o.x-w/2,y:o.y+dy-f,w,h};if(!placed.some(q=>b.x<q.x+q.w&&q.x<b.x+b.w&&b.y<q.y+q.h&&q.y<b.y+b.h)){pos=o.y+dy;placed.push(b);break}}
+   if(pos===null){if(o.p<4)continue;pos=o.y+f+8}
+   g.globalAlpha=foc&&!path.has(n.id)?.4:1;g.lineWidth=3;g.strokeStyle=Cc.panel;g.strokeText(n.name,o.x,pos);g.fillStyle=got.has(n.id)?Cc.got:path.has(n.id)?Cc.goal:o.p===2?Cc.ink:Cc.mute;g.fillText(n.name,o.x,pos)}}
+ g.globalAlpha=1;tProj=vis}
+let tProj=[];
+function tPick(sx,sy){let best=null,bd=12;for(const o of tProj){const d=Math.hypot(o.x-sx,o.y-sy);if(d<bd){bd=d;best=o.n}}return best}
+tc.addEventListener('wheel',e=>{e.preventDefault();const b=tc.getBoundingClientRect();zoomAt(e.deltaY<0?1.2:1/1.2,e.clientX-b.left,e.clientY-b.top)},{passive:false});
+tc.addEventListener('pointerdown',e=>{ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});tDown={x:e.clientX,y:e.clientY};tMoved=0;try{tc.setPointerCapture(e.pointerId)}catch(_){}});
+tc.addEventListener('pointermove',e=>{const b=tc.getBoundingClientRect();
+ if(ptrs.has(e.pointerId)){const prev=ptrs.get(e.pointerId);ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  if(ptrs.size===2){const[p1,p2]=[...ptrs.values()],o=[...ptrs.entries()].find(([id])=>id!==e.pointerId)[1],d0=Math.hypot(prev.x-o.x,prev.y-o.y),d1=Math.hypot(p1.x-p2.x,p1.y-p2.y);if(d0>0)zoomAt(d1/d0,(p1.x+p2.x)/2-b.left,(p1.y+p2.y)/2-b.top);tMoved+=10;return}
+  const dx=e.clientX-prev.x,dy=e.clientY-prev.y;tMoved+=Math.abs(dx)+Math.abs(dy);if(tMoved>4){tc.classList.add('grab');cam.x-=dx/cam.k;cam.y-=dy/cam.k;ttip.style.display='none';nudge()}return}
+ const n=tPick(e.clientX-b.left,e.clientY-b.top);if(n!==tHover){tHover=n;reqTree()}
+ if(n){ttip.style.display='block';ttip.textContent=n.name+(n.prof?' · '+(C[st.country]?pay(n.id):'нужна страна для зарплаты'):(D[n.id]?' — '+D[n.id]:''));ttip.style.left=Math.min(e.clientX-b.left+14,b.width-270)+'px';ttip.style.top=(e.clientY-b.top+14)+'px';tc.style.cursor='pointer'}else{ttip.style.display='none';tc.style.cursor=''}});
+const tUp=e=>{ptrs.delete(e.pointerId);tc.classList.remove('grab');if(tDown&&tMoved<=4&&!ptrs.size){const b=tc.getBoundingClientRect(),n=tPick(e.clientX-b.left,e.clientY-b.top);if(n)toggle(n.id)}if(!ptrs.size)tDown=null};
+tc.addEventListener('pointerup',tUp);tc.addEventListener('pointercancel',e=>{ptrs.delete(e.pointerId);tDown=null});
+tc.addEventListener('pointerleave',()=>{if(!ptrs.size){tHover=null;ttip.style.display='none';reqTree()}});
+document.getElementById('zIn').addEventListener('click',()=>zoomAt(1.4,tc.clientWidth/2,tc.clientHeight/2));
+document.getElementById('zOut').addEventListener('click',()=>zoomAt(1/1.4,tc.clientWidth/2,tc.clientHeight/2));
+document.getElementById('zFit').addEventListener('click',()=>{fitTree();nudge()});
+new ResizeObserver(()=>reqTree()).observe(tc);
+document.getElementById('profs').addEventListener('click',e=>{const r=e.target.closest('[data-goal]');if(r){const g=r.dataset.goal,off=st.goal===g;set(()=>st.goal=off?'':g);msg(off?'Цель снята':'Цель: '+M[g].name+'. Повторный клик снимет её')}});
+document.getElementById('goal').addEventListener('change',e=>set(()=>st.goal=e.target.value));
+const PRE={s9:['math9','phys9','chem9','bio9','eng','lit','hist','pc','fit','comm'],s11:['math9','phys9','chem9','bio9','eng','lit','hist','pc','fit','comm','math11','phys11','chem11','bio11'],tech:['math9','phys9','chem9','bio9','eng','lit','hist','pc','fit','comm','elbase','draw','elmach','safe','labor']};
+const dd=document.getElementById('dd'),sBtn=document.getElementById('skillsBtn'),sPanel=document.getElementById('skillsPanel'),sQ=document.getElementById('skillsQ'),sList=document.getElementById('skillsList');
+function renderSkills(){const q=sQ.value.trim().toLowerCase(),got=new Set(st.got);let h='';for(let i=0;i<=MAXL;i++){const items=N.filter(n=>!n.prof&&n.lv===i&&(!q||n.name.toLowerCase().includes(q))).sort(byName);if(!items.length)continue;h+=`<h3>${esc(LVN[i])}</h3>`+items.map(n=>`<label title="${esc(D[n.id]||'')}"><input type="checkbox" data-id="${n.id}"${got.has(n.id)?' checked':''}><span>${esc(n.name)}</span></label>`).join('')}sList.innerHTML=h||'<p class="hint">Ничего не найдено</p>'}
+function syncSkills(){const got=new Set(st.got);sPanel.querySelectorAll('[data-p]').forEach(x=>x.setAttribute('aria-pressed',PRE[x.dataset.p].every(i=>got.has(i))));document.getElementById('skillsCount').textContent='('+st.got.filter(i=>M[i]&&!M[i].prof).length+')';if(!sPanel.hidden)sList.querySelectorAll('input').forEach(c=>c.checked=got.has(c.dataset.id))}
+function panel(open){sPanel.hidden=!open;sBtn.setAttribute('aria-expanded',open);if(open){renderSkills();sQ.focus()}}
+sBtn.addEventListener('click',()=>panel(sPanel.hidden));
+document.getElementById('skillsDone').addEventListener('click',()=>panel(false));
+document.getElementById('skillsClear').addEventListener('click',()=>{document.getElementById('reset').click();sQ.value='';renderSkills()});
+sQ.addEventListener('input',renderSkills);
+sList.addEventListener('change',e=>{const id=e.target.dataset?.id;if(id)toggle(id)});
+const preOn=(k,g)=>PRE[k].every(i=>g.has(i));
+sPanel.querySelector('.presets').addEventListener('click',e=>{const k=e.target.dataset?.p;if(!k)return;const g=new Set(st.got),before=g.size;
+ if(!preOn(k,g)){set(()=>st.got=[...new Set([...st.got,...PRE[k]])]);msg('Отмечено навыков: '+(st.got.length-before));return}
+ const keep=new Set();for(const j in PRE)if(j!==k&&preOn(j,g)&&!PRE[k].every(i=>PRE[j].includes(i)))PRE[j].forEach(i=>keep.add(i));
+ set(()=>{const drop=x=>{if(!g.has(x))return;g.delete(x);N.filter(n=>n.req.includes(x)).forEach(n=>drop(n.id))};const rm=new Set(PRE[k]);for(const j in PRE)if(j!==k&&preOn(j,new Set(st.got))&&PRE[k].every(i=>PRE[j].includes(i)))PRE[j].forEach(i=>rm.add(i));[...rm].filter(i=>!keep.has(i)).forEach(drop);st.got=[...g]});msg('Снято отметок: '+(before-st.got.length))});
+document.addEventListener('pointerdown',e=>{if(!sPanel.hidden&&!dd.contains(e.target))panel(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!sPanel.hidden){panel(false);sBtn.focus()}});
+
+const msg=t=>{const m=document.getElementById('msg');m.textContent=t;clearTimeout(msg.t);msg.t=setTimeout(()=>m.textContent='',4000)};
+document.getElementById('reset').addEventListener('click',()=>{const n=st.got.length;if(!n){msg('Отмеченных навыков нет, снимать нечего');return}set(()=>st.got=[]);msg('Сняты отметки: '+n+'. Отметки можно поставить заново')});
+document.getElementById('undo').addEventListener('click',()=>{if(!st.goal){msg('Профессия и так не выбрана');return}set(()=>st.goal='');msg('Профессия сброшена, цель: не выбрано')});
+
+
+const box=document.getElementById('sphereBox'),cv=document.getElementById('sphere'),tip=document.getElementById('tip'),board=document.querySelector('.board');
+const maxCol=Math.max(...N.map(n=>n.d));
+const profs=N.filter(n=>n.prof),ga=Math.PI*(3-Math.sqrt(5));
+profs.forEach((n,i)=>{const y=1-2*(i+.5)/profs.length,r=Math.sqrt(1-y*y),t=i*ga;n.v=[Math.cos(t)*r,y,Math.sin(t)*r]});
+const anc={};profs.forEach(p=>{const go=id=>{(anc[id]??=[]).push(p);M[id].req.forEach(go)};p.req.forEach(go)});
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647-.5;
+N.filter(n=>!n.prof).forEach(n=>{const v=[0,0,0];(anc[n.id]||[]).forEach(p=>{v[0]+=p.v[0];v[1]+=p.v[1];v[2]+=p.v[2]});v[0]+=rnd()*.8;v[1]+=rnd()*.8;v[2]+=rnd()*.8;const l=Math.hypot(...v)||1;n.v=v.map(x=>x/l)});
+N.forEach(n=>{const r=n.prof?1:.25+.6*Math.min(n.lv,MAXL)/MAXL;n.p=n.v.map(x=>x*r)});
+let yaw=.6,pitch=-.25,zoom=1,auto=!window.matchMedia?.('(prefers-reduced-motion:reduce)').matches,drag=null,hover=null,proj=[],raf=0;
+const probe=document.createElement('i');probe.style.display='none';document.body.appendChild(probe);const col=v=>{probe.style.color='var('+v+')';return getComputedStyle(probe).color||'#888'};
+function sphereDraw(){
+ if(box.hidden)return;const dpr=devicePixelRatio||1,W=cv.clientWidth,H=cv.clientHeight;if(cv.width!==W*dpr||cv.height!==H*dpr){cv.width=W*dpr;cv.height=H*dpr}
+ const g=cv.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);
+ const R=Math.min(W,H)*.4*zoom,cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch);
+ const got=new Set(st.got),need=st.goal?needSet(st.goal,got):new Set();
+ const P={};N.forEach(n=>{let[x,y,z]=n.p;[x,z]=[x*cy-z*sy,x*sy+z*cy];[y,z]=[y*cp-z*sp,y*sp+z*cp];const f=3/(3-z);P[n.id]={x:W/2+x*R*f,y:H/2+y*R*f,z,f,n}});
+ const C1={got:col('--got'),open:col('--open'),goal:col('--goal'),line:col('--line'),ink:col('--ink'),mute:col('--mute')};
+ const path=new Set();if(st.goal&&M[st.goal]){const go=x=>{if(path.has(x))return;path.add(x);M[x].req.forEach(go)};go(st.goal)}const focus=path.size>0,bg=col('--bg'),F=Math.max(0,Math.min(1,(st.fade??10)/100));
+ N.forEach(n=>n.req.forEach(r=>{const a=P[r],b=P[n.id],on=path.has(r)&&path.has(n.id);const st2=on?(got.has(r)&&got.has(n.id)?'got':'need'):(!focus&&got.has(r)&&got.has(n.id)?'got':'');
+  g.strokeStyle=st2==='got'?C1.got:st2==='need'?C1.goal:C1.line;g.globalAlpha=on?.95:(st2?.9:.18+.12*(a.z+b.z))*(focus?F:1);g.lineWidth=on?2.5:1;g.beginPath();g.moveTo(a.x,a.y);g.lineTo(b.x,b.y);g.stroke()}));
+ g.globalAlpha=1;proj=Object.values(P).sort((a,b)=>a.z-b.z);
+ const open=n=>!got.has(n.id)&&n.req.every(r=>got.has(r));
+ const L=[];for(const q of proj){const n=q.n,inP=path.has(n.id),dim=focus&&!inP,s=(n.prof?6.5:3.8)*q.f*Math.sqrt(zoom)*(inP?1.35:1),c=got.has(n.id)?C1.got:inP?C1.goal:open(n)?C1.open:C1.mute;
+  g.globalAlpha=inP?1:(.35+.65*(q.z+1)/2)*(dim?F:1);g.fillStyle=c;g.beginPath();g.arc(q.x,q.y,s,0,7);g.fill();if(n.id===st.goal){g.globalAlpha=1;g.strokeStyle=C1.goal;g.lineWidth=2.5;g.beginPath();g.arc(q.x,q.y,s+6,0,7);g.stroke()}
+  if(inP?q.z>-.7:((!focus||F>=.5)&&n.prof&&q.z>-.1)||n===hover)L.push({n,q,s,inP})}
+ g.globalAlpha=1;g.textAlign='center';g.lineJoin='round';const pri=o=>(o.n.id===st.goal?4:o.inP?3:o.n===hover?2:0)+(o.q.z+1)/4;L.sort((a,b)=>pri(b)-pri(a));const placed=[],out=[];
+ for(const o of L){const{n,q,s,inP}=o;const fs=(n.id===st.goal?17:inP?(n.prof?14:13):(n.prof?12:11))*(st.txt??1)*(inP?(st.ptxt??1):1);g.font=(n.id===st.goal?'700 ':inP?(n.prof?'700 ':'600 '):(n.prof?'500 ':''))+fs+'px Rubik,sans-serif';const w=g.measureText(n.name).width+6,h=fs+4;
+  const cands=[];for(const k of [0,1,2,3,4,5,6])for(const dx of [0,-(w/2+s+6),w/2+s+6])for(const dy of (dx?[(fs/2-2)+(k%2?h:-h)*Math.ceil(k/2)]:[-s-7-h*Math.ceil(k/2)*(k%2?0:1),s+fs+6+h*Math.floor(k/2)]))cands.push([dx,dy]);let y=null,x=q.x;for(const[dx,dy]of cands){const bx={x:q.x+dx-w/2,y:q.y+dy-fs,w,h};if(!placed.some(p=>bx.x<p.x+p.w&&p.x<bx.x+bx.w&&bx.y<p.y+p.h&&p.y<bx.y+bx.h)){y=q.y+dy;x=q.x+dx;placed.push(bx);break}}
+  if(y===null){if(pri(o)<3)continue;y=q.y-s-7}out.push({o,x,y,font:g.font})}
+ for(const{o:{n,inP},x,y,font}of out.reverse()){g.globalAlpha=focus&&!inP&&n!==hover?F:1;g.font=font;g.lineWidth=5;g.strokeStyle=bg;g.strokeText(n.name,x,y);g.fillStyle=inP?(got.has(n.id)?C1.got:C1.goal):C1.ink;g.fillText(n.name,x,y)}
+ g.globalAlpha=1;
+}
+function loop(){if(auto&&!drag&&!hover)yaw+=.0008*(st.spin??1);sphereDraw();raf=box.hidden?0:requestAnimationFrame(loop)}
+function pick(e){const r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;let best=null,bd=14;for(const q of proj){const d=Math.hypot(q.x-x,q.y-y);if(d<bd&&q.z>-.6){bd=d;best=q.n}}return best}
+cv.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,moved:0};cv.setPointerCapture(e.pointerId);cv.style.cursor='grabbing'});
+cv.addEventListener('pointermove',e=>{if(drag){const dx=e.clientX-drag.x,dy=e.clientY-drag.y;drag.moved+=Math.abs(dx)+Math.abs(dy);yaw+=dx*.008;pitch=Math.max(-1.4,Math.min(1.4,pitch+dy*.008));drag.x=e.clientX;drag.y=e.clientY;if(!raf)sphereDraw();return}
+ const n=pick(e);hover=n;if(n){const r=box.getBoundingClientRect();tip.style.display='block';tip.textContent=n.name+(n.prof?' · '+(C[st.country]?pay(n.id):'нужна страна для зарплаты'):(D[n.id]?' — '+D[n.id]:''));tip.style.left=Math.min(e.clientX-r.left+14,r.width-270)+'px';tip.style.top=(e.clientY-r.top+14)+'px'}else tip.style.display='none';if(!raf)sphereDraw()});
+cv.addEventListener('pointerleave',()=>{hover=null;tip.style.display='none'});
+cv.addEventListener('pointerup',e=>{cv.style.cursor='grab';const m=drag?.moved||0;drag=null;if(m<6){const n=pick(e);if(n){if(n.prof)set(()=>st.goal=st.goal===n.id?'':n.id);else toggle(n.id)}}});
+cv.addEventListener('wheel',e=>{e.preventDefault();zoom=Math.max(.6,Math.min(2.5,zoom*(e.deltaY<0?1.1:.9)));if(!raf)sphereDraw()},{passive:false});
+function view(v){const sp=v==='sphere';box.hidden=!sp;board.hidden=sp;document.getElementById('tTree').setAttribute('aria-pressed',!sp);document.getElementById('tSphere').setAttribute('aria-pressed',sp);
+ document.getElementById('tabHint').textContent=sp?'Крути мышкой или пальцем, колесо меняет масштаб. Клик по большой точке выбирает профессию, по маленькой отмечает навык.':'';st.view=v;save();if(!sp)reqTree();document.getElementById('spinL').hidden=!sp;document.getElementById('fadeL').hidden=!sp;if(sp&&!raf)loop()}
+const spinI=document.getElementById('spin'),spinV=document.getElementById('spinV');const showSpin=()=>{spinI.value=st.spin??1;spinV.textContent=(+spinI.value?spinI.value+'×':'стоп')};spinI.addEventListener('input',()=>{st.spin=+spinI.value;showSpin();save()});showSpin();
+for(const[id,key]of[['txtS','txt'],['ptxtS','ptxt']]){const el=document.getElementById(id),out=document.getElementById(id.replace('S','V'));const show=()=>{el.value=st[key]??1;out.textContent=Math.round(el.value*100)+'%'};el.addEventListener('input',()=>{st[key]=+el.value;show();save();reqTree();if(!raf)sphereDraw()});show()}
+const fadeI=document.getElementById('fade'),fadeV=document.getElementById('fadeV');const showFade=()=>{fadeI.value=st.fade??10;fadeV.textContent=fadeI.value+'%'};fadeI.addEventListener('input',()=>{st.fade=+fadeI.value;showFade();save();if(!raf)sphereDraw()});showFade();
+document.getElementById('tTree').addEventListener('click',()=>view('tree'));
+document.getElementById('tSphere').addEventListener('click',()=>view('sphere'));
+const ro=new ResizeObserver(()=>{if(!raf)sphereDraw()});ro.observe(cv);
+const start=d=>{if(d&&d.got){st=d;if(st.country&&!C[st.country])st.country='';st.got=st.got.filter(i=>M[i]);if(st.goal&&!M[st.goal])st.goal=''}draw()};
+h?.ready?h.ready(start):start(h?.data??null);
+if(st.view==='sphere')view('sphere');
+}
+</script>
+</body>
+</html>

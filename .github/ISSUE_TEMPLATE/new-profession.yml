@@ -1,0 +1,23 @@
+name: Новая профессия
+description: Профессии нет в древе
+title: "[Профессия] "
+labels: ["данные", "профессия"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Профессия
+    validations:
+      required: true
+  - type: textarea
+    id: path
+    attributes:
+      label: Путь к ней
+      description: Что нужно выучить и пройти, по порядку
+    validations:
+      required: true
+  - type: input
+    id: salary
+    attributes:
+      label: Зарплата, если знаете
+      placeholder: 40 000 грн в месяц, Украина, источник…

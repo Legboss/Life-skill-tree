@@ -1,0 +1,35 @@
+name: Предложить шаг к профессии
+description: Чего не хватает на пути к профессии
+title: "[Шаг] "
+labels: ["данные", "шаг"]
+body:
+  - type: input
+    id: profession
+    attributes:
+      label: Профессия
+      placeholder: Актёр
+    validations:
+      required: true
+  - type: textarea
+    id: step
+    attributes:
+      label: Что добавить или изменить
+      description: Название шага и что именно там учить
+      placeholder: Сценическое фехтование — постановочные драки, шпага, работа с партнёром
+    validations:
+      required: true
+  - type: input
+    id: after
+    attributes:
+      label: После какого шага он идёт
+      placeholder: После «Актёрское мастерство»
+  - type: dropdown
+    id: level
+    attributes:
+      label: Уровень
+      options: ["9 классов", "10–11 классы", "Училище, курсы, допуски", "Колледж, техникум", "Университет", "Магистратура, резидентура", "Аспирантура", "Не знаю"]
+  - type: input
+    id: source
+    attributes:
+      label: Источник
+      description: Программа обучения, вакансии, стандарт профессии

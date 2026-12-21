@@ -1,0 +1,2536 @@
+[
+  {
+    "id": "P_em",
+    "name": "Электромеханик",
+    "requires": [
+      "P_electric",
+      "elmach"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_devops",
+    "name": "DevOps-инженер",
+    "requires": [
+      "cloud",
+      "net"
+    ],
+    "payFactor": 1.9
+  },
+  {
+    "id": "P_neteng",
+    "name": "Сетевой инженер",
+    "requires": [
+      "P_sys",
+      "route"
+    ],
+    "payFactor": 1.4
+  },
+  {
+    "id": "P_da",
+    "name": "Аналитик данных",
+    "requires": [
+      "bi",
+      "stats"
+    ],
+    "payFactor": 1.3
+  },
+  {
+    "id": "P_nurse",
+    "name": "Медсестра / медбрат",
+    "requires": [
+      "nursing",
+      "comm"
+    ],
+    "payFactor": 0.85
+  },
+  {
+    "id": "P_doc",
+    "name": "Семейный врач (терапевт)",
+    "requires": [
+      "famMed",
+      "comm"
+    ],
+    "payFactor": 1.6
+  },
+  {
+    "id": "P_pharm",
+    "name": "Фармацевт",
+    "requires": [
+      "pharma"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_welder",
+    "name": "Сварщик",
+    "requires": [
+      "weldCert",
+      "weldPract"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_electric",
+    "name": "Электрик",
+    "requires": [
+      "elInstall"
+    ],
+    "payFactor": 0.95
+  },
+  {
+    "id": "P_automech",
+    "name": "Автомеханик",
+    "requires": [
+      "diag",
+      "autoTools"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_cook",
+    "name": "Повар",
+    "requires": [
+      "kitchenPract"
+    ],
+    "payFactor": 0.75
+  },
+  {
+    "id": "P_design",
+    "name": "Дизайнер",
+    "requires": [
+      "designPortf",
+      "designTools",
+      "comm"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_photo",
+    "name": "Фотограф",
+    "requires": [
+      "photoBiz"
+    ],
+    "payFactor": 0.75
+  },
+  {
+    "id": "P_video",
+    "name": "Видеомонтажёр",
+    "requires": [
+      "color",
+      "motion"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_sales",
+    "name": "Менеджер по продажам",
+    "requires": [
+      "salesNeg"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_mkt",
+    "name": "Маркетолог",
+    "requires": [
+      "digital"
+    ],
+    "payFactor": 1.15
+  },
+  {
+    "id": "P_law",
+    "name": "Юрист",
+    "requires": [
+      "lawfac"
+    ],
+    "payFactor": 1.3
+  },
+  {
+    "id": "P_biz",
+    "name": "Предприниматель",
+    "requires": [
+      "sales",
+      "manage",
+      "tax"
+    ],
+    "payFactor": 1.8
+  },
+  {
+    "id": "P_pilot",
+    "name": "Пилот",
+    "requires": [
+      "atpl"
+    ],
+    "payFactor": 2.2
+  },
+  {
+    "id": "P_avtech",
+    "name": "Авиатехник",
+    "requires": [
+      "part66"
+    ],
+    "payFactor": 1.3
+  },
+  {
+    "id": "P_fire",
+    "name": "Пожарный-спасатель",
+    "requires": [
+      "fireDuty",
+      "med"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_police",
+    "name": "Полицейский",
+    "requires": [
+      "policeIntern",
+      "drive"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_mil",
+    "name": "Военнослужащий (базовая служба)",
+    "requires": [
+      "milTrain"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_operator",
+    "name": "Оператор пульта охраны",
+    "requires": [
+      "alarm",
+      "opsSoft",
+      "stress"
+    ],
+    "payFactor": 0.75
+  },
+  {
+    "id": "P_mason",
+    "name": "Каменщик",
+    "requires": [
+      "masonPract",
+      "fit"
+    ],
+    "payFactor": 0.95
+  },
+  {
+    "id": "P_arch",
+    "name": "Архитектор",
+    "requires": [
+      "archFac",
+      "cad"
+    ],
+    "payFactor": 1.2
+  },
+  {
+    "id": "P_foreman",
+    "name": "Прораб",
+    "requires": [
+      "build",
+      "manage"
+    ],
+    "payFactor": 1.3
+  },
+  {
+    "id": "P_bio",
+    "name": "Биолог",
+    "requires": [
+      "biofac",
+      "lab"
+    ],
+    "payFactor": 0.95
+  },
+  {
+    "id": "P_chemlab",
+    "name": "Химик-лаборант",
+    "requires": [
+      "lab",
+      "safe"
+    ],
+    "payFactor": 0.8
+  },
+  {
+    "id": "P_astro",
+    "name": "Астроном",
+    "requires": [
+      "astro",
+      "research"
+    ],
+    "payFactor": 1.1
+  },
+  {
+    "id": "P_agro",
+    "name": "Агроном",
+    "requires": [
+      "agro"
+    ],
+    "payFactor": 0.95
+  },
+  {
+    "id": "P_farmer",
+    "name": "Фермер",
+    "requires": [
+      "agroTech",
+      "farmBiz"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_sailor",
+    "name": "Моряк",
+    "requires": [
+      "stcw"
+    ],
+    "payFactor": 1.3
+  },
+  {
+    "id": "P_shipmech",
+    "name": "Судовой механик",
+    "requires": [
+      "shipEng"
+    ],
+    "payFactor": 2
+  },
+  {
+    "id": "P_captain",
+    "name": "Капитан судна",
+    "requires": [
+      "P_sailor",
+      "seaExp",
+      "manage"
+    ],
+    "payFactor": 3
+  },
+  {
+    "id": "P_psy",
+    "name": "Психолог",
+    "requires": [
+      "psyPract"
+    ],
+    "payFactor": 0.95
+  },
+  {
+    "id": "P_journ",
+    "name": "Журналист",
+    "requires": [
+      "media",
+      "pc"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_transl",
+    "name": "Переводчик",
+    "requires": [
+      "transl",
+      "lang2"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_hair",
+    "name": "Парикмахер",
+    "requires": [
+      "colorist",
+      "comm"
+    ],
+    "payFactor": 0.7
+  },
+  {
+    "id": "P_plumb",
+    "name": "Сантехник",
+    "requires": [
+      "plumbPract"
+    ],
+    "payFactor": 0.95
+  },
+  {
+    "id": "P_vet",
+    "name": "Ветеринар",
+    "requires": [
+      "vetfac"
+    ],
+    "payFactor": 0.95
+  },
+  {
+    "id": "P_dent",
+    "name": "Стоматолог",
+    "requires": [
+      "dentfac",
+      "firstaid"
+    ],
+    "payFactor": 1.5
+  },
+  {
+    "id": "P_bank",
+    "name": "Банковский специалист",
+    "requires": [
+      "finance",
+      "comm"
+    ],
+    "payFactor": 1.2
+  },
+  {
+    "id": "P_logist",
+    "name": "Логист",
+    "requires": [
+      "incoterms",
+      "logSoft",
+      "engB"
+    ],
+    "payFactor": 1.05
+  },
+  {
+    "id": "P_steward",
+    "name": "Бортпроводник",
+    "requires": [
+      "engB",
+      "firstaid",
+      "comm",
+      "swim"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_train",
+    "name": "Машинист поезда",
+    "requires": [
+      "railPract",
+      "med"
+    ],
+    "payFactor": 1.2
+  },
+  {
+    "id": "P_tractor",
+    "name": "Тракторист-механизатор",
+    "requires": [
+      "tractor",
+      "farm"
+    ],
+    "payFactor": 0.85
+  },
+  {
+    "id": "P_social",
+    "name": "Социальный работник",
+    "requires": [
+      "socPract"
+    ],
+    "payFactor": 0.7
+  },
+  {
+    "id": "P_econ",
+    "name": "Экономист",
+    "requires": [
+      "econ",
+      "stats",
+      "pc"
+    ],
+    "payFactor": 1.1
+  },
+  {
+    "id": "P_game",
+    "name": "Геймдизайнер",
+    "requires": [
+      "gamedes",
+      "comm"
+    ],
+    "payFactor": 1.3
+  },
+  {
+    "id": "P_master",
+    "name": "Мастер-электрик",
+    "requires": [
+      "P_electric",
+      "manage"
+    ],
+    "payFactor": 1.25
+  },
+  {
+    "id": "P_lead",
+    "name": "Тимлид разработки",
+    "requires": [
+      "P_dev",
+      "manage"
+    ],
+    "payFactor": 2.2
+  },
+  {
+    "id": "P_cto",
+    "name": "Технический директор (CTO)",
+    "requires": [
+      "P_lead",
+      "econ"
+    ],
+    "payFactor": 3
+  },
+  {
+    "id": "P_chiefdoc",
+    "name": "Главврач",
+    "requires": [
+      "P_doc",
+      "manage",
+      "lawbase"
+    ],
+    "payFactor": 2.2
+  },
+  {
+    "id": "P_kvs",
+    "name": "Командир воздушного судна",
+    "requires": [
+      "P_pilot",
+      "manage"
+    ],
+    "payFactor": 3
+  },
+  {
+    "id": "P_director",
+    "name": "Директор школы",
+    "requires": [
+      "P_teach",
+      "manage",
+      "lawbase"
+    ],
+    "payFactor": 1.3
+  },
+  {
+    "id": "P_secchief",
+    "name": "Начальник пульта охраны",
+    "requires": [
+      "P_operator",
+      "manage"
+    ],
+    "payFactor": 1.2
+  },
+  {
+    "id": "P_chef",
+    "name": "Шеф-повар",
+    "requires": [
+      "P_cook",
+      "manage"
+    ],
+    "payFactor": 1.3
+  },
+  {
+    "id": "P_chiefeng",
+    "name": "Главный инженер",
+    "requires": [
+      "P_eng",
+      "manage"
+    ],
+    "payFactor": 1.8
+  },
+  {
+    "id": "P_ciso",
+    "name": "Руководитель ИБ (CISO)",
+    "requires": [
+      "P_sec",
+      "manage"
+    ],
+    "payFactor": 2.6
+  },
+  {
+    "id": "P_blogger",
+    "name": "Видеоблогер",
+    "requires": [
+      "vedit",
+      "smm",
+      "speech"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_esport",
+    "name": "Киберспортсмен",
+    "requires": [
+      "esComp",
+      "engB"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_drone",
+    "name": "Оператор дронов",
+    "requires": [
+      "droneTech"
+    ],
+    "payFactor": 1.2
+  },
+  {
+    "id": "P_solar",
+    "name": "Монтажник солнечных станций",
+    "requires": [
+      "solar"
+    ],
+    "payFactor": 1.15
+  },
+  {
+    "id": "P_alp",
+    "name": "Промышленный альпинист",
+    "requires": [
+      "alpCert"
+    ],
+    "payFactor": 1.3
+  },
+  {
+    "id": "P_3d",
+    "name": "3D-моделлер и аниматор",
+    "requires": [
+      "anim",
+      "render3d"
+    ],
+    "payFactor": 1.2
+  },
+  {
+    "id": "P_ai",
+    "name": "Инженер ИИ",
+    "requires": [
+      "dl",
+      "cloud"
+    ],
+    "payFactor": 2.2
+  },
+  {
+    "id": "P_prompt",
+    "name": "Промпт-инженер",
+    "requires": [
+      "evals",
+      "engB"
+    ],
+    "payFactor": 1.4
+  },
+  {
+    "id": "P_robot",
+    "name": "Робототехник",
+    "requires": [
+      "robot"
+    ],
+    "payFactor": 1.6
+  },
+  {
+    "id": "P_store",
+    "name": "Кладовщик",
+    "requires": [
+      "inventory",
+      "whSoft",
+      "labor"
+    ],
+    "payFactor": 0.75
+  },
+  {
+    "id": "P_forklift",
+    "name": "Водитель погрузчика",
+    "requires": [
+      "forkPract"
+    ],
+    "payFactor": 0.85
+  },
+  {
+    "id": "P_customs",
+    "name": "Таможенный брокер",
+    "requires": [
+      "customs"
+    ],
+    "payFactor": 1.2
+  },
+  {
+    "id": "P_eco",
+    "name": "Эколог",
+    "requires": [
+      "ecology",
+      "lab"
+    ],
+    "payFactor": 0.95
+  },
+  {
+    "id": "P_coach",
+    "name": "Фитнес-тренер",
+    "requires": [
+      "coach",
+      "comm"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_jewel",
+    "name": "Ювелир",
+    "requires": [
+      "gem",
+      "jewelPract"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_dog",
+    "name": "Кинолог",
+    "requires": [
+      "dogPract",
+      "fit"
+    ],
+    "payFactor": 0.85
+  },
+  {
+    "id": "P_surg",
+    "name": "Хирург",
+    "requires": [
+      "surg",
+      "comm"
+    ],
+    "payFactor": 2,
+    "payLike": "P_doc"
+  },
+  {
+    "id": "P_anest",
+    "name": "Анестезиолог-реаниматолог",
+    "requires": [
+      "anest",
+      "comm"
+    ],
+    "payFactor": 2,
+    "payLike": "P_doc"
+  },
+  {
+    "id": "P_cardio",
+    "name": "Кардиолог",
+    "requires": [
+      "cardio",
+      "comm"
+    ],
+    "payFactor": 1.9,
+    "payLike": "P_doc"
+  },
+  {
+    "id": "P_neuro",
+    "name": "Невролог",
+    "requires": [
+      "neuro",
+      "comm"
+    ],
+    "payFactor": 1.7,
+    "payLike": "P_doc"
+  },
+  {
+    "id": "P_ped",
+    "name": "Педиатр",
+    "requires": [
+      "ped",
+      "comm"
+    ],
+    "payFactor": 1.5,
+    "payLike": "P_doc"
+  },
+  {
+    "id": "P_obgyn",
+    "name": "Акушер-гинеколог",
+    "requires": [
+      "obgyn",
+      "comm"
+    ],
+    "payFactor": 1.8,
+    "payLike": "P_doc"
+  },
+  {
+    "id": "P_ophth",
+    "name": "Офтальмолог",
+    "requires": [
+      "ophth",
+      "comm"
+    ],
+    "payFactor": 1.8,
+    "payLike": "P_doc"
+  },
+  {
+    "id": "P_psychiatrist",
+    "name": "Психиатр",
+    "requires": [
+      "psychiatry",
+      "comm"
+    ],
+    "payFactor": 1.7,
+    "payLike": "P_doc"
+  },
+  {
+    "id": "P_radio",
+    "name": "Рентгенолог",
+    "requires": [
+      "radio",
+      "comm"
+    ],
+    "payFactor": 1.8,
+    "payLike": "P_doc"
+  },
+  {
+    "id": "P_emerg",
+    "name": "Врач скорой и неотложной помощи",
+    "requires": [
+      "emerg",
+      "comm"
+    ],
+    "payFactor": 1.7,
+    "payLike": "P_doc"
+  },
+  {
+    "id": "P_paramed",
+    "name": "Фельдшер скорой помощи",
+    "requires": [
+      "paramed",
+      "drive"
+    ],
+    "payFactor": 0.95
+  },
+  {
+    "id": "P_qa",
+    "name": "QA-тестировщик",
+    "requires": [
+      "testDesign",
+      "sql"
+    ],
+    "payFactor": 1.2
+  },
+  {
+    "id": "P_ux",
+    "name": "UX-дизайнер",
+    "requires": [
+      "uxCase",
+      "comm"
+    ],
+    "payFactor": 1.4
+  },
+  {
+    "id": "P_dba",
+    "name": "Администратор баз данных",
+    "requires": [
+      "dbadmin"
+    ],
+    "payFactor": 1.7
+  },
+  {
+    "id": "P_massage",
+    "name": "Массажист",
+    "requires": [
+      "massPract",
+      "comm"
+    ],
+    "payFactor": 0.8
+  },
+  {
+    "id": "P_bar",
+    "name": "Бармен",
+    "requires": [
+      "barPract"
+    ],
+    "payFactor": 0.7
+  },
+  {
+    "id": "P_pastry",
+    "name": "Кондитер",
+    "requires": [
+      "pastry",
+      "haccp"
+    ],
+    "payFactor": 0.8
+  },
+  {
+    "id": "P_stylist",
+    "name": "Стилист",
+    "requires": [
+      "styleCourse"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_bee",
+    "name": "Пчеловод",
+    "requires": [
+      "apiary"
+    ],
+    "payFactor": 0.8
+  },
+  {
+    "id": "P_restor",
+    "name": "Реставратор",
+    "requires": [
+      "restorPract"
+    ],
+    "payFactor": 0.95
+  },
+  {
+    "id": "P_sound",
+    "name": "Звукорежиссёр студии",
+    "requires": [
+      "master"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_live",
+    "name": "Звукорежиссёр живого звука",
+    "requires": [
+      "live",
+      "mix"
+    ],
+    "payFactor": 0.95
+  },
+  {
+    "id": "P_sdesign",
+    "name": "Саунд-дизайнер",
+    "requires": [
+      "post"
+    ],
+    "payFactor": 1.2
+  },
+  {
+    "id": "P_voice",
+    "name": "Диктор",
+    "requires": [
+      "voiceStudio"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_cctv",
+    "name": "Монтажник видеонаблюдения",
+    "requires": [
+      "cctvSoft"
+    ],
+    "payFactor": 0.95
+  },
+  {
+    "id": "P_lowv",
+    "name": "Инженер слаботочных систем",
+    "requires": [
+      "lowv",
+      "draw"
+    ],
+    "payFactor": 1.3
+  },
+  {
+    "id": "P_bus",
+    "name": "Водитель автобуса",
+    "requires": [
+      "busPract"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_taxi",
+    "name": "Таксист",
+    "requires": [
+      "taxiPract"
+    ],
+    "payFactor": 0.85
+  },
+  {
+    "id": "P_courier",
+    "name": "Курьер (пеший или вело)",
+    "requires": [
+      "fit",
+      "pc"
+    ],
+    "payFactor": 0.75
+  },
+  {
+    "id": "P_courierCar",
+    "name": "Курьер на авто",
+    "requires": [
+      "P_courier",
+      "drive"
+    ],
+    "payFactor": 0.85
+  },
+  {
+    "id": "P_atc",
+    "name": "Авиадиспетчер",
+    "requires": [
+      "atcSchool"
+    ],
+    "payFactor": 2.2
+  },
+  {
+    "id": "P_lep",
+    "name": "Электромонтёр ЛЭП",
+    "requires": [
+      "lep"
+    ],
+    "payFactor": 1.2
+  },
+  {
+    "id": "P_boiler",
+    "name": "Оператор котельной",
+    "requires": [
+      "boilerCert",
+      "firstaid"
+    ],
+    "payFactor": 0.85
+  },
+  {
+    "id": "P_nuke",
+    "name": "Инженер АЭС",
+    "requires": [
+      "nuke"
+    ],
+    "payFactor": 1.6
+  },
+  {
+    "id": "P_notary",
+    "name": "Нотариус",
+    "requires": [
+      "notary"
+    ],
+    "payFactor": 2
+  },
+  {
+    "id": "P_judge",
+    "name": "Судья",
+    "requires": [
+      "P_law",
+      "judgeTr"
+    ],
+    "payFactor": 2.2
+  },
+  {
+    "id": "P_invest",
+    "name": "Следователь",
+    "requires": [
+      "invest"
+    ],
+    "payFactor": 1.1
+  },
+  {
+    "id": "P_kinder",
+    "name": "Воспитатель детского сада",
+    "requires": [
+      "kinderPract"
+    ],
+    "payFactor": 0.7
+  },
+  {
+    "id": "P_logoped",
+    "name": "Логопед",
+    "requires": [
+      "speechth"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_roof",
+    "name": "Кровельщик",
+    "requires": [
+      "roofTypes",
+      "rope"
+    ],
+    "payFactor": 0.95
+  },
+  {
+    "id": "P_tile",
+    "name": "Плиточник",
+    "requires": [
+      "tilePract"
+    ],
+    "payFactor": 1.1
+  },
+  {
+    "id": "P_gas",
+    "name": "Газовщик (сантехник-газовщик)",
+    "requires": [
+      "gas"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_mobile",
+    "name": "Мобильный разработчик",
+    "requires": [
+      "mobile",
+      "engB"
+    ],
+    "payFactor": 1.7
+  },
+  {
+    "id": "P_onec",
+    "name": "Программист 1С",
+    "requires": [
+      "onec"
+    ],
+    "payFactor": 1.6
+  },
+  {
+    "id": "P_docker",
+    "name": "Докер-механизатор",
+    "requires": [
+      "portCert"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_seapilot",
+    "name": "Морской лоцман",
+    "requires": [
+      "pilotSea"
+    ],
+    "payFactor": 3
+  },
+  {
+    "id": "P_realtor",
+    "name": "Риелтор",
+    "requires": [
+      "realty"
+    ],
+    "payFactor": 1.1
+  },
+  {
+    "id": "P_insur",
+    "name": "Страховой агент",
+    "requires": [
+      "insur"
+    ],
+    "payFactor": 0.95
+  },
+  {
+    "id": "P_aqa",
+    "name": "Инженер по автотестам (AQA)",
+    "requires": [
+      "P_qa",
+      "autoTest"
+    ],
+    "payFactor": 1.6
+  },
+  {
+    "id": "P_seam",
+    "name": "Швея",
+    "requires": [
+      "sewPract"
+    ],
+    "payFactor": 0.65
+  },
+  {
+    "id": "P_tailor",
+    "name": "Портной",
+    "requires": [
+      "P_seam",
+      "tailor"
+    ],
+    "payFactor": 0.85
+  },
+  {
+    "id": "P_carp",
+    "name": "Столяр",
+    "requires": [
+      "woodPract"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_furn",
+    "name": "Мебельщик",
+    "requires": [
+      "furn"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_midwife",
+    "name": "Акушерка",
+    "requires": [
+      "midwife",
+      "comm"
+    ],
+    "payFactor": 0.85
+  },
+  {
+    "id": "P_orderly",
+    "name": "Санитар",
+    "requires": [
+      "fit",
+      "firstaid"
+    ],
+    "payFactor": 0.55
+  },
+  {
+    "id": "P_medlab",
+    "name": "Лаборант-медик",
+    "requires": [
+      "medlab"
+    ],
+    "payFactor": 0.8
+  },
+  {
+    "id": "P_cnc",
+    "name": "Оператор станков ЧПУ",
+    "requires": [
+      "cnc",
+      "labor"
+    ],
+    "payFactor": 1.05
+  },
+  {
+    "id": "P_repair",
+    "name": "Мастер по ремонту техники",
+    "requires": [
+      "repair",
+      "comm"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_guard",
+    "name": "Охранник (с лицензией)",
+    "requires": [
+      "guardLic"
+    ],
+    "payFactor": 0.75
+  },
+  {
+    "id": "P_cit",
+    "name": "Инкассатор",
+    "requires": [
+      "cit"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_rescuer",
+    "name": "Спасатель ГСЧС",
+    "requires": [
+      "rescue",
+      "med"
+    ],
+    "payFactor": 0.95
+  },
+  {
+    "id": "P_guardShop",
+    "name": "Охранник в супермаркете",
+    "requires": [
+      "fit",
+      "comm"
+    ],
+    "payFactor": 0.6
+  },
+  {
+    "id": "P_parking",
+    "name": "Охранник автостоянки (парковщик)",
+    "requires": [
+      "comm",
+      "pc"
+    ],
+    "payFactor": 0.55
+  },
+  {
+    "id": "P_laborer",
+    "name": "Разнорабочий",
+    "requires": [
+      "fit"
+    ],
+    "payFactor": 0.6
+  },
+  {
+    "id": "P_carwash",
+    "name": "Автомойщик",
+    "requires": [
+      "fit"
+    ],
+    "payFactor": 0.55
+  },
+  {
+    "id": "P_promo",
+    "name": "Промоутер",
+    "requires": [
+      "comm"
+    ],
+    "payFactor": 0.5
+  },
+  {
+    "id": "P_maid",
+    "name": "Горничная",
+    "requires": [
+      "fit"
+    ],
+    "payFactor": 0.55
+  },
+  {
+    "id": "P_hotelAdm",
+    "name": "Администратор отеля",
+    "requires": [
+      "hotelPract"
+    ],
+    "payFactor": 0.85
+  },
+  {
+    "id": "P_nanny",
+    "name": "Няня",
+    "requires": [
+      "firstaid",
+      "comm"
+    ],
+    "payFactor": 0.6
+  },
+  {
+    "id": "P_carer",
+    "name": "Сиделка",
+    "requires": [
+      "carerCourse"
+    ],
+    "payFactor": 0.6
+  },
+  {
+    "id": "P_nails",
+    "name": "Мастер маникюра",
+    "requires": [
+      "nailsDesign",
+      "comm"
+    ],
+    "payFactor": 0.75
+  },
+  {
+    "id": "P_florist",
+    "name": "Флорист",
+    "requires": [
+      "floraPract"
+    ],
+    "payFactor": 0.65
+  },
+  {
+    "id": "P_guide",
+    "name": "Экскурсовод",
+    "requires": [
+      "guide",
+      "engB"
+    ],
+    "payFactor": 0.75
+  },
+  {
+    "id": "P_crane",
+    "name": "Крановщик",
+    "requires": [
+      "crane",
+      "med"
+    ],
+    "payFactor": 1.15
+  },
+  {
+    "id": "P_windows",
+    "name": "Монтажник окон",
+    "requires": [
+      "winPract"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_geodesist",
+    "name": "Геодезист",
+    "requires": [
+      "geo",
+      "cad"
+    ],
+    "payFactor": 1.1
+  },
+  {
+    "id": "P_meteo",
+    "name": "Метеоролог",
+    "requires": [
+      "meteo",
+      "stats"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_landscape",
+    "name": "Ландшафтный дизайнер",
+    "requires": [
+      "landscape",
+      "comm"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_hr",
+    "name": "HR-менеджер",
+    "requires": [
+      "hrTools"
+    ],
+    "payFactor": 1.1
+  },
+  {
+    "id": "P_ba",
+    "name": "Бизнес-аналитик",
+    "requires": [
+      "ba",
+      "engB"
+    ],
+    "payFactor": 1.5
+  },
+  {
+    "id": "P_pm",
+    "name": "Менеджер проектов",
+    "requires": [
+      "pmCert"
+    ],
+    "payFactor": 1.5
+  },
+  {
+    "id": "P_product",
+    "name": "Продакт-менеджер",
+    "requires": [
+      "product"
+    ],
+    "payFactor": 2
+  },
+  {
+    "id": "P_audit",
+    "name": "Аудитор",
+    "requires": [
+      "audit"
+    ],
+    "payFactor": 1.6
+  },
+  {
+    "id": "P_callc",
+    "name": "Оператор колл-центра",
+    "requires": [
+      "comm",
+      "pc"
+    ],
+    "payFactor": 0.6
+  },
+  {
+    "id": "P_barista",
+    "name": "Бариста",
+    "requires": [
+      "baristaPract"
+    ],
+    "payFactor": 0.6
+  },
+  {
+    "id": "P_baker",
+    "name": "Пекарь",
+    "requires": [
+      "bake",
+      "haccp"
+    ],
+    "payFactor": 0.7
+  },
+  {
+    "id": "P_somm",
+    "name": "Сомелье",
+    "requires": [
+      "sommCert"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_cosmet",
+    "name": "Косметолог",
+    "requires": [
+      "cosmet",
+      "comm"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_makeup",
+    "name": "Визажист",
+    "requires": [
+      "makeupPract",
+      "comm"
+    ],
+    "payFactor": 0.75
+  },
+  {
+    "id": "P_tattoo",
+    "name": "Тату-мастер",
+    "requires": [
+      "tattooApp"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_interior",
+    "name": "Дизайнер интерьеров",
+    "requires": [
+      "interior",
+      "comm"
+    ],
+    "payFactor": 1.1
+  },
+  {
+    "id": "P_librarian",
+    "name": "Библиотекарь",
+    "requires": [
+      "libDigital"
+    ],
+    "payFactor": 0.6
+  },
+  {
+    "id": "P_copy",
+    "name": "Копирайтер",
+    "requires": [
+      "copy"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_seo",
+    "name": "SEO-специалист",
+    "requires": [
+      "seo"
+    ],
+    "payFactor": 1.2
+  },
+  {
+    "id": "P_hvac",
+    "name": "Мастер по кондиционерам",
+    "requires": [
+      "hvacCert"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_lift",
+    "name": "Механик лифтов",
+    "requires": [
+      "lift"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_groom",
+    "name": "Грумер",
+    "requires": [
+      "groomCourse",
+      "comm"
+    ],
+    "payFactor": 0.75
+  },
+  {
+    "id": "P_signint",
+    "name": "Сурдопереводчик",
+    "requires": [
+      "signPract"
+    ],
+    "payFactor": 0.8
+  },
+  {
+    "id": "P_taxidisp",
+    "name": "Диспетчер такси",
+    "requires": [
+      "comm",
+      "pc"
+    ],
+    "payFactor": 0.6
+  },
+  {
+    "id": "P_butcher",
+    "name": "Мясник",
+    "requires": [
+      "butcher"
+    ],
+    "payFactor": 0.7
+  },
+  {
+    "id": "P_fisher",
+    "name": "Рыбак",
+    "requires": [
+      "fishBoat"
+    ],
+    "payFactor": 0.7
+  },
+  {
+    "id": "P_forester",
+    "name": "Лесник",
+    "requires": [
+      "forestCollege",
+      "fit"
+    ],
+    "payFactor": 0.65
+  },
+  {
+    "id": "P_sportcoach",
+    "name": "Тренер спортивной секции",
+    "requires": [
+      "sportCoach"
+    ],
+    "payFactor": 0.8
+  },
+  {
+    "id": "P_counselor",
+    "name": "Вожатый в лагере",
+    "requires": [
+      "comm",
+      "firstaid"
+    ],
+    "payFactor": 0.5
+  },
+  {
+    "id": "P_postman",
+    "name": "Почтальон",
+    "requires": [
+      "fit",
+      "pc"
+    ],
+    "payFactor": 0.55
+  },
+  {
+    "id": "P_taster",
+    "name": "Дегустатор (чай, кофе)",
+    "requires": [
+      "tasteCert"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_perfumer",
+    "name": "Парфюмер",
+    "requires": [
+      "perfume"
+    ],
+    "payFactor": 1.8
+  },
+  {
+    "id": "P_diverweld",
+    "name": "Водолаз-сварщик",
+    "requires": [
+      "uwWeld"
+    ],
+    "payFactor": 2.2
+  },
+  {
+    "id": "P_gamekeeper",
+    "name": "Егерь",
+    "requires": [
+      "hunt"
+    ],
+    "payFactor": 0.7
+  },
+  {
+    "id": "P_lighthouse",
+    "name": "Смотритель маяка",
+    "requires": [
+      "lighthouse"
+    ],
+    "payFactor": 0.7
+  },
+  {
+    "id": "P_queenbreed",
+    "name": "Пчеловод-маточник",
+    "requires": [
+      "queen"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_mattress",
+    "name": "Тестировщик матрасов",
+    "requires": [
+      "comm",
+      "pc"
+    ],
+    "payFactor": 0.6
+  },
+  {
+    "id": "P_slidetester",
+    "name": "Тестировщик водных горок",
+    "requires": [
+      "slideTest"
+    ],
+    "payFactor": 0.8
+  },
+  {
+    "id": "P_entomologist",
+    "name": "Судебный энтомолог",
+    "requires": [
+      "forensicEnt",
+      "research"
+    ],
+    "payFactor": 1.2
+  },
+  {
+    "id": "P_organtuner",
+    "name": "Настройщик органов",
+    "requires": [
+      "organ",
+      "acoust"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_stunt",
+    "name": "Каскадёр",
+    "requires": [
+      "stuntSchool",
+      "drive"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_prosecutor",
+    "name": "Прокурор",
+    "requires": [
+      "prosec",
+      "P_law"
+    ],
+    "payFactor": 2
+  },
+  {
+    "id": "P_advocate",
+    "name": "Адвокат",
+    "requires": [
+      "advocacy"
+    ],
+    "payFactor": 1.8
+  },
+  {
+    "id": "P_detective",
+    "name": "Оперуполномоченный",
+    "requires": [
+      "operative"
+    ],
+    "payFactor": 1.1
+  },
+  {
+    "id": "P_customsOff",
+    "name": "Таможенный инспектор",
+    "requires": [
+      "customsOff"
+    ],
+    "payFactor": 1.2
+  },
+  {
+    "id": "P_border",
+    "name": "Пограничник",
+    "requires": [
+      "border"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_civil",
+    "name": "Государственный служащий",
+    "requires": [
+      "civil",
+      "pc"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_deputy",
+    "name": "Депутат местного совета",
+    "requires": [
+      "civil",
+      "manage",
+      "speech"
+    ],
+    "payFactor": 1.3
+  },
+  {
+    "id": "P_diplomat",
+    "name": "Дипломат",
+    "requires": [
+      "diplo",
+      "engB"
+    ],
+    "payFactor": 1.8
+  },
+  {
+    "id": "P_forensic",
+    "name": "Эксперт-криминалист",
+    "requires": [
+      "forensic"
+    ],
+    "payFactor": 1.1
+  },
+  {
+    "id": "P_clerk",
+    "name": "Секретарь судебного заседания",
+    "requires": [
+      "courtPract"
+    ],
+    "payFactor": 0.75
+  },
+  {
+    "id": "P_bailiff",
+    "name": "Государственный исполнитель",
+    "requires": [
+      "enforce"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_fireInsp",
+    "name": "Пожарный инспектор",
+    "requires": [
+      "fireInsp"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_formed",
+    "name": "Судмедэксперт",
+    "requires": [
+      "forMed"
+    ],
+    "payFactor": 1.6,
+    "payLike": "P_doc"
+  },
+  {
+    "id": "P_epid",
+    "name": "Эпидемиолог",
+    "requires": [
+      "epid"
+    ],
+    "payFactor": 1.5,
+    "payLike": "P_doc"
+  },
+  {
+    "id": "P_corrections",
+    "name": "Сотрудник исправительного учреждения",
+    "requires": [
+      "corrTrain"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_depAssist",
+    "name": "Помощник депутата",
+    "requires": [
+      "civil",
+      "writing"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_mp",
+    "name": "Народный депутат (парламент)",
+    "requires": [
+      "P_deputy",
+      "legis"
+    ],
+    "payFactor": 3
+  },
+  {
+    "id": "P_mayor",
+    "name": "Глава громады (мэр)",
+    "requires": [
+      "P_deputy",
+      "municip"
+    ],
+    "payFactor": 2.2
+  },
+  {
+    "id": "P_minister",
+    "name": "Министр",
+    "requires": [
+      "P_mp",
+      "publicPolicy"
+    ],
+    "payFactor": 4
+  },
+  {
+    "id": "P_press",
+    "name": "Пресс-секретарь госоргана",
+    "requires": [
+      "civil",
+      "pr"
+    ],
+    "payFactor": 1.1
+  },
+  {
+    "id": "P_legalDrafter",
+    "name": "Юрист-законотворец",
+    "requires": [
+      "legis"
+    ],
+    "payFactor": 1.5
+  },
+  {
+    "id": "P_taxInsp",
+    "name": "Налоговый инспектор",
+    "requires": [
+      "civil",
+      "tax"
+    ],
+    "payFactor": 1.1
+  },
+  {
+    "id": "P_cnap",
+    "name": "Администратор центра админуслуг (ЦНАП)",
+    "requires": [
+      "adminServ"
+    ],
+    "payFactor": 0.75
+  },
+  {
+    "id": "P_election",
+    "name": "Член избирательной комиссии",
+    "requires": [
+      "lawbase",
+      "pc"
+    ],
+    "payFactor": 0.6
+  },
+  {
+    "id": "P_stateAudit",
+    "name": "Государственный аудитор",
+    "requires": [
+      "audit",
+      "civil"
+    ],
+    "payFactor": 1.6
+  },
+  {
+    "id": "P_socInsp",
+    "name": "Социальный инспектор",
+    "requires": [
+      "social",
+      "civil"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_ombud",
+    "name": "Сотрудник офиса омбудсмена",
+    "requires": [
+      "humRights",
+      "civil"
+    ],
+    "payFactor": 1.2
+  },
+  {
+    "id": "P_referee",
+    "name": "Спортивный судья",
+    "requires": [
+      "refCat"
+    ],
+    "payFactor": 0.8
+  },
+  {
+    "id": "P_actor",
+    "name": "Актёр",
+    "requires": [
+      "theaterSchool"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_musician",
+    "name": "Музыкант",
+    "requires": [
+      "musicSchool"
+    ],
+    "payFactor": 0.8
+  },
+  {
+    "id": "P_artist",
+    "name": "Художник",
+    "requires": [
+      "artAcad"
+    ],
+    "payFactor": 0.8
+  },
+  {
+    "id": "P_animator2d",
+    "name": "Аниматор-мультипликатор",
+    "requires": [
+      "animPortf"
+    ],
+    "payFactor": 1.1
+  },
+  {
+    "id": "P_partyAnim",
+    "name": "Аниматор на праздниках",
+    "requires": [
+      "comm",
+      "fit"
+    ],
+    "payFactor": 0.55
+  },
+  {
+    "id": "P_geneticist",
+    "name": "Генетик",
+    "requires": [
+      "genetics",
+      "research"
+    ],
+    "payFactor": 1.4
+  },
+  {
+    "id": "P_embedded",
+    "name": "Программист микроконтроллеров",
+    "requires": [
+      "mcu"
+    ],
+    "payFactor": 1.7
+  },
+  {
+    "id": "P_winemaker",
+    "name": "Винодел",
+    "requires": [
+      "vine",
+      "taste"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_ispolkom",
+    "name": "Специалист исполкома",
+    "requires": [
+      "municip"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_archivist",
+    "name": "Архивист госархива",
+    "requires": [
+      "archive",
+      "civil"
+    ],
+    "payFactor": 0.7
+  },
+  {
+    "id": "P_migr",
+    "name": "Инспектор миграционной службы",
+    "requires": [
+      "migration",
+      "civil"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_employment",
+    "name": "Специалист службы занятости",
+    "requires": [
+      "civil",
+      "hr"
+    ],
+    "payFactor": 0.8
+  },
+  {
+    "id": "P_registrar",
+    "name": "Госрегистратор недвижимости",
+    "requires": [
+      "realtyReg"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_laborInsp",
+    "name": "Инспектор по охране труда",
+    "requires": [
+      "laborInsp",
+      "civil"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_sanDoc",
+    "name": "Санитарный врач",
+    "requires": [
+      "epid",
+      "civil"
+    ],
+    "payFactor": 1.2,
+    "payLike": "P_doc"
+  },
+  {
+    "id": "P_treasury",
+    "name": "Сотрудник казначейства",
+    "requires": [
+      "treasury"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_patrol",
+    "name": "Патрульный полицейский",
+    "requires": [
+      "police",
+      "drive"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_district",
+    "name": "Участковый инспектор",
+    "requires": [
+      "districtWork"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_juvenile",
+    "name": "Инспектор ювенальной полиции",
+    "requires": [
+      "juvenile"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_policeDog",
+    "name": "Кинолог-полицейский",
+    "requires": [
+      "policeDog"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_eod",
+    "name": "Сапёр-взрывотехник",
+    "requires": [
+      "eod"
+    ],
+    "payFactor": 1.4
+  },
+  {
+    "id": "P_swat",
+    "name": "Боец спецназа",
+    "requires": [
+      "swat"
+    ],
+    "payFactor": 1.3
+  },
+  {
+    "id": "P_onco",
+    "name": "Онколог",
+    "requires": [
+      "onco",
+      "comm"
+    ],
+    "payFactor": 1.9,
+    "payLike": "P_doc"
+  },
+  {
+    "id": "P_derm",
+    "name": "Дерматолог",
+    "requires": [
+      "derm",
+      "comm"
+    ],
+    "payFactor": 1.7,
+    "payLike": "P_doc"
+  },
+  {
+    "id": "P_endo",
+    "name": "Эндокринолог",
+    "requires": [
+      "endo",
+      "comm"
+    ],
+    "payFactor": 1.7,
+    "payLike": "P_doc"
+  },
+  {
+    "id": "P_uro",
+    "name": "Уролог",
+    "requires": [
+      "uro",
+      "comm"
+    ],
+    "payFactor": 1.8,
+    "payLike": "P_doc"
+  },
+  {
+    "id": "P_ent",
+    "name": "ЛОР-врач",
+    "requires": [
+      "ent",
+      "comm"
+    ],
+    "payFactor": 1.7,
+    "payLike": "P_doc"
+  },
+  {
+    "id": "P_trauma",
+    "name": "Травматолог-ортопед",
+    "requires": [
+      "trauma",
+      "comm"
+    ],
+    "payFactor": 1.9,
+    "payLike": "P_doc"
+  },
+  {
+    "id": "P_dentSurg",
+    "name": "Стоматолог-хирург",
+    "requires": [
+      "dentSurg",
+      "firstaid"
+    ],
+    "payFactor": 1.9,
+    "payLike": "P_dent"
+  },
+  {
+    "id": "P_ortho",
+    "name": "Ортодонт",
+    "requires": [
+      "ortho",
+      "comm"
+    ],
+    "payFactor": 2,
+    "payLike": "P_dent"
+  },
+  {
+    "id": "P_physio",
+    "name": "Физиотерапевт",
+    "requires": [
+      "physio",
+      "comm"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_diet",
+    "name": "Диетолог",
+    "requires": [
+      "diet",
+      "comm"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_clinPsy",
+    "name": "Медицинский психолог",
+    "requires": [
+      "clinPsy",
+      "psyPract"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_provizor",
+    "name": "Провизор (заведующий аптекой)",
+    "requires": [
+      "P_pharm",
+      "provizor"
+    ],
+    "payFactor": 1.3,
+    "payLike": "P_pharm"
+  },
+  {
+    "id": "P_rifleman",
+    "name": "Стрелок",
+    "requires": [
+      "infantry"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_tanker",
+    "name": "Танкист",
+    "requires": [
+      "tankCrew"
+    ],
+    "payFactor": 1.05
+  },
+  {
+    "id": "P_artillery",
+    "name": "Артиллерист",
+    "requires": [
+      "artillery"
+    ],
+    "payFactor": 1.05
+  },
+  {
+    "id": "P_combatMedic",
+    "name": "Военный медик",
+    "requires": [
+      "milMed"
+    ],
+    "payFactor": 1.1
+  },
+  {
+    "id": "P_signaler",
+    "name": "Военный связист",
+    "requires": [
+      "signal"
+    ],
+    "payFactor": 1.05
+  },
+  {
+    "id": "P_milDrone",
+    "name": "Военный оператор дронов",
+    "requires": [
+      "milDrone"
+    ],
+    "payFactor": 1.3
+  },
+  {
+    "id": "P_officer",
+    "name": "Офицер",
+    "requires": [
+      "officerSchool"
+    ],
+    "payFactor": 1.4
+  },
+  {
+    "id": "P_commander",
+    "name": "Командир подразделения",
+    "requires": [
+      "P_officer",
+      "command"
+    ],
+    "payFactor": 2
+  },
+  {
+    "id": "P_filmDir",
+    "name": "Режиссёр",
+    "requires": [
+      "directing",
+      "vedit"
+    ],
+    "payFactor": 1.3
+  },
+  {
+    "id": "P_dop",
+    "name": "Кинооператор",
+    "requires": [
+      "camera",
+      "vedit"
+    ],
+    "payFactor": 1.1
+  },
+  {
+    "id": "P_producer",
+    "name": "Продюсер",
+    "requires": [
+      "produce",
+      "manage"
+    ],
+    "payFactor": 1.6
+  },
+  {
+    "id": "P_radioHost",
+    "name": "Радиоведущий",
+    "requires": [
+      "radioHost"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_geologist",
+    "name": "Геолог",
+    "requires": [
+      "geology",
+      "fit"
+    ],
+    "payFactor": 1.2
+  },
+  {
+    "id": "P_archaeologist",
+    "name": "Археолог",
+    "requires": [
+      "archaeo",
+      "research"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_oceanologist",
+    "name": "Океанолог",
+    "requires": [
+      "ocean",
+      "swim"
+    ],
+    "payFactor": 1.1
+  },
+  {
+    "id": "P_sec",
+    "name": "Специалист по кибербезопасности",
+    "requires": [
+      "secbase",
+      "engB"
+    ],
+    "payFactor": 1.6
+  },
+  {
+    "id": "P_hack",
+    "name": "Этичный хакер (пентестер)",
+    "requires": [
+      "P_sec",
+      "pentest"
+    ],
+    "payFactor": 1.8
+  },
+  {
+    "id": "P_ds",
+    "name": "Data Scientist",
+    "requires": [
+      "P_da",
+      "ml"
+    ],
+    "payFactor": 1.9
+  },
+  {
+    "id": "P_acc",
+    "name": "Бухгалтер",
+    "requires": [
+      "acc"
+    ],
+    "payFactor": 0.95
+  },
+  {
+    "id": "P_chacc",
+    "name": "Главный бухгалтер",
+    "requires": [
+      "P_acc",
+      "tax",
+      "manage"
+    ],
+    "payFactor": 1.6
+  },
+  {
+    "id": "P_truck",
+    "name": "Дальнобойщик",
+    "requires": [
+      "tacho",
+      "med"
+    ],
+    "payFactor": 1.2
+  },
+  {
+    "id": "P_eng",
+    "name": "Инженер-конструктор",
+    "requires": [
+      "cad",
+      "mech"
+    ],
+    "payFactor": 1.25
+  },
+  {
+    "id": "P_load",
+    "name": "Грузчик",
+    "requires": [
+      "fit"
+    ],
+    "payFactor": 0.65
+  },
+  {
+    "id": "P_rigger",
+    "name": "Стропальщик-такелажник",
+    "requires": [
+      "P_load",
+      "loadTech"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_clean",
+    "name": "Дворник",
+    "requires": [
+      "fit"
+    ],
+    "payFactor": 0.55
+  },
+  {
+    "id": "P_cleaner",
+    "name": "Уборщик",
+    "requires": [
+      "fit"
+    ],
+    "payFactor": 0.5
+  },
+  {
+    "id": "P_cashier",
+    "name": "Продавец-кассир",
+    "requires": [
+      "math9",
+      "comm"
+    ],
+    "payFactor": 0.65
+  },
+  {
+    "id": "P_waiter",
+    "name": "Официант",
+    "requires": [
+      "comm",
+      "fit"
+    ],
+    "payFactor": 0.6
+  },
+  {
+    "id": "P_teach",
+    "name": "Учитель",
+    "requires": [
+      "pract",
+      "math11"
+    ],
+    "payFactor": 0.85
+  },
+  {
+    "id": "P_lect",
+    "name": "Преподаватель вуза",
+    "requires": [
+      "phd",
+      "pract"
+    ],
+    "payFactor": 1
+  },
+  {
+    "id": "P_prof",
+    "name": "Профессор университета",
+    "requires": [
+      "P_lect",
+      "publish"
+    ],
+    "payFactor": 1.5
+  },
+  {
+    "id": "P_asu",
+    "name": "Инженер АСУ ТП",
+    "requires": [
+      "plc",
+      "safe"
+    ],
+    "payFactor": 1.3
+  },
+  {
+    "id": "P_sys",
+    "name": "Системный администратор",
+    "requires": [
+      "net",
+      "linux",
+      "engB"
+    ],
+    "payFactor": 1.2
+  },
+  {
+    "id": "P_dev",
+    "name": "Программист",
+    "requires": [
+      "prog",
+      "engB",
+      "hmath"
+    ],
+    "payFactor": 1.6
+  },
+  {
+    "id": "P_eln",
+    "name": "Инженер-электроник",
+    "requires": [
+      "electr",
+      "hmath",
+      "draw"
+    ],
+    "payFactor": 1.2
+  },
+  {
+    "id": "P_chem",
+    "name": "Инженер-технолог",
+    "requires": [
+      "chemE",
+      "safe"
+    ],
+    "payFactor": 1.1
+  },
+  {
+    "id": "P_cosmo",
+    "name": "Космонавт",
+    "requires": [
+      "pilot",
+      "space"
+    ],
+    "payFactor": 2.5
+  }
+]

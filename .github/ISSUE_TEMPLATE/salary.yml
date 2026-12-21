@@ -1,0 +1,29 @@
+name: Поправить зарплату
+description: Зарплата в древе не совпадает с реальностью
+title: "[Зарплата] "
+labels: ["зарплаты"]
+body:
+  - type: input
+    id: country
+    attributes:
+      label: Страна и регион
+    validations:
+      required: true
+  - type: input
+    id: profession
+    attributes:
+      label: Профессия
+    validations:
+      required: true
+  - type: input
+    id: value
+    attributes:
+      label: Зарплата в месяц, до налогов
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Источник
+    validations:
+      required: true

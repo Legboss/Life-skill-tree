@@ -1,0 +1,11 @@
+{
+  "name": "life-skill-tree",
+  "private": true,
+  "type": "module",
+  "description": "Древо навыков жизни: карьерный навигатор в стиле дерева талантов из MMORPG",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "check": "node tools/build.mjs --check",
+    "salaries": "node tools/update-salaries.mjs"
+  }
+}

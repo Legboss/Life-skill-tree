@@ -1,0 +1,9 @@
+{
+ "_readme": "Открытые источники зарплат по странам. Их читает tools/update-salaries.mjs. Добавляйте страницы официальной статистики или крупных сайтов вакансий с цифрами по профессиям.",
+ "UA": ["https://index.minfin.com.ua/labour/salary/average/", "https://www.ukrstat.gov.ua"],
+ "PL": ["https://stat.gov.pl/en/topics/labour-market/working-employed-wages-and-salaries-cost-of-labour/"],
+ "CZ": ["https://csu.gov.cz/employees-and-wages"],
+ "DE": ["https://www.destatis.de/EN/Themes/Labour/Earnings/Branch-Occupation/Tables/liste-average-gross-monthly-earnings.html"],
+ "US": ["https://www.bls.gov/oes/current/oes_nat.htm"],
+ "CA": ["https://www150.statcan.gc.ca/n1/dai-quo/ssi/homepage/rel-com/indicator-eng.htm"]
+}
