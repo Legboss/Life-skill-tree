@@ -1,4 +1,4 @@
-[Русский](README.md) · [Українська](README.uk.md) · **English** · [中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
+[Українська](README.md) · [Русский](README.ru.md) · **English** · [中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
 # Life Skill Tree
 

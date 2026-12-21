@@ -1,4 +1,4 @@
-[Русский](README.md) · [Українська](README.uk.md) · [English](README.en.md) · [中文](README.zh.md) · [日本語](README.ja.md) · **한국어**
+[Українська](README.md) · [Русский](README.ru.md) · [English](README.en.md) · [中文](README.zh.md) · [日本語](README.ja.md) · **한국어**
 
 # 인생 스킬 트리
 

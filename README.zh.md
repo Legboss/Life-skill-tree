@@ -1,4 +1,4 @@
-[Русский](README.md) · [Українська](README.uk.md) · [English](README.en.md) · **中文** · [日本語](README.ja.md) · [한국어](README.ko.md)
+[Українська](README.md) · [Русский](README.ru.md) · [English](README.en.md) · **中文** · [日本語](README.ja.md) · [한국어](README.ko.md)
 
 # 人生技能树
 
