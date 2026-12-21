@@ -1,7 +1,7 @@
 [
   {
     "id": "P_em",
-    "name": "Электромеханик",
+    "name": "Електромеханік",
     "requires": [
       "P_electric",
       "elmach"
@@ -10,7 +10,7 @@
   },
   {
     "id": "P_devops",
-    "name": "DevOps-инженер",
+    "name": "DevOps-інженер",
     "requires": [
       "cloud",
       "net"
@@ -19,7 +19,7 @@
   },
   {
     "id": "P_neteng",
-    "name": "Сетевой инженер",
+    "name": "Мережевий інженер",
     "requires": [
       "P_sys",
       "route"
@@ -28,7 +28,7 @@
   },
   {
     "id": "P_da",
-    "name": "Аналитик данных",
+    "name": "Аналітик даних",
     "requires": [
       "bi",
       "stats"
@@ -46,7 +46,7 @@
   },
   {
     "id": "P_doc",
-    "name": "Семейный врач (терапевт)",
+    "name": "Сімейний лікар (терапевт)",
     "requires": [
       "famMed",
       "comm"
@@ -63,7 +63,7 @@
   },
   {
     "id": "P_welder",
-    "name": "Сварщик",
+    "name": "Зварник",
     "requires": [
       "weldCert",
       "weldPract"
@@ -72,7 +72,7 @@
   },
   {
     "id": "P_electric",
-    "name": "Электрик",
+    "name": "Електрик",
     "requires": [
       "elInstall"
     ],
@@ -80,7 +80,7 @@
   },
   {
     "id": "P_automech",
-    "name": "Автомеханик",
+    "name": "Автомеханік",
     "requires": [
       "diag",
       "autoTools"
@@ -89,7 +89,7 @@
   },
   {
     "id": "P_cook",
-    "name": "Повар",
+    "name": "Кухар",
     "requires": [
       "kitchenPract"
     ],
@@ -115,7 +115,7 @@
   },
   {
     "id": "P_video",
-    "name": "Видеомонтажёр",
+    "name": "Відеомонтажер",
     "requires": [
       "color",
       "motion"
@@ -124,7 +124,7 @@
   },
   {
     "id": "P_sales",
-    "name": "Менеджер по продажам",
+    "name": "Менеджер з продажів",
     "requires": [
       "salesNeg"
     ],
@@ -148,7 +148,7 @@
   },
   {
     "id": "P_biz",
-    "name": "Предприниматель",
+    "name": "Підприємець",
     "requires": [
       "sales",
       "manage",
@@ -158,7 +158,7 @@
   },
   {
     "id": "P_pilot",
-    "name": "Пилот",
+    "name": "Пілот",
     "requires": [
       "atpl"
     ],
@@ -166,7 +166,7 @@
   },
   {
     "id": "P_avtech",
-    "name": "Авиатехник",
+    "name": "Авіатехнік",
     "requires": [
       "part66"
     ],
@@ -174,7 +174,7 @@
   },
   {
     "id": "P_fire",
-    "name": "Пожарный-спасатель",
+    "name": "Пожежний-рятувальник",
     "requires": [
       "fireDuty",
       "med"
@@ -183,7 +183,7 @@
   },
   {
     "id": "P_police",
-    "name": "Полицейский",
+    "name": "Поліцейський",
     "requires": [
       "policeIntern",
       "drive"
@@ -192,7 +192,7 @@
   },
   {
     "id": "P_mil",
-    "name": "Военнослужащий (базовая служба)",
+    "name": "Військовослужбовець (базова служба)",
     "requires": [
       "milTrain"
     ],
@@ -200,7 +200,7 @@
   },
   {
     "id": "P_operator",
-    "name": "Оператор пульта охраны",
+    "name": "Оператор пульта охорони",
     "requires": [
       "alarm",
       "opsSoft",
@@ -210,7 +210,7 @@
   },
   {
     "id": "P_mason",
-    "name": "Каменщик",
+    "name": "Муляр",
     "requires": [
       "masonPract",
       "fit"
@@ -219,7 +219,7 @@
   },
   {
     "id": "P_arch",
-    "name": "Архитектор",
+    "name": "Архітектор",
     "requires": [
       "archFac",
       "cad"
@@ -228,7 +228,7 @@
   },
   {
     "id": "P_foreman",
-    "name": "Прораб",
+    "name": "Виконроб",
     "requires": [
       "build",
       "manage"
@@ -237,7 +237,7 @@
   },
   {
     "id": "P_bio",
-    "name": "Биолог",
+    "name": "Біолог",
     "requires": [
       "biofac",
       "lab"
@@ -246,7 +246,7 @@
   },
   {
     "id": "P_chemlab",
-    "name": "Химик-лаборант",
+    "name": "Хімік-лаборант",
     "requires": [
       "lab",
       "safe"
@@ -289,7 +289,7 @@
   },
   {
     "id": "P_shipmech",
-    "name": "Судовой механик",
+    "name": "Судновий механік",
     "requires": [
       "shipEng"
     ],
@@ -297,7 +297,7 @@
   },
   {
     "id": "P_captain",
-    "name": "Капитан судна",
+    "name": "Капітан судна",
     "requires": [
       "P_sailor",
       "seaExp",
@@ -315,7 +315,7 @@
   },
   {
     "id": "P_journ",
-    "name": "Журналист",
+    "name": "Журналіст",
     "requires": [
       "media",
       "pc"
@@ -324,7 +324,7 @@
   },
   {
     "id": "P_transl",
-    "name": "Переводчик",
+    "name": "Перекладач",
     "requires": [
       "transl",
       "lang2"
@@ -333,7 +333,7 @@
   },
   {
     "id": "P_hair",
-    "name": "Парикмахер",
+    "name": "Перукар",
     "requires": [
       "colorist",
       "comm"
@@ -342,7 +342,7 @@
   },
   {
     "id": "P_plumb",
-    "name": "Сантехник",
+    "name": "Сантехнік",
     "requires": [
       "plumbPract"
     ],
@@ -367,7 +367,7 @@
   },
   {
     "id": "P_bank",
-    "name": "Банковский специалист",
+    "name": "Банківський фахівець",
     "requires": [
       "finance",
       "comm"
@@ -376,7 +376,7 @@
   },
   {
     "id": "P_logist",
-    "name": "Логист",
+    "name": "Логіст",
     "requires": [
       "incoterms",
       "logSoft",
@@ -386,7 +386,7 @@
   },
   {
     "id": "P_steward",
-    "name": "Бортпроводник",
+    "name": "Бортпровідник",
     "requires": [
       "engB",
       "firstaid",
@@ -397,7 +397,7 @@
   },
   {
     "id": "P_train",
-    "name": "Машинист поезда",
+    "name": "Машиніст потяга",
     "requires": [
       "railPract",
       "med"
@@ -406,7 +406,7 @@
   },
   {
     "id": "P_tractor",
-    "name": "Тракторист-механизатор",
+    "name": "Тракторист-машиніст",
     "requires": [
       "tractor",
       "farm"
@@ -415,7 +415,7 @@
   },
   {
     "id": "P_social",
-    "name": "Социальный работник",
+    "name": "Соціальний працівник",
     "requires": [
       "socPract"
     ],
@@ -423,7 +423,7 @@
   },
   {
     "id": "P_econ",
-    "name": "Экономист",
+    "name": "Економіст",
     "requires": [
       "econ",
       "stats",
@@ -442,7 +442,7 @@
   },
   {
     "id": "P_master",
-    "name": "Мастер-электрик",
+    "name": "Майстер-електрик",
     "requires": [
       "P_electric",
       "manage"
@@ -451,7 +451,7 @@
   },
   {
     "id": "P_lead",
-    "name": "Тимлид разработки",
+    "name": "Тимлід розробки",
     "requires": [
       "P_dev",
       "manage"
@@ -460,7 +460,7 @@
   },
   {
     "id": "P_cto",
-    "name": "Технический директор (CTO)",
+    "name": "Технічний директор (CTO)",
     "requires": [
       "P_lead",
       "econ"
@@ -469,7 +469,7 @@
   },
   {
     "id": "P_chiefdoc",
-    "name": "Главврач",
+    "name": "Головний лікар",
     "requires": [
       "P_doc",
       "manage",
@@ -479,7 +479,7 @@
   },
   {
     "id": "P_kvs",
-    "name": "Командир воздушного судна",
+    "name": "Командир повітряного судна",
     "requires": [
       "P_pilot",
       "manage"
@@ -488,7 +488,7 @@
   },
   {
     "id": "P_director",
-    "name": "Директор школы",
+    "name": "Директор школи",
     "requires": [
       "P_teach",
       "manage",
@@ -498,7 +498,7 @@
   },
   {
     "id": "P_secchief",
-    "name": "Начальник пульта охраны",
+    "name": "Начальник пульта охорони",
     "requires": [
       "P_operator",
       "manage"
@@ -507,7 +507,7 @@
   },
   {
     "id": "P_chef",
-    "name": "Шеф-повар",
+    "name": "Шеф-кухар",
     "requires": [
       "P_cook",
       "manage"
@@ -516,7 +516,7 @@
   },
   {
     "id": "P_chiefeng",
-    "name": "Главный инженер",
+    "name": "Головний інженер",
     "requires": [
       "P_eng",
       "manage"
@@ -525,7 +525,7 @@
   },
   {
     "id": "P_ciso",
-    "name": "Руководитель ИБ (CISO)",
+    "name": "Керівник ІБ (CISO)",
     "requires": [
       "P_sec",
       "manage"
@@ -534,7 +534,7 @@
   },
   {
     "id": "P_blogger",
-    "name": "Видеоблогер",
+    "name": "Відеоблогер",
     "requires": [
       "vedit",
       "smm",
@@ -544,7 +544,7 @@
   },
   {
     "id": "P_esport",
-    "name": "Киберспортсмен",
+    "name": "Кіберспортсмен",
     "requires": [
       "esComp",
       "engB"
@@ -553,7 +553,7 @@
   },
   {
     "id": "P_drone",
-    "name": "Оператор дронов",
+    "name": "Оператор дронів",
     "requires": [
       "droneTech"
     ],
@@ -561,7 +561,7 @@
   },
   {
     "id": "P_solar",
-    "name": "Монтажник солнечных станций",
+    "name": "Монтажник сонячних станцій",
     "requires": [
       "solar"
     ],
@@ -569,7 +569,7 @@
   },
   {
     "id": "P_alp",
-    "name": "Промышленный альпинист",
+    "name": "Промисловий альпініст",
     "requires": [
       "alpCert"
     ],
@@ -577,7 +577,7 @@
   },
   {
     "id": "P_3d",
-    "name": "3D-моделлер и аниматор",
+    "name": "3D-моделер і аніматор",
     "requires": [
       "anim",
       "render3d"
@@ -586,7 +586,7 @@
   },
   {
     "id": "P_ai",
-    "name": "Инженер ИИ",
+    "name": "Інженер ШІ",
     "requires": [
       "dl",
       "cloud"
@@ -595,7 +595,7 @@
   },
   {
     "id": "P_prompt",
-    "name": "Промпт-инженер",
+    "name": "Промпт-інженер",
     "requires": [
       "evals",
       "engB"
@@ -604,7 +604,7 @@
   },
   {
     "id": "P_robot",
-    "name": "Робототехник",
+    "name": "Робототехнік",
     "requires": [
       "robot"
     ],
@@ -612,7 +612,7 @@
   },
   {
     "id": "P_store",
-    "name": "Кладовщик",
+    "name": "Комірник",
     "requires": [
       "inventory",
       "whSoft",
@@ -622,7 +622,7 @@
   },
   {
     "id": "P_forklift",
-    "name": "Водитель погрузчика",
+    "name": "Водій навантажувача",
     "requires": [
       "forkPract"
     ],
@@ -630,7 +630,7 @@
   },
   {
     "id": "P_customs",
-    "name": "Таможенный брокер",
+    "name": "Митний брокер",
     "requires": [
       "customs"
     ],
@@ -638,7 +638,7 @@
   },
   {
     "id": "P_eco",
-    "name": "Эколог",
+    "name": "Еколог",
     "requires": [
       "ecology",
       "lab"
@@ -647,7 +647,7 @@
   },
   {
     "id": "P_coach",
-    "name": "Фитнес-тренер",
+    "name": "Фітнес-тренер",
     "requires": [
       "coach",
       "comm"
@@ -656,7 +656,7 @@
   },
   {
     "id": "P_jewel",
-    "name": "Ювелир",
+    "name": "Ювелір",
     "requires": [
       "gem",
       "jewelPract"
@@ -665,7 +665,7 @@
   },
   {
     "id": "P_dog",
-    "name": "Кинолог",
+    "name": "Кінолог",
     "requires": [
       "dogPract",
       "fit"
@@ -674,7 +674,7 @@
   },
   {
     "id": "P_surg",
-    "name": "Хирург",
+    "name": "Хірург",
     "requires": [
       "surg",
       "comm"
@@ -684,7 +684,7 @@
   },
   {
     "id": "P_anest",
-    "name": "Анестезиолог-реаниматолог",
+    "name": "Анестезіолог-реаніматолог",
     "requires": [
       "anest",
       "comm"
@@ -694,7 +694,7 @@
   },
   {
     "id": "P_cardio",
-    "name": "Кардиолог",
+    "name": "Кардіолог",
     "requires": [
       "cardio",
       "comm"
@@ -714,7 +714,7 @@
   },
   {
     "id": "P_ped",
-    "name": "Педиатр",
+    "name": "Педіатр",
     "requires": [
       "ped",
       "comm"
@@ -724,7 +724,7 @@
   },
   {
     "id": "P_obgyn",
-    "name": "Акушер-гинеколог",
+    "name": "Акушер-гінеколог",
     "requires": [
       "obgyn",
       "comm"
@@ -744,7 +744,7 @@
   },
   {
     "id": "P_psychiatrist",
-    "name": "Психиатр",
+    "name": "Психіатр",
     "requires": [
       "psychiatry",
       "comm"
@@ -764,7 +764,7 @@
   },
   {
     "id": "P_emerg",
-    "name": "Врач скорой и неотложной помощи",
+    "name": "Лікар екстреної медицини",
     "requires": [
       "emerg",
       "comm"
@@ -774,7 +774,7 @@
   },
   {
     "id": "P_paramed",
-    "name": "Фельдшер скорой помощи",
+    "name": "Фельдшер швидкої допомоги",
     "requires": [
       "paramed",
       "drive"
@@ -783,7 +783,7 @@
   },
   {
     "id": "P_qa",
-    "name": "QA-тестировщик",
+    "name": "QA-тестувальник",
     "requires": [
       "testDesign",
       "sql"
@@ -801,7 +801,7 @@
   },
   {
     "id": "P_dba",
-    "name": "Администратор баз данных",
+    "name": "Адміністратор баз даних",
     "requires": [
       "dbadmin"
     ],
@@ -809,7 +809,7 @@
   },
   {
     "id": "P_massage",
-    "name": "Массажист",
+    "name": "Масажист",
     "requires": [
       "massPract",
       "comm"
@@ -835,7 +835,7 @@
   },
   {
     "id": "P_stylist",
-    "name": "Стилист",
+    "name": "Стиліст",
     "requires": [
       "styleCourse"
     ],
@@ -843,7 +843,7 @@
   },
   {
     "id": "P_bee",
-    "name": "Пчеловод",
+    "name": "Бджоляр",
     "requires": [
       "apiary"
     ],
@@ -859,7 +859,7 @@
   },
   {
     "id": "P_sound",
-    "name": "Звукорежиссёр студии",
+    "name": "Звукорежисер студії",
     "requires": [
       "master"
     ],
@@ -867,7 +867,7 @@
   },
   {
     "id": "P_live",
-    "name": "Звукорежиссёр живого звука",
+    "name": "Звукорежисер живого звуку",
     "requires": [
       "live",
       "mix"
@@ -892,7 +892,7 @@
   },
   {
     "id": "P_cctv",
-    "name": "Монтажник видеонаблюдения",
+    "name": "Монтажник відеоспостереження",
     "requires": [
       "cctvSoft"
     ],
@@ -900,7 +900,7 @@
   },
   {
     "id": "P_lowv",
-    "name": "Инженер слаботочных систем",
+    "name": "Інженер слабкострумових систем",
     "requires": [
       "lowv",
       "draw"
@@ -909,7 +909,7 @@
   },
   {
     "id": "P_bus",
-    "name": "Водитель автобуса",
+    "name": "Водій автобуса",
     "requires": [
       "busPract"
     ],
@@ -925,7 +925,7 @@
   },
   {
     "id": "P_courier",
-    "name": "Курьер (пеший или вело)",
+    "name": "Кур'єр (пішки чи на велосипеді)",
     "requires": [
       "fit",
       "pc"
@@ -934,7 +934,7 @@
   },
   {
     "id": "P_courierCar",
-    "name": "Курьер на авто",
+    "name": "Кур'єр на авто",
     "requires": [
       "P_courier",
       "drive"
@@ -943,7 +943,7 @@
   },
   {
     "id": "P_atc",
-    "name": "Авиадиспетчер",
+    "name": "Авіадиспетчер",
     "requires": [
       "atcSchool"
     ],
@@ -951,7 +951,7 @@
   },
   {
     "id": "P_lep",
-    "name": "Электромонтёр ЛЭП",
+    "name": "Електромонтер ЛЕП",
     "requires": [
       "lep"
     ],
@@ -959,7 +959,7 @@
   },
   {
     "id": "P_boiler",
-    "name": "Оператор котельной",
+    "name": "Оператор котельні",
     "requires": [
       "boilerCert",
       "firstaid"
@@ -968,7 +968,7 @@
   },
   {
     "id": "P_nuke",
-    "name": "Инженер АЭС",
+    "name": "Інженер АЕС",
     "requires": [
       "nuke"
     ],
@@ -976,7 +976,7 @@
   },
   {
     "id": "P_notary",
-    "name": "Нотариус",
+    "name": "Нотаріус",
     "requires": [
       "notary"
     ],
@@ -984,7 +984,7 @@
   },
   {
     "id": "P_judge",
-    "name": "Судья",
+    "name": "Суддя",
     "requires": [
       "P_law",
       "judgeTr"
@@ -993,7 +993,7 @@
   },
   {
     "id": "P_invest",
-    "name": "Следователь",
+    "name": "Слідчий",
     "requires": [
       "invest"
     ],
@@ -1001,7 +1001,7 @@
   },
   {
     "id": "P_kinder",
-    "name": "Воспитатель детского сада",
+    "name": "Вихователь дитячого садка",
     "requires": [
       "kinderPract"
     ],
@@ -1017,7 +1017,7 @@
   },
   {
     "id": "P_roof",
-    "name": "Кровельщик",
+    "name": "Покрівельник",
     "requires": [
       "roofTypes",
       "rope"
@@ -1034,7 +1034,7 @@
   },
   {
     "id": "P_gas",
-    "name": "Газовщик (сантехник-газовщик)",
+    "name": "Газовик (сантехнік-газовик)",
     "requires": [
       "gas"
     ],
@@ -1042,7 +1042,7 @@
   },
   {
     "id": "P_mobile",
-    "name": "Мобильный разработчик",
+    "name": "Мобільний розробник",
     "requires": [
       "mobile",
       "engB"
@@ -1051,7 +1051,7 @@
   },
   {
     "id": "P_onec",
-    "name": "Программист 1С",
+    "name": "Програміст BAS/1С",
     "requires": [
       "onec"
     ],
@@ -1059,7 +1059,7 @@
   },
   {
     "id": "P_docker",
-    "name": "Докер-механизатор",
+    "name": "Докер-механізатор",
     "requires": [
       "portCert"
     ],
@@ -1067,7 +1067,7 @@
   },
   {
     "id": "P_seapilot",
-    "name": "Морской лоцман",
+    "name": "Морський лоцман",
     "requires": [
       "pilotSea"
     ],
@@ -1075,7 +1075,7 @@
   },
   {
     "id": "P_realtor",
-    "name": "Риелтор",
+    "name": "Рієлтор",
     "requires": [
       "realty"
     ],
@@ -1083,7 +1083,7 @@
   },
   {
     "id": "P_insur",
-    "name": "Страховой агент",
+    "name": "Страховий агент",
     "requires": [
       "insur"
     ],
@@ -1091,7 +1091,7 @@
   },
   {
     "id": "P_aqa",
-    "name": "Инженер по автотестам (AQA)",
+    "name": "Інженер з автотестів (AQA)",
     "requires": [
       "P_qa",
       "autoTest"
@@ -1100,7 +1100,7 @@
   },
   {
     "id": "P_seam",
-    "name": "Швея",
+    "name": "Швачка",
     "requires": [
       "sewPract"
     ],
@@ -1108,7 +1108,7 @@
   },
   {
     "id": "P_tailor",
-    "name": "Портной",
+    "name": "Кравець",
     "requires": [
       "P_seam",
       "tailor"
@@ -1125,7 +1125,7 @@
   },
   {
     "id": "P_furn",
-    "name": "Мебельщик",
+    "name": "Меблевик",
     "requires": [
       "furn"
     ],
@@ -1142,7 +1142,7 @@
   },
   {
     "id": "P_orderly",
-    "name": "Санитар",
+    "name": "Санітар",
     "requires": [
       "fit",
       "firstaid"
@@ -1159,7 +1159,7 @@
   },
   {
     "id": "P_cnc",
-    "name": "Оператор станков ЧПУ",
+    "name": "Оператор верстатів ЧПК",
     "requires": [
       "cnc",
       "labor"
@@ -1168,7 +1168,7 @@
   },
   {
     "id": "P_repair",
-    "name": "Мастер по ремонту техники",
+    "name": "Майстер з ремонту техніки",
     "requires": [
       "repair",
       "comm"
@@ -1177,7 +1177,7 @@
   },
   {
     "id": "P_guard",
-    "name": "Охранник (с лицензией)",
+    "name": "Охоронець (з ліцензією)",
     "requires": [
       "guardLic"
     ],
@@ -1185,7 +1185,7 @@
   },
   {
     "id": "P_cit",
-    "name": "Инкассатор",
+    "name": "Інкасатор",
     "requires": [
       "cit"
     ],
@@ -1193,7 +1193,7 @@
   },
   {
     "id": "P_rescuer",
-    "name": "Спасатель ГСЧС",
+    "name": "Рятувальник ДСНС",
     "requires": [
       "rescue",
       "med"
@@ -1202,7 +1202,7 @@
   },
   {
     "id": "P_guardShop",
-    "name": "Охранник в супермаркете",
+    "name": "Охоронець у супермаркеті",
     "requires": [
       "fit",
       "comm"
@@ -1211,7 +1211,7 @@
   },
   {
     "id": "P_parking",
-    "name": "Охранник автостоянки (парковщик)",
+    "name": "Охоронець автостоянки (паркувальник)",
     "requires": [
       "comm",
       "pc"
@@ -1220,7 +1220,7 @@
   },
   {
     "id": "P_laborer",
-    "name": "Разнорабочий",
+    "name": "Різноробочий",
     "requires": [
       "fit"
     ],
@@ -1228,7 +1228,7 @@
   },
   {
     "id": "P_carwash",
-    "name": "Автомойщик",
+    "name": "Автомийник",
     "requires": [
       "fit"
     ],
@@ -1244,7 +1244,7 @@
   },
   {
     "id": "P_maid",
-    "name": "Горничная",
+    "name": "Покоївка",
     "requires": [
       "fit"
     ],
@@ -1252,7 +1252,7 @@
   },
   {
     "id": "P_hotelAdm",
-    "name": "Администратор отеля",
+    "name": "Адміністратор готелю",
     "requires": [
       "hotelPract"
     ],
@@ -1269,7 +1269,7 @@
   },
   {
     "id": "P_carer",
-    "name": "Сиделка",
+    "name": "Доглядальниця",
     "requires": [
       "carerCourse"
     ],
@@ -1277,7 +1277,7 @@
   },
   {
     "id": "P_nails",
-    "name": "Мастер маникюра",
+    "name": "Майстер манікюру",
     "requires": [
       "nailsDesign",
       "comm"
@@ -1294,7 +1294,7 @@
   },
   {
     "id": "P_guide",
-    "name": "Экскурсовод",
+    "name": "Екскурсовод",
     "requires": [
       "guide",
       "engB"
@@ -1303,7 +1303,7 @@
   },
   {
     "id": "P_crane",
-    "name": "Крановщик",
+    "name": "Кранівник",
     "requires": [
       "crane",
       "med"
@@ -1312,7 +1312,7 @@
   },
   {
     "id": "P_windows",
-    "name": "Монтажник окон",
+    "name": "Монтажник вікон",
     "requires": [
       "winPract"
     ],
@@ -1338,7 +1338,7 @@
   },
   {
     "id": "P_landscape",
-    "name": "Ландшафтный дизайнер",
+    "name": "Ландшафтний дизайнер",
     "requires": [
       "landscape",
       "comm"
@@ -1355,7 +1355,7 @@
   },
   {
     "id": "P_ba",
-    "name": "Бизнес-аналитик",
+    "name": "Бізнес-аналітик",
     "requires": [
       "ba",
       "engB"
@@ -1364,7 +1364,7 @@
   },
   {
     "id": "P_pm",
-    "name": "Менеджер проектов",
+    "name": "Менеджер проєктів",
     "requires": [
       "pmCert"
     ],
@@ -1388,7 +1388,7 @@
   },
   {
     "id": "P_callc",
-    "name": "Оператор колл-центра",
+    "name": "Оператор кол-центру",
     "requires": [
       "comm",
       "pc"
@@ -1405,7 +1405,7 @@
   },
   {
     "id": "P_baker",
-    "name": "Пекарь",
+    "name": "Пекар",
     "requires": [
       "bake",
       "haccp"
@@ -1414,7 +1414,7 @@
   },
   {
     "id": "P_somm",
-    "name": "Сомелье",
+    "name": "Сомельє",
     "requires": [
       "sommCert"
     ],
@@ -1431,7 +1431,7 @@
   },
   {
     "id": "P_makeup",
-    "name": "Визажист",
+    "name": "Візажист",
     "requires": [
       "makeupPract",
       "comm"
@@ -1440,7 +1440,7 @@
   },
   {
     "id": "P_tattoo",
-    "name": "Тату-мастер",
+    "name": "Тату-майстер",
     "requires": [
       "tattooApp"
     ],
@@ -1448,7 +1448,7 @@
   },
   {
     "id": "P_interior",
-    "name": "Дизайнер интерьеров",
+    "name": "Дизайнер інтер'єрів",
     "requires": [
       "interior",
       "comm"
@@ -1457,7 +1457,7 @@
   },
   {
     "id": "P_librarian",
-    "name": "Библиотекарь",
+    "name": "Бібліотекар",
     "requires": [
       "libDigital"
     ],
@@ -1465,7 +1465,7 @@
   },
   {
     "id": "P_copy",
-    "name": "Копирайтер",
+    "name": "Копірайтер",
     "requires": [
       "copy"
     ],
@@ -1473,7 +1473,7 @@
   },
   {
     "id": "P_seo",
-    "name": "SEO-специалист",
+    "name": "SEO-фахівець",
     "requires": [
       "seo"
     ],
@@ -1481,7 +1481,7 @@
   },
   {
     "id": "P_hvac",
-    "name": "Мастер по кондиционерам",
+    "name": "Майстер з кондиціонерів",
     "requires": [
       "hvacCert"
     ],
@@ -1489,7 +1489,7 @@
   },
   {
     "id": "P_lift",
-    "name": "Механик лифтов",
+    "name": "Механік ліфтів",
     "requires": [
       "lift"
     ],
@@ -1506,7 +1506,7 @@
   },
   {
     "id": "P_signint",
-    "name": "Сурдопереводчик",
+    "name": "Перекладач жестової мови",
     "requires": [
       "signPract"
     ],
@@ -1514,7 +1514,7 @@
   },
   {
     "id": "P_taxidisp",
-    "name": "Диспетчер такси",
+    "name": "Диспетчер таксі",
     "requires": [
       "comm",
       "pc"
@@ -1523,7 +1523,7 @@
   },
   {
     "id": "P_butcher",
-    "name": "Мясник",
+    "name": "М'ясник",
     "requires": [
       "butcher"
     ],
@@ -1531,7 +1531,7 @@
   },
   {
     "id": "P_fisher",
-    "name": "Рыбак",
+    "name": "Рибалка",
     "requires": [
       "fishBoat"
     ],
@@ -1539,7 +1539,7 @@
   },
   {
     "id": "P_forester",
-    "name": "Лесник",
+    "name": "Лісник",
     "requires": [
       "forestCollege",
       "fit"
@@ -1548,7 +1548,7 @@
   },
   {
     "id": "P_sportcoach",
-    "name": "Тренер спортивной секции",
+    "name": "Тренер спортивної секції",
     "requires": [
       "sportCoach"
     ],
@@ -1556,7 +1556,7 @@
   },
   {
     "id": "P_counselor",
-    "name": "Вожатый в лагере",
+    "name": "Вожатий у таборі",
     "requires": [
       "comm",
       "firstaid"
@@ -1565,7 +1565,7 @@
   },
   {
     "id": "P_postman",
-    "name": "Почтальон",
+    "name": "Листоноша",
     "requires": [
       "fit",
       "pc"
@@ -1574,7 +1574,7 @@
   },
   {
     "id": "P_taster",
-    "name": "Дегустатор (чай, кофе)",
+    "name": "Дегустатор (чай, кава)",
     "requires": [
       "tasteCert"
     ],
@@ -1582,7 +1582,7 @@
   },
   {
     "id": "P_perfumer",
-    "name": "Парфюмер",
+    "name": "Парфумер",
     "requires": [
       "perfume"
     ],
@@ -1590,7 +1590,7 @@
   },
   {
     "id": "P_diverweld",
-    "name": "Водолаз-сварщик",
+    "name": "Водолаз-зварник",
     "requires": [
       "uwWeld"
     ],
@@ -1598,7 +1598,7 @@
   },
   {
     "id": "P_gamekeeper",
-    "name": "Егерь",
+    "name": "Єгер",
     "requires": [
       "hunt"
     ],
@@ -1606,7 +1606,7 @@
   },
   {
     "id": "P_lighthouse",
-    "name": "Смотритель маяка",
+    "name": "Доглядач маяка",
     "requires": [
       "lighthouse"
     ],
@@ -1614,7 +1614,7 @@
   },
   {
     "id": "P_queenbreed",
-    "name": "Пчеловод-маточник",
+    "name": "Бджоляр-матковод",
     "requires": [
       "queen"
     ],
@@ -1622,7 +1622,7 @@
   },
   {
     "id": "P_mattress",
-    "name": "Тестировщик матрасов",
+    "name": "Тестувальник матраців",
     "requires": [
       "comm",
       "pc"
@@ -1631,7 +1631,7 @@
   },
   {
     "id": "P_slidetester",
-    "name": "Тестировщик водных горок",
+    "name": "Тестувальник водяних гірок",
     "requires": [
       "slideTest"
     ],
@@ -1639,7 +1639,7 @@
   },
   {
     "id": "P_entomologist",
-    "name": "Судебный энтомолог",
+    "name": "Судовий ентомолог",
     "requires": [
       "forensicEnt",
       "research"
@@ -1648,7 +1648,7 @@
   },
   {
     "id": "P_organtuner",
-    "name": "Настройщик органов",
+    "name": "Настроювач органів",
     "requires": [
       "organ",
       "acoust"
@@ -1657,7 +1657,7 @@
   },
   {
     "id": "P_stunt",
-    "name": "Каскадёр",
+    "name": "Каскадер",
     "requires": [
       "stuntSchool",
       "drive"
@@ -1683,7 +1683,7 @@
   },
   {
     "id": "P_detective",
-    "name": "Оперуполномоченный",
+    "name": "Оперуповноважений",
     "requires": [
       "operative"
     ],
@@ -1691,7 +1691,7 @@
   },
   {
     "id": "P_customsOff",
-    "name": "Таможенный инспектор",
+    "name": "Митний інспектор",
     "requires": [
       "customsOff"
     ],
@@ -1699,7 +1699,7 @@
   },
   {
     "id": "P_border",
-    "name": "Пограничник",
+    "name": "Прикордонник",
     "requires": [
       "border"
     ],
@@ -1707,7 +1707,7 @@
   },
   {
     "id": "P_civil",
-    "name": "Государственный служащий",
+    "name": "Державний службовець",
     "requires": [
       "civil",
       "pc"
@@ -1716,7 +1716,7 @@
   },
   {
     "id": "P_deputy",
-    "name": "Депутат местного совета",
+    "name": "Депутат місцевої ради",
     "requires": [
       "civil",
       "manage",
@@ -1735,7 +1735,7 @@
   },
   {
     "id": "P_forensic",
-    "name": "Эксперт-криминалист",
+    "name": "Експерт-криміналіст",
     "requires": [
       "forensic"
     ],
@@ -1743,7 +1743,7 @@
   },
   {
     "id": "P_clerk",
-    "name": "Секретарь судебного заседания",
+    "name": "Секретар судового засідання",
     "requires": [
       "courtPract"
     ],
@@ -1751,7 +1751,7 @@
   },
   {
     "id": "P_bailiff",
-    "name": "Государственный исполнитель",
+    "name": "Державний виконавець",
     "requires": [
       "enforce"
     ],
@@ -1759,7 +1759,7 @@
   },
   {
     "id": "P_fireInsp",
-    "name": "Пожарный инспектор",
+    "name": "Пожежний інспектор",
     "requires": [
       "fireInsp"
     ],
@@ -1767,7 +1767,7 @@
   },
   {
     "id": "P_formed",
-    "name": "Судмедэксперт",
+    "name": "Судмедексперт",
     "requires": [
       "forMed"
     ],
@@ -1776,7 +1776,7 @@
   },
   {
     "id": "P_epid",
-    "name": "Эпидемиолог",
+    "name": "Епідеміолог",
     "requires": [
       "epid"
     ],
@@ -1785,7 +1785,7 @@
   },
   {
     "id": "P_corrections",
-    "name": "Сотрудник исправительного учреждения",
+    "name": "Працівник установи виконання покарань",
     "requires": [
       "corrTrain"
     ],
@@ -1793,7 +1793,7 @@
   },
   {
     "id": "P_depAssist",
-    "name": "Помощник депутата",
+    "name": "Помічник депутата",
     "requires": [
       "civil",
       "writing"
@@ -1802,7 +1802,7 @@
   },
   {
     "id": "P_mp",
-    "name": "Народный депутат (парламент)",
+    "name": "Народний депутат (парламент)",
     "requires": [
       "P_deputy",
       "legis"
@@ -1811,7 +1811,7 @@
   },
   {
     "id": "P_mayor",
-    "name": "Глава громады (мэр)",
+    "name": "Голова громади (мер)",
     "requires": [
       "P_deputy",
       "municip"
@@ -1820,7 +1820,7 @@
   },
   {
     "id": "P_minister",
-    "name": "Министр",
+    "name": "Міністр",
     "requires": [
       "P_mp",
       "publicPolicy"
@@ -1829,7 +1829,7 @@
   },
   {
     "id": "P_press",
-    "name": "Пресс-секретарь госоргана",
+    "name": "Пресс-секретар держоргану",
     "requires": [
       "civil",
       "pr"
@@ -1838,7 +1838,7 @@
   },
   {
     "id": "P_legalDrafter",
-    "name": "Юрист-законотворец",
+    "name": "Юрист-законотворець",
     "requires": [
       "legis"
     ],
@@ -1846,7 +1846,7 @@
   },
   {
     "id": "P_taxInsp",
-    "name": "Налоговый инспектор",
+    "name": "Податковий інспектор",
     "requires": [
       "civil",
       "tax"
@@ -1855,7 +1855,7 @@
   },
   {
     "id": "P_cnap",
-    "name": "Администратор центра админуслуг (ЦНАП)",
+    "name": "Адміністратор ЦНАП",
     "requires": [
       "adminServ"
     ],
@@ -1863,7 +1863,7 @@
   },
   {
     "id": "P_election",
-    "name": "Член избирательной комиссии",
+    "name": "Член виборчої комісії",
     "requires": [
       "lawbase",
       "pc"
@@ -1872,7 +1872,7 @@
   },
   {
     "id": "P_stateAudit",
-    "name": "Государственный аудитор",
+    "name": "Державний аудитор",
     "requires": [
       "audit",
       "civil"
@@ -1881,7 +1881,7 @@
   },
   {
     "id": "P_socInsp",
-    "name": "Социальный инспектор",
+    "name": "Соціальний інспектор",
     "requires": [
       "social",
       "civil"
@@ -1890,7 +1890,7 @@
   },
   {
     "id": "P_ombud",
-    "name": "Сотрудник офиса омбудсмена",
+    "name": "Працівник офісу омбудсмана",
     "requires": [
       "humRights",
       "civil"
@@ -1899,7 +1899,7 @@
   },
   {
     "id": "P_referee",
-    "name": "Спортивный судья",
+    "name": "Спортивний суддя",
     "requires": [
       "refCat"
     ],
@@ -1907,7 +1907,7 @@
   },
   {
     "id": "P_actor",
-    "name": "Актёр",
+    "name": "Актор",
     "requires": [
       "theaterSchool"
     ],
@@ -1915,7 +1915,7 @@
   },
   {
     "id": "P_musician",
-    "name": "Музыкант",
+    "name": "Музикант",
     "requires": [
       "musicSchool"
     ],
@@ -1931,7 +1931,7 @@
   },
   {
     "id": "P_animator2d",
-    "name": "Аниматор-мультипликатор",
+    "name": "Аніматор-мультиплікатор",
     "requires": [
       "animPortf"
     ],
@@ -1939,7 +1939,7 @@
   },
   {
     "id": "P_partyAnim",
-    "name": "Аниматор на праздниках",
+    "name": "Аніматор на святах",
     "requires": [
       "comm",
       "fit"
@@ -1957,7 +1957,7 @@
   },
   {
     "id": "P_embedded",
-    "name": "Программист микроконтроллеров",
+    "name": "Програміст мікроконтролерів",
     "requires": [
       "mcu"
     ],
@@ -1965,7 +1965,7 @@
   },
   {
     "id": "P_winemaker",
-    "name": "Винодел",
+    "name": "Винороб",
     "requires": [
       "vine",
       "taste"
@@ -1974,7 +1974,7 @@
   },
   {
     "id": "P_ispolkom",
-    "name": "Специалист исполкома",
+    "name": "Фахівець виконкому",
     "requires": [
       "municip"
     ],
@@ -1982,7 +1982,7 @@
   },
   {
     "id": "P_archivist",
-    "name": "Архивист госархива",
+    "name": "Архівіст держархіву",
     "requires": [
       "archive",
       "civil"
@@ -1991,7 +1991,7 @@
   },
   {
     "id": "P_migr",
-    "name": "Инспектор миграционной службы",
+    "name": "Інспектор міграційної служби",
     "requires": [
       "migration",
       "civil"
@@ -2000,7 +2000,7 @@
   },
   {
     "id": "P_employment",
-    "name": "Специалист службы занятости",
+    "name": "Фахівець служби зайнятості",
     "requires": [
       "civil",
       "hr"
@@ -2009,7 +2009,7 @@
   },
   {
     "id": "P_registrar",
-    "name": "Госрегистратор недвижимости",
+    "name": "Держреєстратор нерухомості",
     "requires": [
       "realtyReg"
     ],
@@ -2017,7 +2017,7 @@
   },
   {
     "id": "P_laborInsp",
-    "name": "Инспектор по охране труда",
+    "name": "Інспектор з охорони праці",
     "requires": [
       "laborInsp",
       "civil"
@@ -2026,7 +2026,7 @@
   },
   {
     "id": "P_sanDoc",
-    "name": "Санитарный врач",
+    "name": "Санітарний лікар",
     "requires": [
       "epid",
       "civil"
@@ -2036,7 +2036,7 @@
   },
   {
     "id": "P_treasury",
-    "name": "Сотрудник казначейства",
+    "name": "Працівник казначейства",
     "requires": [
       "treasury"
     ],
@@ -2044,7 +2044,7 @@
   },
   {
     "id": "P_patrol",
-    "name": "Патрульный полицейский",
+    "name": "Патрульний поліцейський",
     "requires": [
       "police",
       "drive"
@@ -2053,7 +2053,7 @@
   },
   {
     "id": "P_district",
-    "name": "Участковый инспектор",
+    "name": "Дільничний офіцер поліції",
     "requires": [
       "districtWork"
     ],
@@ -2061,7 +2061,7 @@
   },
   {
     "id": "P_juvenile",
-    "name": "Инспектор ювенальной полиции",
+    "name": "Інспектор ювенальної поліції",
     "requires": [
       "juvenile"
     ],
@@ -2069,7 +2069,7 @@
   },
   {
     "id": "P_policeDog",
-    "name": "Кинолог-полицейский",
+    "name": "Кінолог-поліцейський",
     "requires": [
       "policeDog"
     ],
@@ -2077,7 +2077,7 @@
   },
   {
     "id": "P_eod",
-    "name": "Сапёр-взрывотехник",
+    "name": "Сапер-вибухотехнік",
     "requires": [
       "eod"
     ],
@@ -2085,7 +2085,7 @@
   },
   {
     "id": "P_swat",
-    "name": "Боец спецназа",
+    "name": "Боєць спецпризначення",
     "requires": [
       "swat"
     ],
@@ -2113,7 +2113,7 @@
   },
   {
     "id": "P_endo",
-    "name": "Эндокринолог",
+    "name": "Ендокринолог",
     "requires": [
       "endo",
       "comm"
@@ -2133,7 +2133,7 @@
   },
   {
     "id": "P_ent",
-    "name": "ЛОР-врач",
+    "name": "ЛОР-лікар",
     "requires": [
       "ent",
       "comm"
@@ -2153,7 +2153,7 @@
   },
   {
     "id": "P_dentSurg",
-    "name": "Стоматолог-хирург",
+    "name": "Стоматолог-хірург",
     "requires": [
       "dentSurg",
       "firstaid"
@@ -2173,7 +2173,7 @@
   },
   {
     "id": "P_physio",
-    "name": "Физиотерапевт",
+    "name": "Фізіотерапевт",
     "requires": [
       "physio",
       "comm"
@@ -2182,7 +2182,7 @@
   },
   {
     "id": "P_diet",
-    "name": "Диетолог",
+    "name": "Дієтолог",
     "requires": [
       "diet",
       "comm"
@@ -2191,7 +2191,7 @@
   },
   {
     "id": "P_clinPsy",
-    "name": "Медицинский психолог",
+    "name": "Медичний психолог",
     "requires": [
       "clinPsy",
       "psyPract"
@@ -2200,7 +2200,7 @@
   },
   {
     "id": "P_provizor",
-    "name": "Провизор (заведующий аптекой)",
+    "name": "Провізор (завідувач аптеки)",
     "requires": [
       "P_pharm",
       "provizor"
@@ -2210,7 +2210,7 @@
   },
   {
     "id": "P_rifleman",
-    "name": "Стрелок",
+    "name": "Стрілець",
     "requires": [
       "infantry"
     ],
@@ -2218,7 +2218,7 @@
   },
   {
     "id": "P_tanker",
-    "name": "Танкист",
+    "name": "Танкіст",
     "requires": [
       "tankCrew"
     ],
@@ -2226,7 +2226,7 @@
   },
   {
     "id": "P_artillery",
-    "name": "Артиллерист",
+    "name": "Артилерист",
     "requires": [
       "artillery"
     ],
@@ -2234,7 +2234,7 @@
   },
   {
     "id": "P_combatMedic",
-    "name": "Военный медик",
+    "name": "Бойовий медик",
     "requires": [
       "milMed"
     ],
@@ -2242,7 +2242,7 @@
   },
   {
     "id": "P_signaler",
-    "name": "Военный связист",
+    "name": "Військовий зв'язківець",
     "requires": [
       "signal"
     ],
@@ -2250,7 +2250,7 @@
   },
   {
     "id": "P_milDrone",
-    "name": "Военный оператор дронов",
+    "name": "Військовий оператор дронів",
     "requires": [
       "milDrone"
     ],
@@ -2258,7 +2258,7 @@
   },
   {
     "id": "P_officer",
-    "name": "Офицер",
+    "name": "Офіцер",
     "requires": [
       "officerSchool"
     ],
@@ -2266,7 +2266,7 @@
   },
   {
     "id": "P_commander",
-    "name": "Командир подразделения",
+    "name": "Командир підрозділу",
     "requires": [
       "P_officer",
       "command"
@@ -2275,7 +2275,7 @@
   },
   {
     "id": "P_filmDir",
-    "name": "Режиссёр",
+    "name": "Режисер",
     "requires": [
       "directing",
       "vedit"
@@ -2284,7 +2284,7 @@
   },
   {
     "id": "P_dop",
-    "name": "Кинооператор",
+    "name": "Кінооператор",
     "requires": [
       "camera",
       "vedit"
@@ -2302,7 +2302,7 @@
   },
   {
     "id": "P_radioHost",
-    "name": "Радиоведущий",
+    "name": "Радіоведучий",
     "requires": [
       "radioHost"
     ],
@@ -2337,7 +2337,7 @@
   },
   {
     "id": "P_sec",
-    "name": "Специалист по кибербезопасности",
+    "name": "Фахівець з кібербезпеки",
     "requires": [
       "secbase",
       "engB"
@@ -2346,7 +2346,7 @@
   },
   {
     "id": "P_hack",
-    "name": "Этичный хакер (пентестер)",
+    "name": "Етичний хакер (пентестер)",
     "requires": [
       "P_sec",
       "pentest"
@@ -2372,7 +2372,7 @@
   },
   {
     "id": "P_chacc",
-    "name": "Главный бухгалтер",
+    "name": "Головний бухгалтер",
     "requires": [
       "P_acc",
       "tax",
@@ -2382,7 +2382,7 @@
   },
   {
     "id": "P_truck",
-    "name": "Дальнобойщик",
+    "name": "Далекобійник",
     "requires": [
       "tacho",
       "med"
@@ -2391,7 +2391,7 @@
   },
   {
     "id": "P_eng",
-    "name": "Инженер-конструктор",
+    "name": "Інженер-конструктор",
     "requires": [
       "cad",
       "mech"
@@ -2400,7 +2400,7 @@
   },
   {
     "id": "P_load",
-    "name": "Грузчик",
+    "name": "Вантажник",
     "requires": [
       "fit"
     ],
@@ -2408,7 +2408,7 @@
   },
   {
     "id": "P_rigger",
-    "name": "Стропальщик-такелажник",
+    "name": "Стропальник-такелажник",
     "requires": [
       "P_load",
       "loadTech"
@@ -2417,7 +2417,7 @@
   },
   {
     "id": "P_clean",
-    "name": "Дворник",
+    "name": "Двірник",
     "requires": [
       "fit"
     ],
@@ -2425,7 +2425,7 @@
   },
   {
     "id": "P_cleaner",
-    "name": "Уборщик",
+    "name": "Прибиральник",
     "requires": [
       "fit"
     ],
@@ -2433,7 +2433,7 @@
   },
   {
     "id": "P_cashier",
-    "name": "Продавец-кассир",
+    "name": "Продавець-касир",
     "requires": [
       "math9",
       "comm"
@@ -2442,7 +2442,7 @@
   },
   {
     "id": "P_waiter",
-    "name": "Официант",
+    "name": "Офіціант",
     "requires": [
       "comm",
       "fit"
@@ -2460,7 +2460,7 @@
   },
   {
     "id": "P_lect",
-    "name": "Преподаватель вуза",
+    "name": "Викладач вишу",
     "requires": [
       "phd",
       "pract"
@@ -2469,7 +2469,7 @@
   },
   {
     "id": "P_prof",
-    "name": "Профессор университета",
+    "name": "Професор університету",
     "requires": [
       "P_lect",
       "publish"
@@ -2478,7 +2478,7 @@
   },
   {
     "id": "P_asu",
-    "name": "Инженер АСУ ТП",
+    "name": "Інженер АСК ТП",
     "requires": [
       "plc",
       "safe"
@@ -2487,7 +2487,7 @@
   },
   {
     "id": "P_sys",
-    "name": "Системный администратор",
+    "name": "Системний адміністратор",
     "requires": [
       "net",
       "linux",
@@ -2497,7 +2497,7 @@
   },
   {
     "id": "P_dev",
-    "name": "Программист",
+    "name": "Програміст",
     "requires": [
       "prog",
       "engB",
@@ -2507,7 +2507,7 @@
   },
   {
     "id": "P_eln",
-    "name": "Инженер-электроник",
+    "name": "Інженер-електронік",
     "requires": [
       "electr",
       "hmath",
@@ -2517,7 +2517,7 @@
   },
   {
     "id": "P_chem",
-    "name": "Инженер-технолог",
+    "name": "Інженер-технолог",
     "requires": [
       "chemE",
       "safe"

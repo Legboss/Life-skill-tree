@@ -21,7 +21,7 @@ data/                 the whole database, plain JSON files
   countries.json      countries, average salary, per-profession adjustments
   salary-sources.json open salary sources for automatic collection
   i18n/ui.json        interface text in all languages
-  i18n/<lang>.json    translations of skills, professions, levels and countries (en, uk, zh, ja, ko)
+  i18n/<lang>.json    translations of skills, professions, levels and countries (ru, en, zh, ja, ko)
 site/
   index.html          the page itself
   data.js             built from data/ by the command below; do not edit by hand
@@ -41,9 +41,9 @@ Every change to the database is checked automatically: GitHub runs the same vali
 
 ## Contributing
 
-Anyone can add a step to a profession, add a new profession, or fix a salary or a translation. If you'd rather not touch the files, just open an Issue using the "Propose a step to a profession" template. Details with an example: [CONTRIBUTING.md](CONTRIBUTING.md) (in Russian).
+Anyone can add a step to a profession, add a new profession, or fix a salary or a translation. If you'd rather not touch the files, just open an Issue using the "Запропонувати крок до професії" (Propose a step to a profession) template. Details with an example: [CONTRIBUTING.md](CONTRIBUTING.md) (in Ukrainian; [Russian version](CONTRIBUTING.ru.md)).
 
-The database's primary language is Russian. When you add a skill or profession you can add its translation to `data/i18n/<lang>.json` right away, or leave it: the build will list what's missing and someone will translate it.
+The database's primary language is Ukrainian: names and descriptions in `data/` are written in Ukrainian. When you add a skill or profession you can add its translation to `data/i18n/<lang>.json` right away, or leave it: the build will list what's missing and someone will translate it.
 
 ## Salaries and AI
 

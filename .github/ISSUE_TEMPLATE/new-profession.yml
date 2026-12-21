@@ -1,23 +1,23 @@
-name: Новая профессия
-description: Профессии нет в древе
-title: "[Профессия] "
-labels: ["данные", "профессия"]
+name: Нова професія
+description: Професії немає в дереві
+title: "[Професія] "
+labels: ["дані", "професія"]
 body:
   - type: input
     id: name
     attributes:
-      label: Профессия
+      label: Професія
     validations:
       required: true
   - type: textarea
     id: path
     attributes:
-      label: Путь к ней
-      description: Что нужно выучить и пройти, по порядку
+      label: Шлях до неї
+      description: Що потрібно вивчити й пройти, по черзі. Можна писати будь-якою мовою.
     validations:
       required: true
   - type: input
     id: salary
     attributes:
-      label: Зарплата, если знаете
-      placeholder: 40 000 грн в месяц, Украина, источник…
+      label: Зарплата, якщо знаєте
+      placeholder: 40 000 грн на місяць, Україна, джерело…

@@ -1,29 +1,29 @@
-name: Поправить зарплату
-description: Зарплата в древе не совпадает с реальностью
+name: Виправити зарплату
+description: Зарплата в дереві не збігається з реальністю
 title: "[Зарплата] "
-labels: ["зарплаты"]
+labels: ["зарплати"]
 body:
   - type: input
     id: country
     attributes:
-      label: Страна и регион
+      label: Країна й регіон
     validations:
       required: true
   - type: input
     id: profession
     attributes:
-      label: Профессия
+      label: Професія
     validations:
       required: true
   - type: input
     id: value
     attributes:
-      label: Зарплата в месяц, до налогов
+      label: Зарплата на місяць, до податків
     validations:
       required: true
   - type: input
     id: source
     attributes:
-      label: Источник
+      label: Джерело
     validations:
       required: true

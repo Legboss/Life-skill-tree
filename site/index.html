@@ -139,7 +139,7 @@ ol li small{display:block;color:var(--mute);font-size:14px}ol li b{font-weight:5
 const DATA=window.SKILL_DATA;
 const LANGS={uk:'Українська',ru:'Русский',en:'English',zh:'中文',ja:'日本語',ko:'한국어'},LOC={ru:'ru-RU',uk:'uk-UA',en:'en-US',zh:'zh-CN',ja:'ja-JP',ko:'ko-KR'};
 const LANG=(()=>{try{const v=JSON.parse(localStorage.getItem('lifeTree')||'null')?.lang;if(LANGS[v])return v}catch(e){}const n=(navigator.language||'uk').slice(0,2).toLowerCase();return ['en','zh','ja','ko'].includes(n)?n:'uk'})();
-const UI=DATA.i18n?.ui||{},TR=LANG==='ru'?null:DATA.i18n?.langs?.[LANG];
+const UI=DATA.i18n?.ui||{},TR=LANG==='uk'?null:DATA.i18n?.langs?.[LANG];
 const T=(k,v)=>{let x=UI[k]?.[LANG]??UI[k]?.ru??k;if(v)x=x.replace(/\{(\w+)\}/g,(_,y)=>v[y]??'');return x};
 if(TR){DATA.skills.forEach(x=>{const t=TR.skills?.[x.id];if(t){if(t[0])x.name=t[0];if(t[1])x.learn=t[1]}});DATA.professions.forEach(x=>{const t=TR.professions?.[x.id];if(t)x.name=t});
  DATA.levels.forEach((l,i)=>{if(TR.levels?.[i])l.name=TR.levels[i]});DATA.countries.forEach(c=>{const t=TR.countries?.[c.code];if(t){if(t.name)c.name=t.name;(c.regions||[]).forEach(r=>{if(t.regions?.[r.code])r.name=t.regions[r.code]})}})}
