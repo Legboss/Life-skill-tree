@@ -110,6 +110,13 @@
     "BC": "British Columbia",
     "QC": "Quebec"
    }
+  },
+  "RU": {
+   "name": "Russian Federation",
+   "regions": {
+    "MOW": "Moscow",
+    "SPE": "Saint Petersburg"
+   }
   }
  },
  "skills": {

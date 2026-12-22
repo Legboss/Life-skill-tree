@@ -384,5 +384,25 @@
         "avgMonthly": 5604
       }
     ]
+  },
+  {
+    "code": "RU",
+    "name": "Російська Федерація",
+    "currency": "₽",
+    "avgMonthly": 103014,
+    "perEuro": 90.3,
+    "source": "Rosstat 2026, ЦБ РФ 12.2026",
+    "regions": [
+      {
+        "code": "MOW",
+        "name": "Москва",
+        "avgMonthly": 219600
+      },
+      {
+        "code": "SPE",
+        "name": "Санкт-Петербург",
+        "avgMonthly": 128200
+      }
+    ]
   }
 ]
