@@ -23,18 +23,20 @@ for(const s of skills){const w=`навичка "${s.id}"`;
 for(const p of professions){const w=`професія "${p.id}"`;
   if(!p.id.startsWith('P_'))err(w,'id професії починається з P_, наприклад "P_actor"');
   if(!(typeof p.payFactor==='number'&&p.payFactor>0))err(w,'payFactor: число, у скільки разів зарплата вища за середню по країні (1 = середня)');
+  if(p.anyOf!==undefined){if(!Array.isArray(p.anyOf)||p.anyOf.length<2)err(w,'anyOf має бути списком щонайменше з двох id: достатньо одного з них');else for(const r of p.anyOf)if(!ids.has(r))err(w,`в anyOf є "${r}", але такої навички чи професії немає`);else if(r===p.id)err(w,'anyOf не може містити саму професію')}
+  if(p.expYears!==undefined&&!(typeof p.expYears==='number'&&p.expYears>=0))err(w,'expYears має бути числом років');
   if(p.payLike&&ids.get(p.payLike)?.kind!=='професія')err(w,`payLike посилається на невідому професію "${p.payLike}"`);}
 for(const[id,{kind,x}]of ids)for(const r of x.requires||[]){const t=ids.get(r);
   if(!t){err(`${kind} "${id}"`,`у requires є "${r}", але такої навички чи професії немає`);continue}
   if(kind==='навичка'&&t.kind==='професія')err(`навичка "${id}"`,`навичка не може вимагати професію "${r}"`);
   if(kind==='навичка'&&t.kind==='навичка'&&t.x.level>x.level)err(`навичка "${id}"`,`рівень ${x.level} нижчий, ніж у потрібного "${r}" (${t.x.level}); шлях має йти від центру назовні`);}
 // цикли
-const state={};const dfs=(id,path)=>{if(state[id]===2)return;if(state[id]===1){err('цикл',[...path,id].join(' → '));return}state[id]=1;for(const r of ids.get(id)?.x.requires||[])if(ids.has(r))dfs(r,[...path,id]);state[id]=2};
+const state={};const dfs=(id,path)=>{if(state[id]===2)return;if(state[id]===1){err('цикл',[...path,id].join(' → '));return}state[id]=1;for(const r of [...(ids.get(id)?.x.requires||[]),...(ids.get(id)?.x.anyOf||[])])if(ids.has(r))dfs(r,[...path,id]);state[id]=2};
 for(const id of ids.keys())dfs(id,[]);
 // зайві зв'язки (попередження)
 const anc={};const A=id=>anc[id]??=(()=>{const s=new Set();for(const r of ids.get(id)?.x.requires||[])if(ids.has(r)){s.add(r);A(r).forEach(v=>s.add(v))}return s})();
 if(!errors.length)for(const[id,{x}]of ids)for(const r of x.requires)if(x.requires.some(o=>o!==r&&A(o).has(r)))warn(id,`зв'язок із "${r}" зайвий: він і так випливає з інших вимог`);
-const used=new Set([...ids.values()].flatMap(({x})=>x.requires));
+const used=new Set([...ids.values()].flatMap(({x})=>[...x.requires,...(x.anyOf||[])]));
 for(const s of skills)if(!used.has(s.id))warn(`навичка "${s.id}"`,'нікуди не веде');
 for(const c of countries){const w=`країна "${c.code}"`;if(!c.name||!c.currency||!(c.avgMonthly>0)||!(c.perEuro>0))err(w,'потрібні name, currency, avgMonthly і perEuro');
   for(const k of Object.keys(c.payFactors||{}))if(ids.get(k)?.kind!=='професія')err(w,`payFactors: невідома професія "${k}"`);

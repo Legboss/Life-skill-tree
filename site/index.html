@@ -149,7 +149,7 @@ document.querySelectorAll('[data-i]').forEach(e=>e.textContent=T(e.dataset.i));
 document.querySelectorAll('[data-ia]').forEach(e=>e.dataset.ia.split(',').forEach(p=>{const[a,k]=p.split(':');e.setAttribute(a,T(k))}));
 {const ls=document.getElementById('langSel');ls.innerHTML=Object.entries(LANGS).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');ls.value=LANG;
  ls.addEventListener('change',()=>{try{const o=JSON.parse(localStorage.getItem('lifeTree')||'{}')||{};o.lang=ls.value;localStorage.setItem('lifeTree',JSON.stringify(o))}catch(e){}location.reload()})}
-const N=[...DATA.skills.map(x=>({id:x.id,name:x.name,req:x.requires,prof:false,lv:x.level,years:x.years})),...DATA.professions.map(x=>({id:x.id,name:x.name,req:x.requires,prof:true,exp:x.expYears}))];
+const N=[...DATA.skills.map(x=>({id:x.id,name:x.name,req:x.requires,prof:false,lv:x.level,years:x.years})),...DATA.professions.map(x=>({id:x.id,name:x.name,base:x.requires,any:x.anyOf||null,req:x.anyOf?[...x.requires,x.anyOf[0]]:x.requires,prof:true,exp:x.expYears}))];
 const M=Object.fromEntries(N.map(n=>[n.id,n]));
 const depth=n=>n.d??(n.d=n.req.length?1+Math.max(...n.req.map(r=>depth(M[r]))):0);
 N.forEach(depth);
@@ -192,6 +192,7 @@ function pay(id){const c=C[st.country];if(!c)return '';const v=payVal(id);return
 const D=Object.fromEntries(DATA.skills.map(x=>[x.id,x.learn]));
 const YDEF=DATA.levels.map(l=>l.years),YO={};
 const yOf=n=>n.years??YDEF[n.lv]??1;
+function pickAny(){N.forEach(n=>{if(!n.any)return;n.req=[...n.base,n.any[0]]});const g=new Set(st.got);N.forEach(n=>{if(!n.any)return;let best=n.any[0],bv=1e9;for(const o of n.any){const v=g.has(o)?-1:yearsTo(o,true)+(M[o].prof?(M[o].exp??3):yOf(M[o]));if(v<bv){bv=v;best=o}}n.req=[...n.base,best]})}
 function yearsTo(id,onlyLeft){const got=new Set(st.got),a=new Set();const go=x=>{if(a.has(x))return;a.add(x);M[x].req.forEach(go)};M[id].req.forEach(go);
  let lv=[0,0,0,0,0,0,0],l2=0,c4=0,exp=0;for(const x of a){const n=M[x];if(onlyLeft&&got.has(x))continue;if(n.prof){exp+=n.exp??3;continue}const y=yOf(n);if(n.lv===2)l2+=y;else if(n.lv===4&&y<2)c4+=y;else if(n.lv>0)lv[n.lv]=Math.max(lv[n.lv],y)}
  const uni=lv[4]>0;return lv[1]+Math.min(l2,3)+(uni?lv[4]:lv[3])+Math.min(c4,2)+lv[5]+lv[6]+exp}
@@ -263,7 +264,7 @@ function picker(id){const sel=document.getElementById(id),wrap=document.createEl
  sync();(window.pickSyncs??=[]).push(sync)}
 picker('country');picker('goal');
 
-const set=f=>{hist.push(JSON.stringify(st));if(hist.length>50)hist.shift();f();draw()};
+const set=f=>{hist.push(JSON.stringify(st));if(hist.length>50)hist.shift();f();pickAny();draw()};
 function toggle(id){let added=0;set(()=>{const g=new Set(st.got);if(g.has(id)){const drop=x=>{g.delete(x);N.filter(n=>n.req.includes(x)).forEach(n=>drop(n.id))};drop(id)}else{const add=x=>{if(g.has(x))return;g.add(x);if(x!==id&&!M[x].prof)added++;M[x].req.forEach(r=>{if(!M[r].prof)add(r)})};add(id)}st.got=[...g]});if(added)msg(T('alsoMarked',{name:M[id].name,n:added}))}
 let cam=null,moving=false,idleT=0,rafT=0,tHover=null,tDown=null,tMoved=0;const ptrs=new Map();
 function fitTree(){const W=tc.clientWidth||900,H=tc.clientHeight||800;cam={x:0,y:0,k:Math.min(W,H)/SPAN}}
@@ -281,7 +282,7 @@ function treeDraw(){
  if(!moving){g.globalAlpha=1;g.fillStyle=Cc.mute;g.font='400 12px "Russo One",sans-serif';g.textAlign='center';ringR.forEach((r,d)=>g.fillText(LVN[d],cx,cy-r*k-8));for(let i=0;i<PRN;i++)g.fillText(i?T('pringN',{n:i+1}):T('pring0'),cx,cy+(R0+PRG*i)*k+18)}
  // edges batched by style
  const bat={plain:new Path2D(),got:new Path2D(),need:new Path2D()};
- for(const n of N)for(const r of n.req){const a=M[r],on=path.has(r)&&path.has(n.id),gg=got.has(r)&&got.has(n.id),t=gg?'got':on?'need':'plain';if(moving&&t==='plain')continue;
+ for(const n of N)for(const r of (n.any?[...n.base,...n.any]:n.req)){const a=M[r],on=path.has(r)&&path.has(n.id),gg=got.has(r)&&got.has(n.id),t=gg?'got':on?'need':'plain';if(moving&&t==='plain')continue;
   const rm=(a.r+n.r)/2,[c1x,c1y]=pol(a.a,rm),[c2x,c2y]=pol(n.a,rm),P=bat[t];P.moveTo(X(a.x),Y(a.y));P.bezierCurveTo(X(c1x),Y(c1y),X(c2x),Y(c2y),X(n.x),Y(n.y))}
  g.lineWidth=1;g.strokeStyle=Cc.line;g.globalAlpha=foc?.08:.7;g.stroke(bat.plain);
  g.strokeStyle=Cc.got;g.globalAlpha=.9;g.lineWidth=1.5;g.stroke(bat.got);g.strokeStyle=Cc.goal;g.globalAlpha=1;g.lineWidth=2.5;g.stroke(bat.need);
@@ -368,7 +369,7 @@ function sphereDraw(){
  const P={};N.forEach(n=>{let[x,y,z]=n.p;[x,z]=[x*cy-z*sy,x*sy+z*cy];[y,z]=[y*cp-z*sp,y*sp+z*cp];const f=3/(3-z);P[n.id]={x:W/2+x*R*f,y:H/2+y*R*f,z,f,n}});
  const C1={got:col('--got'),open:col('--open'),goal:col('--goal'),line:col('--line'),ink:col('--ink'),mute:col('--mute')};
  const path=new Set();if(st.goal&&M[st.goal]){const go=x=>{if(path.has(x))return;path.add(x);M[x].req.forEach(go)};go(st.goal)}const focus=path.size>0,bg=col('--bg'),F=Math.max(0,Math.min(1,(st.fade??10)/100));
- N.forEach(n=>n.req.forEach(r=>{const a=P[r],b=P[n.id],on=path.has(r)&&path.has(n.id);const st2=on?(got.has(r)&&got.has(n.id)?'got':'need'):(!focus&&got.has(r)&&got.has(n.id)?'got':'');
+ N.forEach(n=>(n.any?[...n.base,...n.any]:n.req).forEach(r=>{const a=P[r],b=P[n.id],on=path.has(r)&&path.has(n.id);const st2=on?(got.has(r)&&got.has(n.id)?'got':'need'):(!focus&&got.has(r)&&got.has(n.id)?'got':'');
   g.strokeStyle=st2==='got'?C1.got:st2==='need'?C1.goal:C1.line;g.globalAlpha=on?.95:(st2?.9:.18+.12*(a.z+b.z))*(focus?F:1);g.lineWidth=on?2.5:1;g.beginPath();g.moveTo(a.x,a.y);g.lineTo(b.x,b.y);g.stroke()}));
  g.globalAlpha=1;proj=Object.values(P).sort((a,b)=>a.z-b.z);
  const open=n=>!got.has(n.id)&&n.req.every(r=>got.has(r));
@@ -398,7 +399,7 @@ const fadeI=document.getElementById('fade'),fadeV=document.getElementById('fadeV
 document.getElementById('tTree').addEventListener('click',()=>view('tree'));
 document.getElementById('tSphere').addEventListener('click',()=>view('sphere'));
 const ro=new ResizeObserver(()=>{if(!raf)sphereDraw()});ro.observe(cv);
-const start=d=>{if(d&&d.got){st=d;if(st.country&&!C[st.country])st.country='';st.got=st.got.filter(i=>M[i]);if(st.goal&&!M[st.goal])st.goal=''}draw()};
+const start=d=>{if(d&&d.got){st=d;if(st.country&&!C[st.country])st.country='';st.got=st.got.filter(i=>M[i]);if(st.goal&&!M[st.goal])st.goal=''}pickAny();draw()};
 h?.ready?h.ready(start):start(h?.data??null);
 if(st.view==='sphere')view('sphere');
 }
