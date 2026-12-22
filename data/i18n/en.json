@@ -1800,6 +1800,54 @@
   "inf11": [
    "Computer science (grade 11)",
    "Algorithms, programming basics, databases, networks"
+  ],
+  "plaster": [
+   "Plastering and painting",
+   "Plaster, filler, painting, decorative finishes, building materials"
+  ],
+  "steelErect": [
+   "Erecting building structures",
+   "Steel and concrete structures, fastening, work at height, drawings"
+  ],
+  "rollStock": [
+   "Rolling stock maintenance and repair",
+   "Carriages and locomotives, brakes, running gear, scheduled maintenance"
+  ],
+  "helpdesk": [
+   "User technical support",
+   "Installing software, user accounts, ticket systems, PC troubleshooting, talking to users"
+  ],
+  "soc": [
+   "Threat monitoring (SOC)",
+   "SIEM, log analysis, incident response, digital forensics, cryptography"
+  ],
+  "legalDocs": [
+   "Legal documents and legal databases",
+   "Contracts, claims, powers of attorney, searching legal databases and registers"
+  ],
+  "vetNurse": [
+   "Veterinary nursing (college)",
+   "Animal anatomy, microbiology, veterinary hygiene, basic procedures, animal care"
+  ],
+  "dispatch": [
+   "Transport dispatching",
+   "Planning runs, GPS tracking, talking to drivers, transport documents"
+  ],
+  "procure": [
+   "Procurement and supply",
+   "Finding suppliers, Prozorro tenders, contracts, stock control"
+  ],
+  "illustr": [
+   "Illustration",
+   "Digital and hand illustration, characters, Procreate, book and advertising art"
+  ],
+  "tourism": [
+   "Tourism and travel agency work",
+   "Tours, bookings, visas and insurance, tour operators, selling tours"
+  ],
+  "agroMechSk": [
+   "Farm machinery repair",
+   "Hydraulics, engines, diagnostics, repairing assemblies, servicing tractors and combines"
   ]
  },
  "professions": {
@@ -2093,6 +2141,20 @@
   "P_dev": "Programmer",
   "P_eln": "Electronics engineer",
   "P_chem": "Process engineer",
-  "P_cosmo": "Astronaut"
+  "P_cosmo": "Astronaut",
+  "P_painter": "Painter and decorator",
+  "P_plasterer": "Plasterer",
+  "P_steelErector": "Structural steel erector",
+  "P_railMech": "Rolling stock fitter",
+  "P_helpdesk": "IT support specialist",
+  "P_soc": "SOC analyst",
+  "P_paralegal": "Paralegal",
+  "P_kinderAsst": "Teaching assistant (kindergarten)",
+  "P_vetTech": "Veterinary technician",
+  "P_dispatch": "Transport dispatcher",
+  "P_buyer": "Procurement specialist",
+  "P_illustr": "Illustrator",
+  "P_tourAgent": "Travel agent",
+  "P_agroMech": "Farm machinery mechanic"
  }
 }

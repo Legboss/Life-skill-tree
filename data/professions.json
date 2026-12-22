@@ -2532,5 +2532,119 @@
       "space"
     ],
     "payFactor": 2.5
+  },
+  {
+    "id": "P_painter",
+    "name": "Маляр",
+    "requires": [
+      "plaster"
+    ],
+    "payFactor": 0.85
+  },
+  {
+    "id": "P_plasterer",
+    "name": "Штукатур",
+    "requires": [
+      "plaster"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_steelErector",
+    "name": "Монтажник будівельних конструкцій",
+    "requires": [
+      "steelErect"
+    ],
+    "payFactor": 1.0
+  },
+  {
+    "id": "P_railMech",
+    "name": "Слюсар з ремонту рухомого складу",
+    "requires": [
+      "rollStock"
+    ],
+    "payFactor": 0.9
+  },
+  {
+    "id": "P_helpdesk",
+    "name": "Фахівець технічної підтримки",
+    "requires": [
+      "helpdesk"
+    ],
+    "payFactor": 0.8
+  },
+  {
+    "id": "P_soc",
+    "name": "Аналітик SOC",
+    "requires": [
+      "soc",
+      "engB"
+    ],
+    "payFactor": 1.35
+  },
+  {
+    "id": "P_paralegal",
+    "name": "Помічник юриста",
+    "requires": [
+      "legalDocs"
+    ],
+    "payFactor": 0.85
+  },
+  {
+    "id": "P_kinderAsst",
+    "name": "Помічник вихователя",
+    "requires": [
+      "pedag",
+      "firstaid"
+    ],
+    "payFactor": 0.6
+  },
+  {
+    "id": "P_vetTech",
+    "name": "Ветеринарний фельдшер",
+    "requires": [
+      "vetNurse"
+    ],
+    "payFactor": 0.75
+  },
+  {
+    "id": "P_dispatch",
+    "name": "Диспетчер перевезень",
+    "requires": [
+      "dispatch"
+    ],
+    "payFactor": 0.85
+  },
+  {
+    "id": "P_buyer",
+    "name": "Фахівець із закупівель",
+    "requires": [
+      "procure"
+    ],
+    "payFactor": 1.0
+  },
+  {
+    "id": "P_illustr",
+    "name": "Ілюстратор",
+    "requires": [
+      "illustr"
+    ],
+    "payFactor": 0.95
+  },
+  {
+    "id": "P_tourAgent",
+    "name": "Менеджер з туризму",
+    "requires": [
+      "tourism"
+    ],
+    "payFactor": 0.85
+  },
+  {
+    "id": "P_agroMech",
+    "name": "Механік сільгосптехніки",
+    "requires": [
+      "agroMechSk"
+    ],
+    "payFactor": 0.95
   }
 ]
