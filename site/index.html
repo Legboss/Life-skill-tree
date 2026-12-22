@@ -263,7 +263,7 @@ function picker(id){const sel=document.getElementById(id),wrap=document.createEl
 picker('country');picker('goal');
 
 const set=f=>{hist.push(JSON.stringify(st));if(hist.length>50)hist.shift();f();draw()};
-function toggle(id){set(()=>{const g=new Set(st.got);if(g.has(id)){const drop=x=>{g.delete(x);N.filter(n=>n.req.includes(x)).forEach(n=>drop(n.id))};drop(id)}else g.add(id);st.got=[...g]})}
+function toggle(id){let added=0;set(()=>{const g=new Set(st.got);if(g.has(id)){const drop=x=>{g.delete(x);N.filter(n=>n.req.includes(x)).forEach(n=>drop(n.id))};drop(id)}else{const add=x=>{if(g.has(x))return;g.add(x);if(x!==id&&!M[x].prof)added++;M[x].req.forEach(r=>{if(!M[r].prof)add(r)})};add(id)}st.got=[...g]});if(added)msg(T('alsoMarked',{name:M[id].name,n:added}))}
 let cam=null,moving=false,idleT=0,rafT=0,tHover=null,tDown=null,tMoved=0;const ptrs=new Map();
 function fitTree(){const W=tc.clientWidth||900,H=tc.clientHeight||800;cam={x:0,y:0,k:Math.min(W,H)/SPAN}}
 function reqTree(){if(!rafT)rafT=requestAnimationFrame(()=>{rafT=0;treeDraw()})}
@@ -326,7 +326,8 @@ document.getElementById('profs').addEventListener('click',e=>{const r=e.target.c
 document.getElementById('goal').addEventListener('change',e=>set(()=>st.goal=e.target.value));
 const S9=['lit','ukrlit9','worldlit9','eng','hist','whist9','law9','art','math9','geom9','bio9','geog9','phys9','chem9','trud9','pc','health9','fit','comm'],PRE={s9:S9,s11:[...S9,...['ukr11','ukrlit11','worldlit11','engB','histua11','whist11','math11','bio11','phys11','chem11','fit11','defense11','art11','tech11','inf11']]};
 const dd=document.getElementById('dd'),sBtn=document.getElementById('skillsBtn'),sPanel=document.getElementById('skillsPanel'),sQ=document.getElementById('skillsQ'),sList=document.getElementById('skillsList');
-function renderSkills(){const q=sQ.value.trim().toLowerCase(),got=new Set(st.got);let h='';for(let i=0;i<=MAXL;i++){const items=N.filter(n=>!n.prof&&n.lv===i&&(!q||n.name.toLowerCase().includes(q))).sort(byName);if(!items.length)continue;h+=`<h3>${esc(LVN[i])}</h3>`+items.map(n=>`<label title="${esc(D[n.id]||'')}"><input type="checkbox" data-id="${n.id}"${got.has(n.id)?' checked':''}><span>${esc(n.name)}</span></label>`).join('')}sList.innerHTML=h||'<p class="hint">'+esc(T('nothing'))+'</p>'}
+const skwC={},skw=n=>skwC[n.id]??=(n.name+' '+(KWR[n.id]||'')+' '+(UI['kw_'+n.id]?Object.values(UI['kw_'+n.id]).join(' '):'')+' '+(D[n.id]||'')).toLowerCase();
+function renderSkills(){const q=sQ.value.trim().toLowerCase(),got=new Set(st.got);let h='';for(let i=0;i<=MAXL;i++){const items=N.filter(n=>!n.prof&&n.lv===i&&(!q||skw(n).includes(q))).sort(byName);if(!items.length)continue;h+=`<h3>${esc(LVN[i])}</h3>`+items.map(n=>`<label title="${esc(D[n.id]||'')}"><input type="checkbox" data-id="${n.id}"${got.has(n.id)?' checked':''}><span>${esc(n.name)}</span></label>`).join('')}sList.innerHTML=h||'<p class="hint">'+esc(T('nothing'))+'</p>'}
 function syncSkills(){const got=new Set(st.got);sPanel.querySelectorAll('[data-p]').forEach(x=>x.setAttribute('aria-pressed',PRE[x.dataset.p].every(i=>got.has(i))));document.getElementById('skillsCount').textContent='('+st.got.filter(i=>M[i]&&!M[i].prof).length+')';if(!sPanel.hidden)sList.querySelectorAll('input').forEach(c=>c.checked=got.has(c.dataset.id))}
 function panel(open){sPanel.hidden=!open;sBtn.setAttribute('aria-expanded',open);if(open){renderSkills();sQ.focus()}}
 sBtn.addEventListener('click',()=>panel(sPanel.hidden));

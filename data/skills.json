@@ -238,7 +238,8 @@
     "requires": [
       "pc"
     ],
-    "learn": "Коміти, гілки, merge і rebase, pull request, GitHub і GitLab"
+    "learn": "Коміти, гілки, merge і rebase, pull request, GitHub і GitLab",
+    "years": 0.5
   },
   {
     "id": "pyLang",
@@ -247,7 +248,8 @@
     "requires": [
       "prog"
     ],
-    "learn": "Синтаксис, типи даних, функції, ООП, модулі, pip і venv, робота з файлами"
+    "learn": "Синтаксис, типи даних, функції, ООП, модулі, pip і venv, робота з файлами",
+    "years": 0.5
   },
   {
     "id": "webBasics",
@@ -265,7 +267,8 @@
     "requires": [
       "webBasics"
     ],
-    "learn": "Типи, інтерфейси, generics, tsconfig, TypeScript у браузері й Node.js"
+    "learn": "Типи, інтерфейси, generics, tsconfig, TypeScript у браузері й Node.js",
+    "years": 0.5
   },
   {
     "id": "frontend",
@@ -312,7 +315,8 @@
       "backend",
       "pyLang"
     ],
-    "learn": "Django або FastAPI, ORM, асинхронність, Celery, pytest"
+    "learn": "Django або FastAPI, ORM, асинхронність, Celery, pytest",
+    "years": 0.5
   },
   {
     "id": "javaDev",
@@ -321,7 +325,8 @@
     "requires": [
       "backend"
     ],
-    "learn": "Java Core, Spring Boot, Hibernate, Maven або Gradle, мікросервіси"
+    "learn": "Java Core, Spring Boot, Hibernate, Maven або Gradle, мікросервіси",
+    "years": 0.5
   },
   {
     "id": "csDev",
@@ -330,7 +335,8 @@
     "requires": [
       "backend"
     ],
-    "learn": "C#, ASP.NET Core, Entity Framework, LINQ, Azure"
+    "learn": "C#, ASP.NET Core, Entity Framework, LINQ, Azure",
+    "years": 0.5
   },
   {
     "id": "phpDev",
@@ -339,7 +345,8 @@
     "requires": [
       "backend"
     ],
-    "learn": "PHP 8, Laravel або Symfony, MySQL, Composer, CMS"
+    "learn": "PHP 8, Laravel або Symfony, MySQL, Composer, CMS",
+    "years": 0.5
   },
   {
     "id": "goDev",
@@ -348,7 +355,8 @@
     "requires": [
       "backend"
     ],
-    "learn": "Go, горутини й канали, gRPC, мікросервіси, Docker"
+    "learn": "Go, горутини й канали, gRPC, мікросервіси, Docker",
+    "years": 0.5
   },
   {
     "id": "nodeDev",
@@ -358,7 +366,8 @@
       "backend",
       "tsLang"
     ],
-    "learn": "Node.js, TypeScript, Express або NestJS, REST і GraphQL"
+    "learn": "Node.js, TypeScript, Express або NestJS, REST і GraphQL",
+    "years": 0.5
   },
   {
     "id": "cppDev",
@@ -378,7 +387,8 @@
       "prog",
       "linux"
     ],
-    "learn": "Ручне керування пам'яттю, comptime, взаємодія з C, кроскомпіляція"
+    "learn": "Ручне керування пам'яттю, comptime, взаємодія з C, кроскомпіляція",
+    "years": 0.5
   },
   {
     "id": "juliaLang",
@@ -387,7 +397,8 @@
     "requires": [
       "prog"
     ],
-    "learn": "Наукові обчислення, масиви, множинна диспетчеризація, пакети Flux і DifferentialEquations"
+    "learn": "Наукові обчислення, масиви, множинна диспетчеризація, пакети Flux і DifferentialEquations",
+    "years": 0.5
   },
   {
     "id": "rustDev",
@@ -397,7 +408,8 @@
       "prog",
       "linux"
     ],
-    "learn": "Володіння й позичання, Cargo, async, системне програмування"
+    "learn": "Володіння й позичання, Cargo, async, системне програмування",
+    "years": 0.5
   },
   {
     "id": "iosDev",
@@ -406,7 +418,8 @@
     "requires": [
       "mobile"
     ],
-    "learn": "Swift, SwiftUI і UIKit, Xcode, публікація в App Store"
+    "learn": "Swift, SwiftUI і UIKit, Xcode, публікація в App Store",
+    "years": 0.5
   },
   {
     "id": "androidDev",
@@ -415,7 +428,8 @@
     "requires": [
       "mobile"
     ],
-    "learn": "Kotlin, Jetpack Compose, Android Studio, публікація в Google Play"
+    "learn": "Kotlin, Jetpack Compose, Android Studio, публікація в Google Play",
+    "years": 0.5
   },
   {
     "id": "hmath",
@@ -461,7 +475,8 @@
     "requires": [
       "net"
     ],
-    "learn": "Домен, групові політики, DNS і DHCP у Windows, файлові сервери, сертифікат AZ-800"
+    "learn": "Домен, групові політики, DNS і DHCP у Windows, файлові сервери, сертифікат AZ-800",
+    "years": 0.5
   },
   {
     "id": "virt",
@@ -471,7 +486,8 @@
       "linux",
       "net"
     ],
-    "learn": "Гіпервізори, кластери, міграція ВМ, сховища, резервне копіювання"
+    "learn": "Гіпервізори, кластери, міграція ВМ, сховища, резервне копіювання",
+    "years": 0.5
   },
   {
     "id": "backupSt",
@@ -480,7 +496,8 @@
     "requires": [
       "virt"
     ],
-    "learn": "Veeam, Synology і TrueNAS, RAID, правило 3-2-1, відновлення після збою"
+    "learn": "Veeam, Synology і TrueNAS, RAID, правило 3-2-1, відновлення після збою",
+    "years": 0.5
   },
   {
     "id": "monit",
@@ -490,7 +507,8 @@
       "linux",
       "net"
     ],
-    "learn": "Метрики, дашборди, алерти, журнали, чергування"
+    "learn": "Метрики, дашборди, алерти, журнали, чергування",
+    "years": 0.5
   },
   {
     "id": "mech",
@@ -725,7 +743,8 @@
     "requires": [
       "linux"
     ],
-    "learn": "Автоматизація рутини, cron і планувальник, обробка журналів, змінні й цикли"
+    "learn": "Автоматизація рутини, cron і планувальник, обробка журналів, змінні й цикли",
+    "years": 0.5
   },
   {
     "id": "lpic",
@@ -734,7 +753,8 @@
     "requires": [
       "scripting"
     ],
-    "learn": "Адміністрування Linux на рівні іспиту: користувачі, диски, мережа, SELinux, systemd"
+    "learn": "Адміністрування Linux на рівні іспиту: користувачі, диски, мережа, SELinux, systemd",
+    "years": 0.5
   },
   {
     "id": "docker",
@@ -743,7 +763,8 @@
     "requires": [
       "linux"
     ],
-    "learn": "Образи, Dockerfile, docker compose, томи, мережі, реєстри"
+    "learn": "Образи, Dockerfile, docker compose, томи, мережі, реєстри",
+    "years": 0.5
   },
   {
     "id": "k8s",
@@ -753,7 +774,8 @@
       "docker",
       "net"
     ],
-    "learn": "Поди, деплойменти, сервіси, Helm, Ingress, адміністрування кластера"
+    "learn": "Поди, деплойменти, сервіси, Helm, Ingress, адміністрування кластера",
+    "years": 0.5
   },
   {
     "id": "cicd",
@@ -763,7 +785,8 @@
       "docker",
       "git"
     ],
-    "learn": "GitLab CI, GitHub Actions, Jenkins, автотести й автоматичне розгортання"
+    "learn": "GitLab CI, GitHub Actions, Jenkins, автотести й автоматичне розгортання",
+    "years": 0.5
   },
   {
     "id": "sql",
@@ -811,7 +834,8 @@
     "requires": [
       "secbase"
     ],
-    "learn": "Загрози й атаки, захист мереж, керування доступом, реагування, іспит SY0"
+    "learn": "Загрози й атаки, захист мереж, керування доступом, реагування, іспит SY0",
+    "years": 0.5
   },
   {
     "id": "pentest",
@@ -830,7 +854,8 @@
     "requires": [
       "pentest"
     ],
-    "learn": "Методологія атак, сканування, експлуатація вразливостей, іспит EC-Council"
+    "learn": "Методологія атак, сканування, експлуатація вразливостей, іспит EC-Council",
+    "years": 0.5
   },
   {
     "id": "oscp",
@@ -917,7 +942,8 @@
     "requires": [
       "cloud"
     ],
-    "learn": "Інфраструктура як код, модулі Terraform, плейбуки Ansible, стан і секрети"
+    "learn": "Інфраструктура як код, модулі Terraform, плейбуки Ansible, стан і секрети",
+    "years": 0.5
   },
   {
     "id": "route",
@@ -927,7 +953,8 @@
       "net",
       "ccst"
     ],
-    "learn": "Курс і іспит CCNA: IP-адресація, VLAN, OSPF, Wi-Fi, основи безпеки й автоматизації"
+    "learn": "Курс і іспит CCNA: IP-адресація, VLAN, OSPF, Wi-Fi, основи безпеки й автоматизації",
+    "years": 1
   },
   {
     "id": "ccnp",
@@ -967,7 +994,8 @@
     "requires": [
       "net"
     ],
-    "learn": "RouterOS, Winbox, firewall, NAT, DHCP, Wi-Fi, курс та іспит MTCNA"
+    "learn": "RouterOS, Winbox, firewall, NAT, DHCP, Wi-Fi, курс та іспит MTCNA",
+    "years": 0.5
   },
   {
     "id": "mtcre",
@@ -976,7 +1004,8 @@
     "requires": [
       "mtcna"
     ],
-    "learn": "Маршрутизація й OSPF, VPN і тунелі, VLAN, QoS, контроль трафіку"
+    "learn": "Маршрутизація й OSPF, VPN і тунелі, VLAN, QoS, контроль трафіку",
+    "years": 0.5
   },
   {
     "id": "voip",
@@ -986,7 +1015,8 @@
       "net",
       "linux"
     ],
-    "learn": "АТС на Asterisk, діалплан, SIP-транки, кодеки, черги й запис дзвінків"
+    "learn": "АТС на Asterisk, діалплан, SIP-транки, кодеки, черги й запис дзвінків",
+    "years": 0.5
   },
   {
     "id": "bi",
