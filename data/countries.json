@@ -49,7 +49,11 @@
       "P_roof": 1.6,
       "P_mobile": 2.6,
       "P_onec": 2.2,
-      "P_seapilot": 4
+      "P_seapilot": 4,
+      "P_brigadier": 2.1,
+      "P_foreman": 2.3,
+      "P_siteChief": 2.8,
+      "P_gip": 3.4
     }
   },
   {

@@ -4,7 +4,7 @@
 
 A career navigator shaped like an MMORPG talent tree. Grade 9 sits at the centre of the circle; around it come rings for high school, vocational school, college, university, master's and doctorate, and the professions sit on the outer edge. Mark what you can already do, pick a goal profession, and see the path to it: what to learn, roughly how many years it takes, and what it pays in the country you choose.
 
-The database currently holds 384 professions, 518 skills and 30 countries. The site is available in Russian, Ukrainian, English, Chinese, Japanese and Korean; pick the language in the top right corner.
+The database currently holds 419 professions, 529 skills and 30 countries. The site is available in Russian, Ukrainian, English, Chinese, Japanese and Korean; pick the language in the top right corner.
 
 ## How to open it
 

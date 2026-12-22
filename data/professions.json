@@ -51,10 +51,12 @@
     "id": "P_doc",
     "name": "Сімейний лікар (терапевт)",
     "requires": [
+      "P_internDoc",
       "famMed",
       "comm"
     ],
-    "payFactor": 1.6
+    "payFactor": 1.6,
+    "expYears": 3
   },
   {
     "id": "P_pharm",
@@ -88,25 +90,29 @@
       "diag",
       "autoTools"
     ],
-    "payFactor": 0.9
+    "payFactor": 0.9,
+    "expYears": 3
   },
   {
     "id": "P_cook",
     "name": "Кухар",
     "requires": [
+      "P_cookAsst",
       "kitchenPract"
     ],
-    "payFactor": 0.75
+    "payFactor": 0.75,
+    "expYears": 2
   },
   {
     "id": "P_design",
     "name": "Графічний дизайнер",
     "requires": [
+      "P_juniorDesign",
       "designPortf",
-      "designTools",
-      "comm"
+      "designTools"
     ],
-    "payFactor": 1
+    "payFactor": 1,
+    "expYears": 2
   },
   {
     "id": "P_photo",
@@ -131,7 +137,8 @@
     "requires": [
       "salesNeg"
     ],
-    "payFactor": 1
+    "payFactor": 1,
+    "expYears": 3
   },
   {
     "id": "P_mkt",
@@ -139,7 +146,8 @@
     "requires": [
       "digital"
     ],
-    "payFactor": 1.15
+    "payFactor": 1.15,
+    "expYears": 3
   },
   {
     "id": "P_law",
@@ -161,11 +169,12 @@
   },
   {
     "id": "P_pilot",
-    "name": "Пілот",
+    "name": "Другий пілот (перший офіцер)",
     "requires": [
       "atpl"
     ],
-    "payFactor": 2.2
+    "payFactor": 2.2,
+    "expYears": 3
   },
   {
     "id": "P_avtech",
@@ -199,7 +208,8 @@
     "requires": [
       "milTrain"
     ],
-    "payFactor": 1
+    "payFactor": 1,
+    "expYears": 2
   },
   {
     "id": "P_operator",
@@ -215,10 +225,11 @@
     "id": "P_mason",
     "name": "Муляр",
     "requires": [
-      "masonPract",
-      "fit"
+      "P_laborer",
+      "masonPract"
     ],
-    "payFactor": 0.95
+    "payFactor": 0.95,
+    "expYears": 2
   },
   {
     "id": "P_arch",
@@ -233,10 +244,11 @@
     "id": "P_foreman",
     "name": "Виконроб",
     "requires": [
-      "build",
-      "manage"
+      "P_brigadier",
+      "build"
     ],
-    "payFactor": 1.3
+    "payFactor": 1.3,
+    "expYears": 3
   },
   {
     "id": "P_bio",
@@ -322,7 +334,8 @@
       "media",
       "pc"
     ],
-    "payFactor": 0.9
+    "payFactor": 0.9,
+    "expYears": 3
   },
   {
     "id": "P_transl",
@@ -384,7 +397,8 @@
       "logSoft",
       "engB"
     ],
-    "payFactor": 1.05
+    "payFactor": 1.05,
+    "expYears": 3
   },
   {
     "id": "P_steward",
@@ -474,9 +488,8 @@
     "id": "P_chiefdoc",
     "name": "Головний лікар",
     "requires": [
-      "P_doc",
-      "manage",
-      "lawbase"
+      "P_headDept",
+      "healthMgmt"
     ],
     "payFactor": 2.2
   },
@@ -487,14 +500,14 @@
       "P_pilot",
       "manage"
     ],
-    "payFactor": 3
+    "payFactor": 3,
+    "expYears": 3
   },
   {
     "id": "P_director",
     "name": "Директор школи",
     "requires": [
-      "P_teach",
-      "manage",
+      "P_deputyHead",
       "lawbase"
     ],
     "payFactor": 1.3
@@ -512,8 +525,8 @@
     "id": "P_chef",
     "name": "Шеф-кухар",
     "requires": [
-      "P_cook",
-      "manage"
+      "P_sousChef",
+      "menuCost"
     ],
     "payFactor": 1.3
   },
@@ -622,7 +635,8 @@
       "whSoft",
       "labor"
     ],
-    "payFactor": 0.75
+    "payFactor": 0.75,
+    "expYears": 2
   },
   {
     "id": "P_forklift",
@@ -1230,7 +1244,8 @@
     "requires": [
       "fit"
     ],
-    "payFactor": 0.6
+    "payFactor": 0.6,
+    "expYears": 1
   },
   {
     "id": "P_carwash",
@@ -1262,7 +1277,8 @@
     "requires": [
       "hotelPract"
     ],
-    "payFactor": 0.85
+    "payFactor": 0.85,
+    "expYears": 2
   },
   {
     "id": "P_nanny",
@@ -2055,7 +2071,8 @@
       "police",
       "drive"
     ],
-    "payFactor": 1
+    "payFactor": 1,
+    "expYears": 3
   },
   {
     "id": "P_district",
@@ -2264,17 +2281,18 @@
   },
   {
     "id": "P_officer",
-    "name": "Офіцер",
+    "name": "Лейтенант (командир взводу)",
     "requires": [
       "officerSchool"
     ],
-    "payFactor": 1.4
+    "payFactor": 1.4,
+    "expYears": 3
   },
   {
     "id": "P_commander",
-    "name": "Командир підрозділу",
+    "name": "Командир батальйону",
     "requires": [
-      "P_officer",
+      "P_coyCmd",
       "command"
     ],
     "payFactor": 2
@@ -2475,7 +2493,8 @@
       "math9",
       "comm"
     ],
-    "payFactor": 0.65
+    "payFactor": 0.65,
+    "expYears": 1
   },
   {
     "id": "P_waiter",
@@ -2493,7 +2512,8 @@
       "pract",
       "math11"
     ],
-    "payFactor": 0.85
+    "payFactor": 0.85,
+    "expYears": 3
   },
   {
     "id": "P_lect",
@@ -2938,7 +2958,8 @@
     "requires": [
       "P_journ"
     ],
-    "payFactor": 1.1
+    "payFactor": 1.1,
+    "expYears": 3
   },
   {
     "id": "P_sociologist",
@@ -3419,5 +3440,373 @@
       "engB"
     ],
     "payFactor": 2.6
+  },
+  {
+    "id": "P_internDoc",
+    "name": "Лікар-інтерн",
+    "requires": [
+      "medfac"
+    ],
+    "payFactor": 0.8,
+    "payLike": "P_doc",
+    "expYears": 0
+  },
+  {
+    "id": "P_headDept",
+    "name": "Завідувач відділення",
+    "requires": [
+      "P_doc",
+      "manage"
+    ],
+    "payFactor": 2.0,
+    "payLike": "P_doc",
+    "expYears": 3
+  },
+  {
+    "id": "P_brigadier",
+    "name": "Бригадир будівельників",
+    "requires": [
+      "P_mason",
+      "manage"
+    ],
+    "payFactor": 1.15,
+    "expYears": 2
+  },
+  {
+    "id": "P_siteChief",
+    "name": "Начальник дільниці",
+    "requires": [
+      "P_foreman",
+      "buildMgmt"
+    ],
+    "payFactor": 1.6,
+    "expYears": 3
+  },
+  {
+    "id": "P_gip",
+    "name": "Головний інженер проєкту (ГІП)",
+    "requires": [
+      "P_siteChief",
+      "civilEng"
+    ],
+    "payFactor": 2.1
+  },
+  {
+    "id": "P_cookAsst",
+    "name": "Помічник кухаря",
+    "requires": [
+      "haccp",
+      "fit"
+    ],
+    "payFactor": 0.55,
+    "payLike": "P_cook",
+    "expYears": 1
+  },
+  {
+    "id": "P_sousChef",
+    "name": "Су-шеф",
+    "requires": [
+      "P_cook",
+      "manage"
+    ],
+    "payFactor": 1.05,
+    "payLike": "P_cook",
+    "expYears": 2
+  },
+  {
+    "id": "P_salesHead",
+    "name": "Керівник відділу продажів",
+    "requires": [
+      "P_sales",
+      "manage"
+    ],
+    "payFactor": 1.6,
+    "payLike": "P_sales",
+    "expYears": 3
+  },
+  {
+    "id": "P_commDir",
+    "name": "Комерційний директор",
+    "requires": [
+      "P_salesHead",
+      "mgmtFac"
+    ],
+    "payFactor": 2.4,
+    "payLike": "P_sales"
+  },
+  {
+    "id": "P_mktHead",
+    "name": "Керівник відділу маркетингу",
+    "requires": [
+      "P_mkt",
+      "manage"
+    ],
+    "payFactor": 1.6,
+    "payLike": "P_mkt",
+    "expYears": 3
+  },
+  {
+    "id": "P_cmo",
+    "name": "Директор з маркетингу (CMO)",
+    "requires": [
+      "P_mktHead",
+      "mgmtFac"
+    ],
+    "payFactor": 2.4,
+    "payLike": "P_mkt"
+  },
+  {
+    "id": "P_methodist",
+    "name": "Методист",
+    "requires": [
+      "P_teach",
+      "eduMethod"
+    ],
+    "payFactor": 1.0,
+    "payLike": "P_teach",
+    "expYears": 2
+  },
+  {
+    "id": "P_deputyHead",
+    "name": "Заступник директора школи (завуч)",
+    "requires": [
+      "P_methodist",
+      "manage"
+    ],
+    "payFactor": 1.15,
+    "payLike": "P_teach",
+    "expYears": 3
+  },
+  {
+    "id": "P_seniorCashier",
+    "name": "Старший касир",
+    "requires": [
+      "P_cashier",
+      "cashOps"
+    ],
+    "payFactor": 0.75,
+    "payLike": "P_cashier",
+    "expYears": 1.5
+  },
+  {
+    "id": "P_shopAdmin",
+    "name": "Адміністратор магазину",
+    "requires": [
+      "P_seniorCashier",
+      "manage"
+    ],
+    "payFactor": 0.9,
+    "payLike": "P_cashier",
+    "expYears": 2
+  },
+  {
+    "id": "P_shopDir",
+    "name": "Директор магазину",
+    "requires": [
+      "P_shopAdmin",
+      "retailMgmt"
+    ],
+    "payFactor": 1.3,
+    "payLike": "P_cashier"
+  },
+  {
+    "id": "P_whHead",
+    "name": "Начальник складу",
+    "requires": [
+      "P_store",
+      "manage"
+    ],
+    "payFactor": 1.1,
+    "payLike": "P_store",
+    "expYears": 3
+  },
+  {
+    "id": "P_logDir",
+    "name": "Директор з логістики",
+    "requires": [
+      "P_whHead",
+      "P_logist",
+      "transportSys"
+    ],
+    "payFactor": 2.2,
+    "payLike": "P_logist"
+  },
+  {
+    "id": "P_juniorDesign",
+    "name": "Junior-дизайнер",
+    "requires": [
+      "graphic"
+    ],
+    "payFactor": 0.75,
+    "payLike": "P_design",
+    "expYears": 1.5
+  },
+  {
+    "id": "P_seniorDesign",
+    "name": "Senior-дизайнер",
+    "requires": [
+      "P_design",
+      "brandSys"
+    ],
+    "payFactor": 1.4,
+    "payLike": "P_design",
+    "expYears": 3
+  },
+  {
+    "id": "P_artDir",
+    "name": "Арт-директор",
+    "requires": [
+      "P_seniorDesign",
+      "manage"
+    ],
+    "payFactor": 2.0,
+    "payLike": "P_design"
+  },
+  {
+    "id": "P_sergeant",
+    "name": "Сержант поліції",
+    "requires": [
+      "P_patrol",
+      "policeSgt"
+    ],
+    "payFactor": 1.15,
+    "payLike": "P_police",
+    "expYears": 3
+  },
+  {
+    "id": "P_policeOfficer",
+    "name": "Офіцер поліції (лейтенант)",
+    "requires": [
+      "P_sergeant",
+      "lawfac"
+    ],
+    "payFactor": 1.4,
+    "payLike": "P_police",
+    "expYears": 3
+  },
+  {
+    "id": "P_policeChief",
+    "name": "Начальник відділу поліції",
+    "requires": [
+      "P_policeOfficer",
+      "manage"
+    ],
+    "payFactor": 1.9,
+    "payLike": "P_police"
+  },
+  {
+    "id": "P_pilotInstr",
+    "name": "Пілот-інструктор",
+    "requires": [
+      "P_kvs",
+      "pedag"
+    ],
+    "payFactor": 3.1,
+    "payLike": "P_kvs"
+  },
+  {
+    "id": "P_serviceAdv",
+    "name": "Майстер-приймальник СТО",
+    "requires": [
+      "P_automech",
+      "salesPract"
+    ],
+    "payFactor": 1.0,
+    "payLike": "P_automech",
+    "expYears": 2
+  },
+  {
+    "id": "P_stoHead",
+    "name": "Начальник СТО",
+    "requires": [
+      "P_serviceAdv",
+      "manage"
+    ],
+    "payFactor": 1.4,
+    "payLike": "P_automech"
+  },
+  {
+    "id": "P_teller",
+    "name": "Операціоніст банку",
+    "requires": [
+      "cashOps",
+      "comm"
+    ],
+    "payFactor": 0.8,
+    "payLike": "P_bank",
+    "expYears": 2
+  },
+  {
+    "id": "P_credit",
+    "name": "Кредитний спеціаліст",
+    "requires": [
+      "P_teller",
+      "finance"
+    ],
+    "payFactor": 1.1,
+    "payLike": "P_bank",
+    "expYears": 3
+  },
+  {
+    "id": "P_branchMgr",
+    "name": "Керуючий відділенням банку",
+    "requires": [
+      "P_credit",
+      "manage"
+    ],
+    "payFactor": 1.8,
+    "payLike": "P_bank"
+  },
+  {
+    "id": "P_editorChief",
+    "name": "Головний редактор",
+    "requires": [
+      "P_editor",
+      "manage"
+    ],
+    "payFactor": 1.6,
+    "payLike": "P_journ"
+  },
+  {
+    "id": "P_hotelMgr",
+    "name": "Менеджер готелю",
+    "requires": [
+      "P_hotelAdm",
+      "manage"
+    ],
+    "payFactor": 1.2,
+    "payLike": "P_hotelAdm",
+    "expYears": 3
+  },
+  {
+    "id": "P_hotelGM",
+    "name": "Керуючий готелем",
+    "requires": [
+      "P_hotelMgr",
+      "hotelMgmt"
+    ],
+    "payFactor": 2.0,
+    "payLike": "P_hotelAdm"
+  },
+  {
+    "id": "P_milSgt",
+    "name": "Сержант (командир відділення)",
+    "requires": [
+      "P_mil",
+      "sgtCourse"
+    ],
+    "payFactor": 1.2,
+    "payLike": "P_mil",
+    "expYears": 3
+  },
+  {
+    "id": "P_coyCmd",
+    "name": "Командир роти",
+    "requires": [
+      "P_officer"
+    ],
+    "payFactor": 1.7,
+    "payLike": "P_officer",
+    "expYears": 3
   }
 ]

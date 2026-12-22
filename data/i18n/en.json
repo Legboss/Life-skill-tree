@@ -2191,6 +2191,50 @@
   "nurseMgmt": [
    "Nursing management",
    "Running a ward, rotas, medicine records, quality standards, training staff"
+  ],
+  "healthMgmt": [
+   "Healthcare management",
+   "Running a hospital, funding, national health service contracts, quality of care, staffing"
+  ],
+  "buildMgmt": [
+   "Construction management",
+   "Work schedules, cost estimates, supplies, accepting work, site safety"
+  ],
+  "civilEng": [
+   "Civil engineering faculty",
+   "Building structures, strength of materials, designing buildings, building codes, BIM"
+  ],
+  "menuCost": [
+   "Menu costing and purchasing",
+   "Recipe cards, dish costs, suppliers, write-offs, menu planning"
+  ],
+  "eduMethod": [
+   "Teaching methodology work",
+   "Curricula, teacher appraisal, demonstration lessons, professional development"
+  ],
+  "cashOps": [
+   "Cash handling and reporting",
+   "Tills and cash registers, cash collection, refunds, end-of-shift reports, reconciliation"
+  ],
+  "retailMgmt": [
+   "Store management",
+   "Merchandising, product range, sales targets, staff rotas, shrinkage"
+  ],
+  "brandSys": [
+   "Branding and design systems",
+   "Brand identity, guidelines, design systems, art direction on small projects"
+  ],
+  "policeSgt": [
+   "Police sergeant course",
+   "Leading a patrol team, paperwork, tactics, mentoring"
+  ],
+  "hotelMgmt": [
+   "Hotel management",
+   "Revenue management, hotel budget, hotel departments, chain standards, marketing"
+  ],
+  "sgtCourse": [
+   "Sergeant school",
+   "Leading a squad, training soldiers, small-unit tactics"
   ]
  },
  "professions": {
@@ -2212,7 +2256,7 @@
   "P_mkt": "Marketer",
   "P_law": "Lawyer",
   "P_biz": "Entrepreneur",
-  "P_pilot": "Pilot",
+  "P_pilot": "First officer (co-pilot)",
   "P_avtech": "Aircraft technician",
   "P_fire": "Firefighter",
   "P_police": "Police officer",
@@ -2454,8 +2498,8 @@
   "P_combatMedic": "Combat medic",
   "P_signaler": "Military signaller",
   "P_milDrone": "Military drone operator",
-  "P_officer": "Officer",
-  "P_commander": "Unit commander",
+  "P_officer": "Lieutenant (platoon leader)",
+  "P_commander": "Battalion commander",
   "P_filmDir": "Film director",
   "P_dop": "Cinematographer",
   "P_producer": "Producer",
@@ -2577,6 +2621,41 @@
   "P_nurseAsst": "Nursing assistant",
   "P_seniorNurse": "Senior ward nurse",
   "P_headNurse": "Director of nursing",
-  "P_cfo": "Chief financial officer (CFO)"
+  "P_cfo": "Chief financial officer (CFO)",
+  "P_internDoc": "Junior doctor (intern)",
+  "P_headDept": "Head of department (hospital)",
+  "P_brigadier": "Construction crew leader",
+  "P_siteChief": "Site manager",
+  "P_gip": "Chief project engineer",
+  "P_cookAsst": "Kitchen assistant",
+  "P_sousChef": "Sous chef",
+  "P_salesHead": "Head of sales",
+  "P_commDir": "Commercial director",
+  "P_mktHead": "Head of marketing",
+  "P_cmo": "Chief marketing officer (CMO)",
+  "P_methodist": "Teaching methodologist",
+  "P_deputyHead": "Deputy head teacher",
+  "P_seniorCashier": "Senior cashier",
+  "P_shopAdmin": "Store supervisor",
+  "P_shopDir": "Store manager",
+  "P_whHead": "Warehouse manager",
+  "P_logDir": "Logistics director",
+  "P_juniorDesign": "Junior designer",
+  "P_seniorDesign": "Senior designer",
+  "P_artDir": "Art director",
+  "P_sergeant": "Police sergeant",
+  "P_policeOfficer": "Police officer (lieutenant)",
+  "P_policeChief": "Head of a police department",
+  "P_pilotInstr": "Flight instructor (airline)",
+  "P_serviceAdv": "Service advisor (garage)",
+  "P_stoHead": "Service station manager",
+  "P_teller": "Bank teller",
+  "P_credit": "Loan officer",
+  "P_branchMgr": "Bank branch manager",
+  "P_editorChief": "Editor-in-chief",
+  "P_hotelMgr": "Hotel manager",
+  "P_hotelGM": "Hotel general manager",
+  "P_milSgt": "Sergeant (squad leader)",
+  "P_coyCmd": "Company commander"
  }
 }
