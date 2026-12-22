@@ -406,7 +406,7 @@ function sphereDraw(){
 function loop(){if(auto&&!drag&&!hover){yaw+=.0008*(st.spin??1);pitch+=.0008*(st.spin2??0)}sphereDraw();raf=box.hidden?0:requestAnimationFrame(loop)}
 function pick(e){const r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;let best=null,bd=14;for(const q of proj){const d=Math.hypot(q.x-x,q.y-y);if(d<bd&&q.z>-.6){bd=d;best=q.n}}return best}
 cv.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,moved:0};cv.setPointerCapture(e.pointerId);cv.style.cursor='grabbing'});
-cv.addEventListener('pointermove',e=>{if(drag){const dx=e.clientX-drag.x,dy=e.clientY-drag.y;drag.moved+=Math.abs(dx)+Math.abs(dy);yaw+=dx*.008;pitch=pitch+dy*.008;drag.x=e.clientX;drag.y=e.clientY;if(!raf)sphereDraw();return}
+cv.addEventListener('pointermove',e=>{if(drag){const dx=e.clientX-drag.x,dy=e.clientY-drag.y;drag.moved+=Math.abs(dx)+Math.abs(dy);yaw+=dx*.008;pitch=pitch-dy*.008;drag.x=e.clientX;drag.y=e.clientY;if(!raf)sphereDraw();return}
  const n=pick(e);hover=n;if(n){const r=box.getBoundingClientRect();tip.style.display='block';tip.textContent=n.name+(n.prof?' · '+(C[st.country]?pay(n.id):T('needCountry')):(D[n.id]?' — '+D[n.id]:''));tip.style.left=Math.min(e.clientX-r.left+14,r.width-270)+'px';tip.style.top=(e.clientY-r.top+14)+'px'}else tip.style.display='none';if(!raf)sphereDraw()});
 cv.addEventListener('pointerleave',()=>{hover=null;tip.style.display='none'});
 cv.addEventListener('pointerup',e=>{cv.style.cursor='grab';const m=drag?.moved||0;drag=null;if(m<6){const n=pick(e);if(n){if(n.prof)set(()=>st.goal=st.goal===n.id?'':n.id);else toggle(n.id)}}});
