@@ -2155,6 +2155,18 @@
   "kidsTeach": [
    "Teaching IT to children",
    "Scratch, LEGO and Arduino robotics, making games, running a children's club"
+  ],
+  "threatHunt": [
+   "Threat hunting and threat analysis",
+   "Hunting hidden attacks, MITRE ATT&CK, SIEM correlation rules, threat intelligence"
+  ],
+  "isoAudit": [
+   "ISO 27001 Lead Auditor and security audits",
+   "Auditing security management systems, risk assessment, reports for management, preparing companies for certification"
+  ],
+  "cissp": [
+   "CISSP and CISM",
+   "Company-level security management: strategy, risk, budget, security programme, team"
   ]
  },
  "professions": {
@@ -2427,7 +2439,7 @@
   "P_geologist": "Geologist",
   "P_archaeologist": "Archaeologist",
   "P_oceanologist": "Oceanographer",
-  "P_sec": "Cybersecurity specialist",
+  "P_sec": "Security engineer",
   "P_hack": "Ethical hacker (pentester)",
   "P_ds": "Data scientist",
   "P_acc": "Accountant",
@@ -2454,7 +2466,7 @@
   "P_steelErector": "Structural steel erector",
   "P_railMech": "Rolling stock fitter",
   "P_helpdesk": "IT support specialist",
-  "P_soc": "SOC analyst",
+  "P_soc": "Senior SOC analyst (L2–L3)",
   "P_paralegal": "Paralegal",
   "P_kinderAsst": "Teaching assistant (kindergarten)",
   "P_vetTech": "Veterinary technician",
@@ -2527,6 +2539,8 @@
   "P_ppc": "Paid advertising specialist (PPC)",
   "P_digitalPM": "Digital project manager",
   "P_kidsIT": "Children's IT club teacher",
-  "P_itMentor": "IT course instructor (mentor)"
+  "P_itMentor": "IT course instructor (mentor)",
+  "P_socJr": "Junior SOC analyst (L1)",
+  "P_secConsult": "Security consultant"
  }
 }

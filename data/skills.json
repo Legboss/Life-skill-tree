@@ -931,6 +931,27 @@
     "years": 0.5
   },
   {
+    "id": "isoAudit",
+    "name": "ISO 27001 Lead Auditor і аудит ІБ",
+    "level": 4,
+    "requires": [
+      "secGov"
+    ],
+    "learn": "Аудит системи керування ІБ, оцінка ризиків, звіти для керівництва, підготовка компаній до сертифікації",
+    "years": 0.5
+  },
+  {
+    "id": "cissp",
+    "name": "CISSP і CISM",
+    "level": 5,
+    "requires": [
+      "isoAudit",
+      "manage"
+    ],
+    "learn": "Управління ІБ на рівні компанії: стратегія, ризики, бюджет, програма безпеки, команда",
+    "years": 1
+  },
+  {
     "id": "incResp",
     "name": "Реагування на інциденти й форензика",
     "level": 3,
@@ -989,6 +1010,17 @@
       "secbase"
     ],
     "learn": "SIEM, аналіз журналів, реагування на інциденти, цифрова криміналістика, криптографія"
+  },
+  {
+    "id": "threatHunt",
+    "name": "Threat hunting і аналіз загроз",
+    "level": 3,
+    "requires": [
+      "soc",
+      "incResp"
+    ],
+    "learn": "Пошук прихованих атак, MITRE ATT&CK, правила кореляції в SIEM, threat intelligence",
+    "years": 0.5
   },
   {
     "id": "stats",

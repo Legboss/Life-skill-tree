@@ -527,10 +527,11 @@
     "id": "P_ciso",
     "name": "Керівник ІБ (CISO)",
     "requires": [
-      "P_sec",
-      "manage"
+      "P_secConsult",
+      "cissp"
     ],
-    "payFactor": 2.6
+    "payFactor": 2.6,
+    "payLike": "P_sec"
   },
   {
     "id": "P_blogger",
@@ -2336,28 +2337,51 @@
     "payFactor": 1.1
   },
   {
-    "id": "P_sec",
-    "name": "Фахівець з кібербезпеки",
+    "id": "P_socJr",
+    "name": "Молодший аналітик SOC (L1)",
     "requires": [
-      "secPlus",
+      "P_helpdesk",
+      "soc",
+      "secPlus"
+    ],
+    "payFactor": 1.15,
+    "payLike": "P_soc",
+    "expYears": 1.5
+  },
+  {
+    "id": "P_secConsult",
+    "name": "Консультант з кібербезпеки",
+    "requires": [
+      "P_sec",
+      "isoAudit"
+    ],
+    "payFactor": 2.1,
+    "payLike": "P_sec",
+    "expYears": 2
+  },
+  {
+    "id": "P_sec",
+    "name": "Інженер з кібербезпеки",
+    "requires": [
+      "P_soc",
       "crypto",
       "netSecSk",
       "winSec",
       "vulnMgmt",
-      "secGov",
-      "incResp",
-      "engB"
+      "secGov"
     ],
-    "payFactor": 1.6
+    "payFactor": 1.6,
+    "expYears": 2
   },
   {
     "id": "P_hack",
     "name": "Етичний хакер (пентестер)",
     "requires": [
-      "P_sec",
+      "P_soc",
       "ceh"
     ],
-    "payFactor": 1.8
+    "payFactor": 1.8,
+    "expYears": 2
   },
   {
     "id": "P_ds",
@@ -2740,18 +2764,19 @@
       "pcHw",
       "netBasic"
     ],
-    "payFactor": 0.8
+    "payFactor": 0.8,
+    "expYears": 1
   },
   {
     "id": "P_soc",
-    "name": "Аналітик SOC",
+    "name": "Досвідчений аналітик SOC (L2–L3)",
     "requires": [
-      "soc",
-      "secPlus",
-      "incResp",
+      "P_socJr",
+      "threatHunt",
       "engB"
     ],
-    "payFactor": 1.35
+    "payFactor": 1.55,
+    "expYears": 2
   },
   {
     "id": "P_paralegal",
