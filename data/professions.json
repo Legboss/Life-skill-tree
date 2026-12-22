@@ -1255,17 +1255,51 @@
   },
   {
     "id": "P_judge",
-    "name": "Суддя",
+    "name": "Суддя місцевого суду",
     "requires": [
-      "judgeTr"
+      "judgeSchool"
     ],
-    "payFactor": 2.24,
+    "payFactor": 2.4,
     "anyOf": [
       "P_law",
       "P_judgeAsst",
       "P_advocate",
       "P_prosecutor"
     ],
+    "payLike": "P_law",
+    "sector": "law",
+    "expYears": 5
+  },
+  {
+    "id": "P_judgeAppeal",
+    "name": "Суддя апеляційного суду",
+    "requires": [
+      "P_judge",
+      "judgeAppealSk"
+    ],
+    "payFactor": 3.0,
+    "payLike": "P_law",
+    "sector": "law",
+    "expYears": 4
+  },
+  {
+    "id": "P_courtChair",
+    "name": "Голова суду",
+    "requires": [
+      "P_judge",
+      "manage"
+    ],
+    "payFactor": 2.8,
+    "payLike": "P_law",
+    "sector": "law"
+  },
+  {
+    "id": "P_judgeSupreme",
+    "name": "Суддя Верховного Суду",
+    "requires": [
+      "P_judgeAppeal"
+    ],
+    "payFactor": 4.0,
     "payLike": "P_law",
     "sector": "law"
   },

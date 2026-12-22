@@ -798,7 +798,7 @@
   ],
   "judgeTr": [
    "Judicial qualification exam",
-   "Legal experience, exams, school for judges"
+   "Anonymous testing, a practical task, integrity check, competition at the qualification commission"
   ],
   "invest": [
    "Criminalistics and investigation",
@@ -2307,6 +2307,22 @@
   "ownBiz": [
    "Running your own business",
    "Registering as a sole trader, taxes, bookkeeping, finding clients, pricing, hiring help"
+  ],
+  "lawMaster": [
+   "Master of Laws",
+   "Advanced procedural law, Supreme Court and ECHR case law, master's thesis"
+  ],
+  "lawExp": [
+   "Legal experience for judges (5 years)",
+   "Five years in law: court, bar, prosecution or legal department"
+  ],
+  "judgeSchool": [
+   "Training at the National School of Judges",
+   "A year of training and court placement: writing judgments, judicial ethics, running hearings"
+  ],
+  "judgeAppealSk": [
+   "Appeal court selection",
+   "Qualification assessment, review of your own judgments, interviews with the judicial councils"
   ]
  },
  "professions": {
@@ -2421,7 +2437,7 @@
   "P_boiler": "Boiler operator",
   "P_nuke": "Nuclear power plant engineer",
   "P_notary": "Notary",
-  "P_judge": "Judge",
+  "P_judge": "Local court judge",
   "P_invest": "Investigator",
   "P_kinder": "Kindergarten teacher",
   "P_logoped": "Speech therapist",
@@ -2835,6 +2851,9 @@
   "P_insurHead": "Insurance branch manager",
   "P_cleanLead": "Cleaning team leader",
   "P_careHead": "Care agency manager",
-  "P_ceo": "Chief executive officer (CEO)"
+  "P_ceo": "Chief executive officer (CEO)",
+  "P_judgeSupreme": "Supreme Court judge",
+  "P_courtChair": "Court president",
+  "P_judgeAppeal": "Appeal court judge"
  }
 }
