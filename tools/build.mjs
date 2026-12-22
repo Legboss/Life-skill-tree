@@ -25,6 +25,7 @@ for(const p of professions){const w=`професія "${p.id}"`;
   if(!(typeof p.payFactor==='number'&&p.payFactor>0))err(w,'payFactor: число, у скільки разів зарплата вища за середню по країні (1 = середня)');
   if(p.anyOf!==undefined){if(!Array.isArray(p.anyOf)||p.anyOf.length<2)err(w,'anyOf має бути списком щонайменше з двох id: достатньо одного з них');else for(const r of p.anyOf)if(!ids.has(r))err(w,`в anyOf є "${r}", але такої навички чи професії немає`);else if(r===p.id)err(w,'anyOf не може містити саму професію')}
   if(p.expYears!==undefined&&!(typeof p.expYears==='number'&&p.expYears>=0))err(w,'expYears має бути числом років');
+  if(p.sector!==undefined&&!['it','medicine','security','business','service','transport','creative','law','engineering','build','science','agro','education'].includes(p.sector))err(w,'sector: одна з it, medicine, security, business, service, transport, creative, law, engineering, build, science, agro, education');
   if(p.payLike&&ids.get(p.payLike)?.kind!=='професія')err(w,`payLike посилається на невідому професію "${p.payLike}"`);}
 for(const[id,{kind,x}]of ids)for(const r of x.requires||[]){const t=ids.get(r);
   if(!t){err(`${kind} "${id}"`,`у requires є "${r}", але такої навички чи професії немає`);continue}
