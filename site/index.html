@@ -77,11 +77,12 @@ svg.zoomed .sl,.node.got .sl,.node.need .sl,.node.goal .sl,.node:hover .sl,.node
 
 #sphereBox{position:relative;background:radial-gradient(circle at 50% 45%,var(--glow),var(--bg) 70%);border-block:1px solid var(--line);touch-action:none}
 #sphere{display:block;width:100%;height:min(78vh,720px);cursor:grab}
+.isFull{position:fixed!important;inset:0;z-index:60;background:var(--bg)}.isFull #sphere,.isFull #treeC{height:100vh!important}body.noScroll{overflow:hidden}
 #tip{position:absolute;pointer-events:none;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:13px;max-width:260px;display:none}
 </style>
-<section id="sphereBox" hidden><canvas id="sphere"></canvas><div id="tip"></div></section>
+<section id="sphereBox" hidden><canvas id="sphere"></canvas><div id="tip"></div><div class="zoomBtns"><button id="sIn" aria-label="+" data-ia="aria-label:zIn,title:zIn">+</button><button id="sOut" aria-label="−" data-ia="aria-label:zOut,title:zOut">−</button><button class="fullBtn" data-i="fullOn">На весь экран</button></div></section>
 <section class="board">
-  <canvas id="treeC" data-ia="aria-label:treeAria" aria-label="Древо навыков: в центре база, по краю профессии. Отмечать навыки можно и кнопкой «Мои навыки»."></canvas><div id="ttip" class="ttip"></div><div class="zoomBtns"><button id="zIn" aria-label="Приблизить" data-ia="aria-label:zIn,title:zIn">+</button><button id="zOut" aria-label="Отдалить" data-ia="aria-label:zOut,title:zOut">−</button><button id="zFit" data-i="zFit">Вписать</button></div>
+  <canvas id="treeC" data-ia="aria-label:treeAria" aria-label="Древо навыков: в центре база, по краю профессии. Отмечать навыки можно и кнопкой «Мои навыки»."></canvas><div id="ttip" class="ttip"></div><div class="zoomBtns"><button id="zIn" aria-label="Приблизить" data-ia="aria-label:zIn,title:zIn">+</button><button id="zOut" aria-label="Отдалить" data-ia="aria-label:zOut,title:zOut">−</button><button id="zFit" data-i="zFit">Вписать</button><button class="fullBtn" data-i="fullOn">На весь экран</button></div>
 </section>
 <div class="controls">
 <div class="wrap">
@@ -108,6 +109,7 @@ svg.zoomed .sl,.node.got .sl,.node.need .sl,.node.goal .sl,.node:hover .sl,.node
     <span><i style="background:var(--open)"></i><span data-i="lgOpen">Можно изучать</span></span>
     <span><i style="background:var(--goal)"></i><span data-i="lgPath">Путь к цели</span></span>
     <span><i style="background:var(--line)"></i><span data-i="lgClosed">Закрыто</span></span>
+    <label class="spin"><span data-i="rings">Круги профессий</span> <select id="ringSel"><option value="career" data-i="ringCareer">по карьере</option><option value="pay" data-i="ringPay">по зарплате</option></select></label>
     <label class="spin"><span data-i="txt">Размер текста</span> <input id="txtS" data-ia="aria-label:txtT" type="range" min="0.6" max="2.5" step="0.1" value="1" aria-label="Размер всего текста на древе и сфере"><output id="txtV">100%</output></label>
     <label class="spin"><span data-i="ptxt">Текст пути к цели</span> <input id="ptxtS" data-ia="aria-label:ptxtT" type="range" min="0.6" max="2.5" step="0.1" value="1" aria-label="Размер текста на пути к выбранной профессии"><output id="ptxtV">100%</output></label>
   </div>
@@ -176,9 +178,21 @@ const ringR=[];for(let d=0;d<=MAXL;d++)ringR[d]=Math.max(d?ringR[d-1]+75:60,need
 for(let d=0;d<=MAXL;d++){const ring=N.filter(n=>!n.prof&&n.lv===d).map(n=>(n.a=((n.a%TAU)+TAU)%TAU,n)).sort((a,b)=>a.a-b.a),k=ring.length;if(!k)continue;const r=ringR[d],g=Math.min(TAU/k*.95,20/r);
  for(let it=0;it<120;it++)for(let q=0;q<k;q++){const A=ring[q],B=ring[(q+1)%k];let df=B.a-A.a;if(q===k-1)df+=TAU;if(df<g&&k>1){const m=(g-df)/2;A.a-=m;B.a+=m}}
  ring.forEach(n=>n.r=r)}
-const cdep={},cd=n=>cdep[n.id]??=Math.min(6,Math.max(0,...n.req.filter(r=>M[r].prof).map(r=>1+cd(M[r]))));const PRG=90,PRN=1+Math.max(...RP.map(cd));
-RP.forEach(n=>n.r=R0+PRG*cd(n));N.forEach(n=>{[n.x,n.y]=pol(n.a,n.r)});
-const SPAN=2*(R0+PRG*(PRN-1)+280);
+let PRG=90,PRN=1,RLAB=[];
+const QR=33,PB=Array.from({length:QR-1},(_,i)=>+(0.5*Math.pow(1.078,i)).toFixed(2));
+const eduC={},eduY=n=>eduC[n.id]??=(()=>{const a=new Set(),go=x=>{if(a.has(x))return;a.add(x);M[x].req.forEach(r=>{if(!M[r].prof)go(r)})};n.base.forEach(r=>{if(!M[r].prof)go(r)});let lv=[0,0,0,0,0,0,0],l2=0,c4=0;for(const x of a){const m=M[x],y=yOf(m);if(m.lv===2)l2+=y;else if(m.lv===4&&y<2)c4+=y;else if(m.lv>0)lv[m.lv]=Math.max(lv[m.lv],y)}return lv[1]+Math.min(l2,3)+(lv[4]>0?lv[4]:lv[3])+Math.min(c4,2)+lv[5]+lv[6]})();
+const carC={},car=n=>carC[n.id]??=Math.max(eduY(n),...(n.any?[...n.base,...n.any]:n.req).filter(r=>M[r].prof).map(r=>car(M[r])+(M[r].exp??3)));
+const RMAX=1250;
+function layoutRings(){const fy=new Intl.NumberFormat(LOC[LANG]);
+ if(st.rings==='pay'){const c=C[st.country],avg=c?(c.reg?.[st.region]?.avg??c.avg):0;
+  RP.forEach(n=>{const k=c?payVal(n.id)/avg:K[n.id];let i=0;while(i<PB.length&&k>=PB[i])i++;n.ri=i});PRN=PB.length+1;
+  const f=t=>c?fmt.format(round(avg*t))+' '+c.cur:'×'+fy.format(t);
+  RLAB=Array.from({length:PRN},(_,i)=>i%4?'':i===0?T('payLow',{b:f(PB[0])}):i===PRN-1?T('payHigh',{a:f(PB[PRN-2])}):(c?'':'')+f(PB[i-1])+' – '+f(PB[i])+(c?'':' '+T('ofAvg')))}
+ else{const mn=Math.min(...RP.map(car)),mx=Math.max(...RP.map(car)),st1=(mx-mn)/(QR-1)||1;RP.forEach(n=>n.ri=Math.round((car(n)-mn)/st1));PRN=QR;
+  RLAB=Array.from({length:PRN},(_,i)=>i%4?'':T('ringYears',{y:fy.format(Math.round((mn+i*st1)*2)/2)}))}
+ PRG=Math.min(90,RMAX/Math.max(1,PRN-1));RP.forEach(n=>{n.r=R0+PRG*n.ri;[n.x,n.y]=pol(n.a,n.r)});window.__rings={PRN,ri:RP.map(n=>[n.name,n.ri]),lab:RLAB.filter(Boolean)}}
+RP.forEach(n=>{n.r??=R0;n.ri=0});N.forEach(n=>{[n.x,n.y]=pol(n.a,n.r)});
+const SPAN=2*(R0+RMAX+280);
 
 
 const C=Object.fromEntries(DATA.countries.map(c=>[c.code,{name:c.name,cur:c.currency,avg:c.avgMonthly,eur:c.perEuro,src:c.source,o:c.payFactors,abs:c.salaries,reg:c.regions&&Object.fromEntries(c.regions.map(r=>[r.code,{name:r.name,avg:r.avgMonthly}]))}]));
@@ -264,13 +278,13 @@ function picker(id){const sel=document.getElementById(id),wrap=document.createEl
  sync();(window.pickSyncs??=[]).push(sync)}
 picker('country');picker('goal');
 
-const set=f=>{hist.push(JSON.stringify(st));if(hist.length>50)hist.shift();f();pickAny();draw()};
+const set=f=>{hist.push(JSON.stringify(st));if(hist.length>50)hist.shift();f();pickAny();layoutRings();draw()};
 function toggle(id){let added=0;set(()=>{const g=new Set(st.got);if(g.has(id)){const drop=x=>{g.delete(x);N.filter(n=>n.req.includes(x)).forEach(n=>drop(n.id))};drop(id)}else{const add=x=>{if(g.has(x))return;g.add(x);if(x!==id&&!M[x].prof)added++;M[x].req.forEach(r=>{if(!M[r].prof)add(r)})};add(id)}st.got=[...g]});if(added)msg(T('alsoMarked',{name:M[id].name,n:added}))}
 let cam=null,moving=false,idleT=0,rafT=0,tHover=null,tDown=null,tMoved=0;const ptrs=new Map();
 function fitTree(){const W=tc.clientWidth||900,H=tc.clientHeight||800;cam={x:0,y:0,k:Math.min(W,H)/SPAN}}
 function reqTree(){if(!rafT)rafT=requestAnimationFrame(()=>{rafT=0;treeDraw()})}
 function nudge(){moving=true;clearTimeout(idleT);idleT=setTimeout(()=>{moving=false;reqTree()},160);reqTree()}
-function zoomAt(f,sx,sy){const W=tc.clientWidth,H=tc.clientHeight,wx=cam.x+(sx-W/2)/cam.k,wy=cam.y+(sy-H/2)/cam.k;cam.k=Math.max(Math.min(W,H)/SPAN*.6,Math.min(6,cam.k*f));cam.x=wx-(sx-W/2)/cam.k;cam.y=wy-(sy-H/2)/cam.k;nudge()}
+function zoomAt(f,sx,sy){const W=tc.clientWidth,H=tc.clientHeight,wx=cam.x+(sx-W/2)/cam.k,wy=cam.y+(sy-H/2)/cam.k;cam.k=Math.max(Math.min(W,H)/SPAN*.6,Math.min(14,cam.k*f));cam.x=wx-(sx-W/2)/cam.k;cam.y=wy-(sy-H/2)/cam.k;nudge()}
 function treeDraw(){
  if(board.hidden||!treeState)return;const dpr=devicePixelRatio||1,W=tc.clientWidth,H=tc.clientHeight;if(!W)return;if(tc.width!==Math.round(W*dpr)||tc.height!==Math.round(H*dpr)){tc.width=Math.round(W*dpr);tc.height=Math.round(H*dpr)}
  if(!cam)fitTree();const g=tc.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);
@@ -278,8 +292,8 @@ function treeDraw(){
  const path=new Set();if(st.goal&&M[st.goal]){const go=x=>{if(path.has(x))return;path.add(x);M[x].req.forEach(go)};go(st.goal)}const foc=path.size>0;
  const Cc={got:col('--got'),open:col('--open'),goal:col('--goal'),line:col('--line'),ink:col('--ink'),mute:col('--mute'),bg:col('--bg'),panel:col('--panel')};
  // rings
- g.setLineDash([2,6]);g.strokeStyle=Cc.line;g.globalAlpha=.6;g.lineWidth=1;for(const r of [...ringR,...Array.from({length:PRN},(_,i)=>R0+PRG*i)]){g.beginPath();g.arc(cx,cy,r*k,0,TAU);g.stroke()}g.setLineDash([]);
- if(!moving){g.globalAlpha=1;g.fillStyle=Cc.mute;g.font='400 12px "Russo One",sans-serif';g.textAlign='center';ringR.forEach((r,d)=>g.fillText(LVN[d],cx,cy-r*k-8));for(let i=0;i<PRN;i++)g.fillText(i?T('pringN',{n:i+1}):T('pring0'),cx,cy+(R0+PRG*i)*k+18)}
+ g.setLineDash([2,6]);g.strokeStyle=Cc.line;g.globalAlpha=.6;g.lineWidth=1;for(const r of [...ringR,...Array.from({length:PRN},(_,i)=>R0+PRG*i).filter((_,i)=>RLAB[i]||i===0)]){g.beginPath();g.arc(cx,cy,r*k,0,TAU);g.stroke()}g.setLineDash([]);
+ if(!moving){g.globalAlpha=1;g.fillStyle=Cc.mute;g.font='400 12px "Russo One",sans-serif';g.textAlign='center';ringR.forEach((r,d)=>g.fillText(LVN[d],cx,cy-r*k-8));for(let i=0;i<PRN;i++)g.fillText(RLAB[i]||'',cx,cy+(R0+PRG*i)*k+18)}
  // edges batched by style
  const bat={plain:new Path2D(),got:new Path2D(),need:new Path2D()};
  for(const n of N)for(const r of (n.any?[...n.base,...n.any]:n.req)){const a=M[r],on=path.has(r)&&path.has(n.id),gg=got.has(r)&&got.has(n.id),t=gg?'got':on?'need':'plain';if(moving&&t==='plain')continue;
@@ -321,6 +335,10 @@ tc.addEventListener('pointermove',e=>{const b=tc.getBoundingClientRect();
 const tUp=e=>{ptrs.delete(e.pointerId);tc.classList.remove('grab');if(tDown&&tMoved<=4&&!ptrs.size){const b=tc.getBoundingClientRect(),n=tPick(e.clientX-b.left,e.clientY-b.top);if(n)toggle(n.id)}if(!ptrs.size)tDown=null};
 tc.addEventListener('pointerup',tUp);tc.addEventListener('pointercancel',e=>{ptrs.delete(e.pointerId);tDown=null});
 tc.addEventListener('pointerleave',()=>{if(!ptrs.size){tHover=null;ttip.style.display='none';reqTree()}});
+{const S=()=>{if(!raf)sphereDraw()};document.getElementById('sIn').addEventListener('click',()=>{zoom=Math.min(10,zoom*1.4);S()});document.getElementById('sOut').addEventListener('click',()=>{zoom=Math.max(.6,zoom/1.4);S()});
+ const fulls=[...document.querySelectorAll('.fullBtn')];let full=null;const setFull=el=>{document.querySelectorAll('.isFull').forEach(x=>x.classList.remove('isFull'));full=el;if(el)el.classList.add('isFull');document.body.classList.toggle('noScroll',!!el);fulls.forEach(b=>b.textContent=T(el?'fullOff':'fullOn'));window.dispatchEvent(new Event('resize'));try{reqTree()}catch(_){}S()};
+ fulls.forEach(b=>b.addEventListener('click',()=>{const host=b.closest('#sphereBox')||b.closest('.board');setFull(full?null:host)}));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&full)setFull(null)});
+ ['tTree','tSphere'].forEach(id=>document.getElementById(id).addEventListener('click',()=>{if(full)setFull(null)}))}
 document.getElementById('zIn').addEventListener('click',()=>zoomAt(1.4,tc.clientWidth/2,tc.clientHeight/2));
 document.getElementById('zOut').addEventListener('click',()=>zoomAt(1/1.4,tc.clientWidth/2,tc.clientHeight/2));
 document.getElementById('zFit').addEventListener('click',()=>{fitTree();nudge()});
@@ -390,16 +408,17 @@ cv.addEventListener('pointermove',e=>{if(drag){const dx=e.clientX-drag.x,dy=e.cl
  const n=pick(e);hover=n;if(n){const r=box.getBoundingClientRect();tip.style.display='block';tip.textContent=n.name+(n.prof?' · '+(C[st.country]?pay(n.id):T('needCountry')):(D[n.id]?' — '+D[n.id]:''));tip.style.left=Math.min(e.clientX-r.left+14,r.width-270)+'px';tip.style.top=(e.clientY-r.top+14)+'px'}else tip.style.display='none';if(!raf)sphereDraw()});
 cv.addEventListener('pointerleave',()=>{hover=null;tip.style.display='none'});
 cv.addEventListener('pointerup',e=>{cv.style.cursor='grab';const m=drag?.moved||0;drag=null;if(m<6){const n=pick(e);if(n){if(n.prof)set(()=>st.goal=st.goal===n.id?'':n.id);else toggle(n.id)}}});
-cv.addEventListener('wheel',e=>{e.preventDefault();zoom=Math.max(.6,Math.min(2.5,zoom*(e.deltaY<0?1.1:.9)));if(!raf)sphereDraw()},{passive:false});
+cv.addEventListener('wheel',e=>{e.preventDefault();zoom=Math.max(.6,Math.min(10,zoom*(e.deltaY<0?1.15:1/1.15)));if(!raf)sphereDraw()},{passive:false});
 function view(v){const sp=v==='sphere';box.hidden=!sp;board.hidden=sp;document.getElementById('tTree').setAttribute('aria-pressed',!sp);document.getElementById('tSphere').setAttribute('aria-pressed',sp);
  document.getElementById('tabHint').textContent=sp?T('sphereHint'):'';st.view=v;save();if(!sp)reqTree();document.getElementById('spinL').hidden=!sp;document.getElementById('fadeL').hidden=!sp;if(sp&&!raf)loop()}
 const spinI=document.getElementById('spin'),spinV=document.getElementById('spinV');const showSpin=()=>{spinI.value=st.spin??1;spinV.textContent=(+spinI.value?spinI.value+'×':T('stop'))};spinI.addEventListener('input',()=>{st.spin=+spinI.value;showSpin();save()});showSpin();
+{const rs=document.getElementById('ringSel');rs.value=st.rings||'career';rs.addEventListener('change',()=>set(()=>st.rings=rs.value))}
 for(const[id,key]of[['txtS','txt'],['ptxtS','ptxt']]){const el=document.getElementById(id),out=document.getElementById(id.replace('S','V'));const show=()=>{el.value=st[key]??1;out.textContent=Math.round(el.value*100)+'%'};el.addEventListener('input',()=>{st[key]=+el.value;show();save();reqTree();if(!raf)sphereDraw()});show()}
 const fadeI=document.getElementById('fade'),fadeV=document.getElementById('fadeV');const showFade=()=>{fadeI.value=st.fade??10;fadeV.textContent=fadeI.value+'%'};fadeI.addEventListener('input',()=>{st.fade=+fadeI.value;showFade();save();if(!raf)sphereDraw()});showFade();
 document.getElementById('tTree').addEventListener('click',()=>view('tree'));
 document.getElementById('tSphere').addEventListener('click',()=>view('sphere'));
 const ro=new ResizeObserver(()=>{if(!raf)sphereDraw()});ro.observe(cv);
-const start=d=>{if(d&&d.got){st=d;if(st.country&&!C[st.country])st.country='';st.got=st.got.filter(i=>M[i]);if(st.goal&&!M[st.goal])st.goal=''}pickAny();draw()};
+const start=d=>{if(d&&d.got){st=d;if(st.country&&!C[st.country])st.country='';st.got=st.got.filter(i=>M[i]);if(st.goal&&!M[st.goal])st.goal=''}pickAny();layoutRings();draw()};
 h?.ready?h.ready(start):start(h?.data??null);
 if(st.view==='sphere')view('sphere');
 }
