@@ -301,8 +301,8 @@
    "Pandas, scikit-learn, neural networks, PyTorch"
   ],
   "cloud": [
-   "Cloud and containers",
-   "Docker, Kubernetes, AWS/Azure, CI/CD"
+   "Cloud: AWS, Azure, GCP",
+   "Virtual machines, storage, IAM, cloud networking, AWS and Azure certifications"
   ],
   "route": [
    "Routing (CCNA level)",
@@ -1965,7 +1965,7 @@
    "PHP 8, Laravel or Symfony, MySQL, Composer, CMS"
   ],
   "goDev": [
-   "Go (Golang)",
+   "Go (language)",
    "Go, goroutines and channels, gRPC, microservices, Docker"
   ],
   "nodeDev": [
@@ -1977,7 +1977,7 @@
    "STL, memory management, multithreading, CMake, performance"
   ],
   "rustDev": [
-   "Rust",
+   "Rust (language)",
    "Ownership and borrowing, Cargo, async, systems programming"
   ],
   "iosDev": [
@@ -1987,6 +1987,54 @@
   "androidDev": [
    "Android: Kotlin",
    "Kotlin, Jetpack Compose, Android Studio, publishing to Google Play"
+  ],
+  "phil": [
+   "Philosophy",
+   "History of philosophy, logic, ethics, worldviews, argumentation"
+  ],
+  "philFac": [
+   "Philosophy faculty",
+   "Ontology, epistemology, ethics, philosophy of science, reading primary sources"
+  ],
+  "pyLang": [
+   "Python (language)",
+   "Syntax, data types, functions, OOP, modules, pip and venv, working with files"
+  ],
+  "tsLang": [
+   "TypeScript (language)",
+   "Types, interfaces, generics, tsconfig, TypeScript in the browser and Node.js"
+  ],
+  "zigLang": [
+   "Zig (language)",
+   "Manual memory management, comptime, C interop, cross-compilation"
+  ],
+  "juliaLang": [
+   "Julia (language)",
+   "Scientific computing, arrays, multiple dispatch, Flux and DifferentialEquations packages"
+  ],
+  "docker": [
+   "Docker and containers",
+   "Images, Dockerfile, docker compose, volumes, networks, registries"
+  ],
+  "k8s": [
+   "Kubernetes",
+   "Pods, deployments, services, Helm, Ingress, cluster administration"
+  ],
+  "cicd": [
+   "CI/CD",
+   "GitLab CI, GitHub Actions, Jenkins, automated tests and deployment"
+  ],
+  "iac": [
+   "Terraform and Ansible (IaC)",
+   "Infrastructure as code, Terraform modules, Ansible playbooks, state and secrets"
+  ],
+  "virt": [
+   "Virtualisation: Proxmox, VMware, Hyper-V",
+   "Hypervisors, clusters, VM migration, storage, backups"
+  ],
+  "monit": [
+   "Monitoring: Prometheus, Grafana, Zabbix",
+   "Metrics, dashboards, alerts, logs, on-call"
   ]
  },
  "professions": {
@@ -2334,6 +2382,13 @@
   "P_cpp": "C++ developer",
   "P_rust": "Rust developer",
   "P_ios": "iOS developer (Swift)",
-  "P_android": "Android developer (Kotlin)"
+  "P_android": "Android developer (Kotlin)",
+  "P_philosopher": "Philosopher (philosophy lecturer)",
+  "P_sysprog": "Systems programmer (C, C++, Zig)",
+  "P_sciProg": "Scientific programmer (Julia, Python)",
+  "P_cloudEng": "Cloud engineer",
+  "P_platform": "Kubernetes / platform engineer",
+  "P_sre": "Site reliability engineer (SRE)",
+  "P_virtAdmin": "Virtualisation administrator (Proxmox, VMware)"
  }
 }

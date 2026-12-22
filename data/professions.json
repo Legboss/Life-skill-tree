@@ -12,8 +12,9 @@
     "id": "P_devops",
     "name": "DevOps-інженер",
     "requires": [
-      "cloud",
-      "net"
+      "k8s",
+      "cicd",
+      "iac"
     ],
     "payFactor": 1.9
   },
@@ -2488,8 +2489,8 @@
     "id": "P_sys",
     "name": "Системний адміністратор",
     "requires": [
-      "net",
-      "linux",
+      "virt",
+      "monit",
       "engB"
     ],
     "payFactor": 1.2
@@ -3000,5 +3001,76 @@
       "seaLaw"
     ],
     "payFactor": 1.45
+  },
+  {
+    "id": "P_philosopher",
+    "name": "Філософ (викладач філософії)",
+    "requires": [
+      "philFac"
+    ],
+    "payFactor": 0.85
+  },
+  {
+    "id": "P_sysprog",
+    "name": "Системний програміст (C, C++, Zig)",
+    "requires": [
+      "zigLang",
+      "cppDev",
+      "engB"
+    ],
+    "payFactor": 1.75,
+    "payLike": "P_dev"
+  },
+  {
+    "id": "P_sciProg",
+    "name": "Науковий програміст (Julia, Python)",
+    "requires": [
+      "juliaLang",
+      "pyLang",
+      "stats"
+    ],
+    "payFactor": 1.5,
+    "payLike": "P_dev"
+  },
+  {
+    "id": "P_cloudEng",
+    "name": "Хмарний інженер (Cloud Engineer)",
+    "requires": [
+      "iac",
+      "engB"
+    ],
+    "payFactor": 1.9,
+    "payLike": "P_devops"
+  },
+  {
+    "id": "P_platform",
+    "name": "Kubernetes-інженер (Platform Engineer)",
+    "requires": [
+      "k8s",
+      "monit",
+      "engB"
+    ],
+    "payFactor": 1.9,
+    "payLike": "P_devops"
+  },
+  {
+    "id": "P_sre",
+    "name": "SRE-інженер",
+    "requires": [
+      "P_devops",
+      "monit"
+    ],
+    "payFactor": 2.1,
+    "payLike": "P_devops"
+  },
+  {
+    "id": "P_virtAdmin",
+    "name": "Адміністратор віртуалізації (Proxmox, VMware)",
+    "requires": [
+      "virt",
+      "monit"
+    ],
+    "payFactor": 1.3,
+    "payLike": "P_sys"
   }
 ]

@@ -232,6 +232,15 @@
     "learn": "Python або C#, алгоритми, Git, структури даних"
   },
   {
+    "id": "pyLang",
+    "name": "Python (мова)",
+    "level": 3,
+    "requires": [
+      "prog"
+    ],
+    "learn": "Синтаксис, типи даних, функції, ООП, модулі, pip і venv, робота з файлами"
+  },
+  {
     "id": "webBasics",
     "name": "Основи вебу: HTML, CSS, JavaScript",
     "level": 3,
@@ -241,11 +250,20 @@
     "learn": "Верстка, адаптивність, DOM, як працює браузер, Git"
   },
   {
+    "id": "tsLang",
+    "name": "TypeScript (мова)",
+    "level": 3,
+    "requires": [
+      "webBasics"
+    ],
+    "learn": "Типи, інтерфейси, generics, tsconfig, TypeScript у браузері й Node.js"
+  },
+  {
     "id": "frontend",
     "name": "Frontend-фреймворки",
     "level": 3,
     "requires": [
-      "webBasics"
+      "tsLang"
     ],
     "learn": "React, Vue або Angular, TypeScript, стан застосунку, робота з API"
   },
@@ -282,7 +300,8 @@
     "name": "Python для backend",
     "level": 3,
     "requires": [
-      "backend"
+      "backend",
+      "pyLang"
     ],
     "learn": "Django або FastAPI, ORM, асинхронність, Celery, pytest"
   },
@@ -315,7 +334,7 @@
   },
   {
     "id": "goDev",
-    "name": "Go (Golang)",
+    "name": "Go (мова)",
     "level": 3,
     "requires": [
       "backend"
@@ -328,7 +347,7 @@
     "level": 3,
     "requires": [
       "backend",
-      "webBasics"
+      "tsLang"
     ],
     "learn": "Node.js, TypeScript, Express або NestJS, REST і GraphQL"
   },
@@ -343,11 +362,31 @@
     "learn": "STL, керування пам'яттю, багатопотоковість, CMake, продуктивність"
   },
   {
-    "id": "rustDev",
-    "name": "Rust",
+    "id": "zigLang",
+    "name": "Zig (мова)",
     "level": 3,
     "requires": [
-      "cppDev"
+      "prog",
+      "linux"
+    ],
+    "learn": "Ручне керування пам'яттю, comptime, взаємодія з C, кроскомпіляція"
+  },
+  {
+    "id": "juliaLang",
+    "name": "Julia (мова)",
+    "level": 3,
+    "requires": [
+      "prog"
+    ],
+    "learn": "Наукові обчислення, масиви, множинна диспетчеризація, пакети Flux і DifferentialEquations"
+  },
+  {
+    "id": "rustDev",
+    "name": "Rust (мова)",
+    "level": 3,
+    "requires": [
+      "prog",
+      "linux"
     ],
     "learn": "Володіння й позичання, Cargo, async, системне програмування"
   },
@@ -405,6 +444,26 @@
       "netBasic"
     ],
     "learn": "TCP/IP, DNS, DHCP, VLAN, Windows Server, MikroTik"
+  },
+  {
+    "id": "virt",
+    "name": "Віртуалізація: Proxmox, VMware, Hyper-V",
+    "level": 3,
+    "requires": [
+      "linux",
+      "net"
+    ],
+    "learn": "Гіпервізори, кластери, міграція ВМ, сховища, резервне копіювання"
+  },
+  {
+    "id": "monit",
+    "name": "Моніторинг: Prometheus, Grafana, Zabbix",
+    "level": 3,
+    "requires": [
+      "linux",
+      "net"
+    ],
+    "learn": "Метрики, дашборди, алерти, журнали, чергування"
   },
   {
     "id": "mech",
@@ -622,6 +681,34 @@
     "learn": "Bash, права, systemd, пакети, SSH"
   },
   {
+    "id": "docker",
+    "name": "Docker і контейнери",
+    "level": 3,
+    "requires": [
+      "linux"
+    ],
+    "learn": "Образи, Dockerfile, docker compose, томи, мережі, реєстри"
+  },
+  {
+    "id": "k8s",
+    "name": "Kubernetes",
+    "level": 3,
+    "requires": [
+      "docker",
+      "net"
+    ],
+    "learn": "Поди, деплойменти, сервіси, Helm, Ingress, адміністрування кластера"
+  },
+  {
+    "id": "cicd",
+    "name": "CI/CD",
+    "level": 3,
+    "requires": [
+      "docker"
+    ],
+    "learn": "GitLab CI, GitHub Actions, Jenkins, автотести й автоматичне розгортання"
+  },
+  {
     "id": "sql",
     "name": "Бази даних і SQL",
     "level": 3,
@@ -694,9 +781,29 @@
     "level": 4,
     "requires": [
       "stats",
-      "comm"
+      "comm",
+      "phil"
     ],
     "learn": "Методи досліджень, опитування, фокус-групи, SPSS, аналіз громадської думки"
+  },
+  {
+    "id": "phil",
+    "name": "Філософія",
+    "level": 3,
+    "requires": [
+      "whist11"
+    ],
+    "learn": "Історія філософії, логіка, етика, світогляд, аргументація"
+  },
+  {
+    "id": "philFac",
+    "name": "Філософський факультет",
+    "level": 4,
+    "requires": [
+      "phil",
+      "engB"
+    ],
+    "learn": "Онтологія, епістемологія, етика, філософія науки, читання першоджерел"
   },
   {
     "id": "ml",
@@ -704,19 +811,28 @@
     "level": 4,
     "requires": [
       "stats",
-      "prog"
+      "pyLang"
     ],
     "learn": "Pandas, scikit-learn, нейромережі, PyTorch"
   },
   {
     "id": "cloud",
-    "name": "Хмари й контейнери",
+    "name": "Хмари: AWS, Azure, GCP",
     "level": 3,
     "requires": [
-      "linux",
+      "docker",
       "prog"
     ],
-    "learn": "Docker, Kubernetes, AWS/Azure, CI/CD"
+    "learn": "Віртуальні машини, сховища, IAM, мережі в хмарі, сертифікати AWS і Azure"
+  },
+  {
+    "id": "iac",
+    "name": "Terraform і Ansible (IaC)",
+    "level": 3,
+    "requires": [
+      "cloud"
+    ],
+    "learn": "Інфраструктура як код, модулі Terraform, плейбуки Ansible, стан і секрети"
   },
   {
     "id": "route",
@@ -1335,7 +1451,8 @@
     "level": 4,
     "requires": [
       "bio11",
-      "comm"
+      "comm",
+      "phil"
     ],
     "learn": "4–6 років: загальна, клінічна, вікова психологія",
     "years": 4

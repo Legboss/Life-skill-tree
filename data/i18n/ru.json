@@ -301,8 +301,8 @@
    "Pandas, scikit-learn, нейросети, PyTorch"
   ],
   "cloud": [
-   "Облака и контейнеры",
-   "Docker, Kubernetes, AWS/Azure, CI/CD"
+   "Облака: AWS, Azure, GCP",
+   "Виртуальные машины, хранилища, IAM, сети в облаке, сертификаты AWS и Azure"
   ],
   "route": [
    "Маршрутизация (уровень CCNA)",
@@ -1965,7 +1965,7 @@
    "PHP 8, Laravel или Symfony, MySQL, Composer, CMS"
   ],
   "goDev": [
-   "Go (Golang)",
+   "Go (язык)",
    "Go, горутины и каналы, gRPC, микросервисы, Docker"
   ],
   "nodeDev": [
@@ -1977,7 +1977,7 @@
    "STL, управление памятью, многопоточность, CMake, производительность"
   ],
   "rustDev": [
-   "Rust",
+   "Rust (язык)",
    "Владение и заимствование, Cargo, async, системное программирование"
   ],
   "iosDev": [
@@ -1987,6 +1987,54 @@
   "androidDev": [
    "Android: Kotlin",
    "Kotlin, Jetpack Compose, Android Studio, публикация в Google Play"
+  ],
+  "phil": [
+   "Философия",
+   "История философии, логика, этика, мировоззрение, аргументация"
+  ],
+  "philFac": [
+   "Философский факультет",
+   "Онтология, эпистемология, этика, философия науки, чтение первоисточников"
+  ],
+  "pyLang": [
+   "Python (язык)",
+   "Синтаксис, типы данных, функции, ООП, модули, pip и venv, работа с файлами"
+  ],
+  "tsLang": [
+   "TypeScript (язык)",
+   "Типы, интерфейсы, generics, tsconfig, TypeScript в браузере и Node.js"
+  ],
+  "zigLang": [
+   "Zig (язык)",
+   "Ручное управление памятью, comptime, взаимодействие с C, кросс-компиляция"
+  ],
+  "juliaLang": [
+   "Julia (язык)",
+   "Научные вычисления, массивы, множественная диспетчеризация, пакеты Flux и DifferentialEquations"
+  ],
+  "docker": [
+   "Docker и контейнеры",
+   "Образы, Dockerfile, docker compose, тома, сети, реестры"
+  ],
+  "k8s": [
+   "Kubernetes",
+   "Поды, деплойменты, сервисы, Helm, Ingress, администрирование кластера"
+  ],
+  "cicd": [
+   "CI/CD",
+   "GitLab CI, GitHub Actions, Jenkins, автотесты и автоматическое развёртывание"
+  ],
+  "iac": [
+   "Terraform и Ansible (IaC)",
+   "Инфраструктура как код, модули Terraform, плейбуки Ansible, состояние и секреты"
+  ],
+  "virt": [
+   "Виртуализация: Proxmox, VMware, Hyper-V",
+   "Гипервизоры, кластеры, миграция ВМ, хранилища, резервное копирование"
+  ],
+  "monit": [
+   "Мониторинг: Prometheus, Grafana, Zabbix",
+   "Метрики, дашборды, алерты, журналы, дежурства"
   ]
  },
  "professions": {
@@ -2334,6 +2382,13 @@
   "P_cpp": "C++-разработчик",
   "P_rust": "Rust-разработчик",
   "P_ios": "iOS-разработчик (Swift)",
-  "P_android": "Android-разработчик (Kotlin)"
+  "P_android": "Android-разработчик (Kotlin)",
+  "P_philosopher": "Философ (преподаватель философии)",
+  "P_sysprog": "Системный программист (C, C++, Zig)",
+  "P_sciProg": "Научный программист (Julia, Python)",
+  "P_cloudEng": "Облачный инженер (Cloud Engineer)",
+  "P_platform": "Kubernetes-инженер (Platform Engineer)",
+  "P_sre": "SRE-инженер",
+  "P_virtAdmin": "Администратор виртуализации (Proxmox, VMware)"
  }
 }
