@@ -109,7 +109,7 @@ svg.zoomed .sl,.node.got .sl,.node.need .sl,.node.goal .sl,.node:hover .sl,.node
     <span><i style="background:var(--open)"></i><span data-i="lgOpen">Можно изучать</span></span>
     <span><i style="background:var(--goal)"></i><span data-i="lgPath">Путь к цели</span></span>
     <span><i style="background:var(--line)"></i><span data-i="lgClosed">Закрыто</span></span>
-    <label class="spin"><span data-i="rings">Круги профессий</span> <select id="ringSel"><option value="career" data-i="ringCareer">по карьере</option><option value="pay" data-i="ringPay">по зарплате</option></select></label>
+    <label class="spin"><span data-i="rings">Круги профессий</span> <select id="ringSel"><option value="pay" data-i="ringPay">по зарплате</option><option value="career" data-i="ringCareer">по карьере</option></select></label>
     <label class="spin"><span data-i="txt">Размер текста</span> <input id="txtS" data-ia="aria-label:txtT" type="range" min="0.6" max="2.5" step="0.1" value="1" aria-label="Размер всего текста на древе и сфере"><output id="txtV">100%</output></label>
     <label class="spin"><span data-i="ptxt">Текст пути к цели</span> <input id="ptxtS" data-ia="aria-label:ptxtT" type="range" min="0.6" max="2.5" step="0.1" value="1" aria-label="Размер текста на пути к выбранной профессии"><output id="ptxtV">100%</output></label>
   </div>
@@ -184,7 +184,7 @@ const eduC={},eduY=n=>eduC[n.id]??=(()=>{const a=new Set(),go=x=>{if(a.has(x))re
 const carC={},car=n=>carC[n.id]??=Math.max(eduY(n),...(n.any?[...n.base,...n.any]:n.req).filter(r=>M[r].prof).map(r=>car(M[r])+(M[r].exp??3)));
 const RMAX=1250;
 function layoutRings(){const fy=new Intl.NumberFormat(LOC[LANG]);
- if(st.rings==='pay'){const c=C[st.country],avg=c?(c.reg?.[st.region]?.avg??c.avg):0;
+ if((st.rings||'pay')==='pay'){const c=C[st.country],avg=c?(c.reg?.[st.region]?.avg??c.avg):0;
   RP.forEach(n=>{const k=c?payVal(n.id)/avg:K[n.id];let i=0;while(i<PB.length&&k>=PB[i])i++;n.ri=i});PRN=PB.length+1;
   const f=t=>c?fmt.format(round(avg*t))+' '+c.cur:'×'+fy.format(t);
   RLAB=Array.from({length:PRN},(_,i)=>i%4?'':i===0?T('payLow',{b:f(PB[0])}):i===PRN-1?T('payHigh',{a:f(PB[PRN-2])}):(c?'':'')+f(PB[i-1])+' – '+f(PB[i])+(c?'':' '+T('ofAvg')))}
@@ -412,7 +412,7 @@ cv.addEventListener('wheel',e=>{e.preventDefault();zoom=Math.max(.6,Math.min(10,
 function view(v){const sp=v==='sphere';box.hidden=!sp;board.hidden=sp;document.getElementById('tTree').setAttribute('aria-pressed',!sp);document.getElementById('tSphere').setAttribute('aria-pressed',sp);
  document.getElementById('tabHint').textContent=sp?T('sphereHint'):'';st.view=v;save();if(!sp)reqTree();document.getElementById('spinL').hidden=!sp;document.getElementById('fadeL').hidden=!sp;if(sp&&!raf)loop()}
 const spinI=document.getElementById('spin'),spinV=document.getElementById('spinV');const showSpin=()=>{spinI.value=st.spin??1;spinV.textContent=(+spinI.value?spinI.value+'×':T('stop'))};spinI.addEventListener('input',()=>{st.spin=+spinI.value;showSpin();save()});showSpin();
-{const rs=document.getElementById('ringSel');rs.value=st.rings||'career';rs.addEventListener('change',()=>set(()=>st.rings=rs.value))}
+{const rs=document.getElementById('ringSel');rs.value=st.rings||'pay';rs.addEventListener('change',()=>set(()=>st.rings=rs.value))}
 for(const[id,key]of[['txtS','txt'],['ptxtS','ptxt']]){const el=document.getElementById(id),out=document.getElementById(id.replace('S','V'));const show=()=>{el.value=st[key]??1;out.textContent=Math.round(el.value*100)+'%'};el.addEventListener('input',()=>{st[key]=+el.value;show();save();reqTree();if(!raf)sphereDraw()});show()}
 const fadeI=document.getElementById('fade'),fadeV=document.getElementById('fadeV');const showFade=()=>{fadeI.value=st.fade??10;fadeV.textContent=fadeI.value+'%'};fadeI.addEventListener('input',()=>{st.fade=+fadeI.value;showFade();save();if(!raf)sphereDraw()});showFade();
 document.getElementById('tTree').addEventListener('click',()=>view('tree'));

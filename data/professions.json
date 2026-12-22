@@ -185,7 +185,7 @@
       "manage",
       "tax"
     ],
-    "payFactor": 1.8,
+    "payFactor": 2.76,
     "anyOf": [
       "sales",
       "P_repair",
@@ -205,7 +205,8 @@
       "P_weldMaster",
       "P_bee",
       "P_photo"
-    ]
+    ],
+    "payLike": "P_diverweld"
   },
   {
     "id": "P_pilot",
@@ -292,8 +293,9 @@
       "P_brigadier",
       "build"
     ],
-    "payFactor": 1.3,
-    "expYears": 3
+    "payFactor": 1.64,
+    "expYears": 3,
+    "payLike": "P_alp"
   },
   {
     "id": "P_bio",
@@ -531,13 +533,14 @@
     "requires": [
       "manage"
     ],
-    "payFactor": 1.25,
+    "payFactor": 1.29,
     "expYears": 3,
     "anyOf": [
       "P_electric",
       "P_lep",
       "P_solar"
-    ]
+    ],
+    "payLike": "P_solar"
   },
   {
     "id": "P_lead",
@@ -565,7 +568,8 @@
       "P_headDept",
       "healthMgmt"
     ],
-    "payFactor": 2.2
+    "payFactor": 2.24,
+    "payLike": "P_doc"
   },
   {
     "id": "P_kvs",
@@ -584,7 +588,8 @@
       "P_deputyHead",
       "lawbase"
     ],
-    "payFactor": 1.3
+    "payFactor": 1.3,
+    "payLike": "P_teach"
   },
   {
     "id": "P_secchief",
@@ -1143,13 +1148,14 @@
     "requires": [
       "judgeTr"
     ],
-    "payFactor": 2.2,
+    "payFactor": 2.24,
     "anyOf": [
       "P_law",
       "P_judgeAsst",
       "P_advocate",
       "P_prosecutor"
-    ]
+    ],
+    "payLike": "P_law"
   },
   {
     "id": "P_invest",
@@ -1219,7 +1225,8 @@
       "P_juniorDev"
     ],
     "payFactor": 1.7,
-    "expYears": 2
+    "expYears": 2,
+    "payLike": "P_dev"
   },
   {
     "id": "P_onec",
@@ -1229,7 +1236,8 @@
       "P_juniorDev"
     ],
     "payFactor": 1.6,
-    "expYears": 2
+    "expYears": 2,
+    "payLike": "P_dev"
   },
   {
     "id": "P_docker",
@@ -1925,7 +1933,8 @@
       "P_law"
     ],
     "payFactor": 2,
-    "expYears": 3
+    "expYears": 3,
+    "payLike": "P_law"
   },
   {
     "id": "P_advocate",
@@ -2246,7 +2255,8 @@
       "P_juniorDev"
     ],
     "payFactor": 1.7,
-    "expYears": 2
+    "expYears": 2,
+    "payLike": "P_dev"
   },
   {
     "id": "P_winemaker",
@@ -3269,7 +3279,8 @@
       "P_juniorDev"
     ],
     "payFactor": 1.4,
-    "expYears": 2
+    "expYears": 2,
+    "payLike": "P_dev"
   },
   {
     "id": "P_radiotech",
@@ -3414,7 +3425,7 @@
     "requires": [
       "fleet"
     ],
-    "payFactor": 1.0,
+    "payFactor": 1.34,
     "anyOf": [
       "fleet",
       "P_truck",
@@ -3423,7 +3434,8 @@
       "P_dispatch",
       "P_taxidisp"
     ],
-    "expYears": 3
+    "expYears": 3,
+    "payLike": "P_truck"
   },
   {
     "id": "P_roadMaster",
@@ -3439,11 +3451,12 @@
     "requires": [
       "seaExp"
     ],
-    "payFactor": 1.3,
+    "payFactor": 1.46,
     "anyOf": [
       "seaExp",
       "P_sailor"
-    ]
+    ],
+    "payLike": "P_sailor"
   },
   {
     "id": "P_eto",
@@ -3693,7 +3706,7 @@
       "itil"
     ],
     "payFactor": 2.0,
-    "payLike": "P_sys",
+    "payLike": "P_dba",
     "anyOf": [
       "P_sys",
       "P_winAdmin",
@@ -3909,8 +3922,8 @@
     "requires": [
       "carerCourse"
     ],
-    "payFactor": 0.6,
-    "payLike": "P_nurse",
+    "payFactor": 0.62,
+    "payLike": "P_orderly",
     "expYears": 1,
     "anyOf": [
       "carerCourse",
@@ -4000,7 +4013,7 @@
     "requires": [
       "manage"
     ],
-    "payFactor": 1.15,
+    "payFactor": 1.46,
     "expYears": 2,
     "anyOf": [
       "P_mason",
@@ -4012,7 +4025,8 @@
       "P_steelErector",
       "P_alp",
       "P_crane"
-    ]
+    ],
+    "payLike": "P_alp"
   },
   {
     "id": "P_siteChief",
@@ -4020,12 +4034,13 @@
     "requires": [
       "buildMgmt"
     ],
-    "payFactor": 1.6,
+    "payFactor": 1.84,
     "expYears": 3,
     "anyOf": [
       "P_foreman",
       "P_roadMaster"
-    ]
+    ],
+    "payLike": "P_alp"
   },
   {
     "id": "P_gip",
@@ -4188,7 +4203,7 @@
       "manage"
     ],
     "payFactor": 2.2,
-    "payLike": "P_logist",
+    "payLike": "P_truck",
     "anyOf": [
       "P_whHead",
       "P_logist",
@@ -4215,8 +4230,8 @@
     "requires": [
       "brandSys"
     ],
-    "payFactor": 1.4,
-    "payLike": "P_design",
+    "payFactor": 1.57,
+    "payLike": "P_ux",
     "expYears": 3,
     "anyOf": [
       "P_design",
@@ -4233,7 +4248,7 @@
       "manage"
     ],
     "payFactor": 2.0,
-    "payLike": "P_design"
+    "payLike": "P_ux"
   },
   {
     "id": "P_sergeant",
@@ -4328,7 +4343,7 @@
     "requires": [
       "finance"
     ],
-    "payFactor": 1.1,
+    "payFactor": 1.34,
     "payLike": "P_bank",
     "expYears": 3,
     "anyOf": [
@@ -4383,8 +4398,8 @@
     "requires": [
       "sgtCourse"
     ],
-    "payFactor": 1.2,
-    "payLike": "P_mil",
+    "payFactor": 1.46,
+    "payLike": "P_milDrone",
     "expYears": 3,
     "anyOf": [
       "P_mil",
@@ -4462,7 +4477,7 @@
       "substation"
     ],
     "payFactor": 1.5,
-    "payLike": "P_electric",
+    "payLike": "P_solar",
     "expYears": 3
   },
   {
@@ -4707,7 +4722,7 @@
     "requires": [
       "manage"
     ],
-    "payFactor": 0.95,
+    "payFactor": 1.12,
     "payLike": "P_hair",
     "expYears": 2,
     "anyOf": [
@@ -4986,7 +5001,7 @@
       "P_prompt",
       "P_robot"
     ],
-    "payLike": "P_dev"
+    "payLike": "P_ai"
   },
   {
     "id": "P_itSchoolDir",
@@ -5074,12 +5089,12 @@
     "requires": [
       "manage"
     ],
-    "payFactor": 1.3,
+    "payFactor": 2.46,
     "anyOf": [
       "P_welder",
       "P_diverweld"
     ],
-    "payLike": "P_welder"
+    "payLike": "P_diverweld"
   },
   {
     "id": "P_serviceHead",
@@ -5116,12 +5131,12 @@
     "requires": [
       "manage"
     ],
-    "payFactor": 1.4,
+    "payFactor": 1.9,
     "anyOf": [
       "P_paramed",
       "P_emerg"
     ],
-    "payLike": "P_paramed"
+    "payLike": "P_doc"
   },
   {
     "id": "P_labHead",
@@ -5174,7 +5189,8 @@
     "anyOf": [
       "P_epid",
       "P_sanDoc"
-    ]
+    ],
+    "payLike": "P_doc"
   },
   {
     "id": "P_vetClinic",
@@ -5195,13 +5211,13 @@
     "requires": [
       "manage"
     ],
-    "payFactor": 1.7,
+    "payFactor": 2.3,
     "anyOf": [
       "P_forensic",
       "P_formed",
       "P_entomologist"
     ],
-    "payLike": "P_forensic"
+    "payLike": "P_entomologist"
   },
   {
     "id": "P_swatCmd",
@@ -5351,7 +5367,7 @@
       "P_bailiff",
       "P_law"
     ],
-    "payLike": "P_bailiff"
+    "payLike": "P_law"
   },
   {
     "id": "P_postHead",
@@ -5408,13 +5424,10 @@
     "id": "P_pilotageHead",
     "name": "Начальник лоцманської служби",
     "requires": [
+      "P_seapilot",
       "manage"
     ],
-    "payFactor": 2.2,
-    "anyOf": [
-      "P_seapilot",
-      "P_captain"
-    ],
+    "payFactor": 3.36,
     "payLike": "P_seapilot"
   },
   {
@@ -5434,13 +5447,10 @@
     "id": "P_atcSup",
     "name": "Керівник польотів (старший диспетчер)",
     "requires": [
+      "P_atc",
       "manage"
     ],
-    "payFactor": 1.4,
-    "anyOf": [
-      "P_atc",
-      "P_pilot"
-    ],
+    "payFactor": 2.46,
     "payLike": "P_atc"
   },
   {
@@ -5461,13 +5471,10 @@
     "id": "P_fishCapt",
     "name": "Капітан риболовецького судна",
     "requires": [
+      "P_fisher",
       "manage"
     ],
     "payFactor": 1.4,
-    "anyOf": [
-      "P_fisher",
-      "P_sailor"
-    ],
     "payLike": "P_fisher"
   },
   {
@@ -5500,10 +5507,9 @@
       "P_meteo",
       "P_sociologist",
       "P_philosopher",
-      "P_sciProg",
       "P_eco"
     ],
-    "payLike": "P_lect",
+    "payLike": "P_geneticist",
     "expYears": 3
   },
   {
@@ -5784,6 +5790,7 @@
       "P_biz",
       "P_pharmChain",
       "P_restOwner"
-    ]
+    ],
+    "payLike": "P_pharm"
   }
 ]
