@@ -305,8 +305,8 @@
    "Virtual machines, storage, IAM, cloud networking, AWS and Azure certifications"
   ],
   "route": [
-   "Routing (CCNA level)",
-   "OSPF, BGP, switching, CCNA course"
+   "Cisco CCNA",
+   "CCNA course and exam: IP addressing, VLANs, OSPF, Wi-Fi, security and automation basics"
   ],
   "bi": [
    "Data visualisation (BI)",
@@ -2035,6 +2035,70 @@
   "monit": [
    "Monitoring: Prometheus, Grafana, Zabbix",
    "Metrics, dashboards, alerts, logs, on-call"
+  ],
+  "git": [
+   "Git and team development",
+   "Commits, branches, merge and rebase, pull requests, GitHub and GitLab"
+  ],
+  "scripting": [
+   "Scripting: Bash and PowerShell",
+   "Automating routine work, cron and Task Scheduler, log processing, variables and loops"
+  ],
+  "lpic": [
+   "Linux certification: LPIC or RHCSA",
+   "Exam-level Linux administration: users, disks, networking, SELinux, systemd"
+  ],
+  "winServer": [
+   "Windows Server and Active Directory",
+   "Domains, Group Policy, Windows DNS and DHCP, file servers, AZ-800 certification"
+  ],
+  "ccst": [
+   "Cisco Networking Academy: IT Essentials and CCST",
+   "PC hardware, networking basics, Packet Tracer, Cisco entry-level certificates"
+  ],
+  "ccnp": [
+   "Cisco CCNP Enterprise",
+   "BGP, advanced routing, SD-WAN, QoS, automation, ENCOR and ENARSI exams"
+  ],
+  "ccnpSec": [
+   "Cisco CCNP Security and CyberOps",
+   "Firepower, VPN, ISE, network security, incident analysis"
+  ],
+  "ccie": [
+   "Cisco CCIE",
+   "Eight-hour lab exam, designing and troubleshooting large networks"
+  ],
+  "mtcna": [
+   "MikroTik MTCNA",
+   "RouterOS, Winbox, firewall, NAT, DHCP, Wi-Fi, MTCNA course and exam"
+  ],
+  "mtcre": [
+   "MikroTik MTCRE and MTCTCE",
+   "Routing and OSPF, VPNs and tunnels, VLANs, QoS, traffic control"
+  ],
+  "voip": [
+   "IP telephony: Asterisk, FreePBX, SIP",
+   "Asterisk PBX, dialplan, SIP trunks, codecs, call queues and recording"
+  ],
+  "backupSt": [
+   "Backup and storage",
+   "Veeam, Synology and TrueNAS, RAID, the 3-2-1 rule, disaster recovery"
+  ],
+  "secPlus": [
+   "CompTIA Security+",
+   "Threats and attacks, network defence, access control, incident response, SY0 exam"
+  ],
+  "ceh": [
+   "CEH (Certified Ethical Hacker)",
+   "Attack methodology, scanning, exploiting vulnerabilities, EC-Council exam"
+  ],
+  "oscp": [
+   "OSCP",
+   "24-hour practical exam: compromising machines, privilege escalation, Active Directory, report"
+  ],
+  "itil": [
+   "ITIL and IT service management",
+   "ITIL 4 processes, SLAs, incidents and changes, IT budget, support team"
   ]
  },
  "professions": {
@@ -2389,6 +2453,16 @@
   "P_cloudEng": "Cloud engineer",
   "P_platform": "Kubernetes / platform engineer",
   "P_sre": "Site reliability engineer (SRE)",
-  "P_virtAdmin": "Virtualisation administrator (Proxmox, VMware)"
+  "P_virtAdmin": "Virtualisation administrator (Proxmox, VMware)",
+  "P_winAdmin": "Windows administrator (Active Directory)",
+  "P_linuxAdm": "Linux administrator (RHCSA)",
+  "P_mikrotik": "MikroTik network engineer",
+  "P_ccnp": "Senior network engineer (CCNP)",
+  "P_netSec": "Network security engineer (Cisco)",
+  "P_netArch": "Network architect (CCIE)",
+  "P_voip": "VoIP engineer (Asterisk)",
+  "P_backupAdm": "Storage and backup administrator",
+  "P_pentestPro": "Certified penetration tester (OSCP)",
+  "P_itHead": "Head of IT"
  }
 }

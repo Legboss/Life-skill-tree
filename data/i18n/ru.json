@@ -305,8 +305,8 @@
    "Виртуальные машины, хранилища, IAM, сети в облаке, сертификаты AWS и Azure"
   ],
   "route": [
-   "Маршрутизация (уровень CCNA)",
-   "OSPF, BGP, коммутация, курс CCNA"
+   "Cisco CCNA",
+   "Курс и экзамен CCNA: IP-адресация, VLAN, OSPF, Wi-Fi, основы безопасности и автоматизации"
   ],
   "bi": [
    "Визуализация данных (BI)",
@@ -2035,6 +2035,70 @@
   "monit": [
    "Мониторинг: Prometheus, Grafana, Zabbix",
    "Метрики, дашборды, алерты, журналы, дежурства"
+  ],
+  "git": [
+   "Git и командная разработка",
+   "Коммиты, ветки, merge и rebase, pull request, GitHub и GitLab"
+  ],
+  "scripting": [
+   "Скрипты: Bash и PowerShell",
+   "Автоматизация рутины, cron и планировщик, обработка журналов, переменные и циклы"
+  ],
+  "lpic": [
+   "Linux-сертификаты: LPIC или RHCSA",
+   "Администрирование Linux на уровне экзамена: пользователи, диски, сеть, SELinux, systemd"
+  ],
+  "winServer": [
+   "Windows Server и Active Directory",
+   "Домен, групповые политики, DNS и DHCP в Windows, файловые серверы, сертификат AZ-800"
+  ],
+  "ccst": [
+   "Cisco Networking Academy: IT Essentials и CCST",
+   "Устройство ПК, основы сетей, Packet Tracer, вводные сертификаты Cisco"
+  ],
+  "ccnp": [
+   "Cisco CCNP Enterprise",
+   "BGP, сложная маршрутизация, SD-WAN, QoS, автоматизация, экзамены ENCOR и ENARSI"
+  ],
+  "ccnpSec": [
+   "Cisco CCNP Security и CyberOps",
+   "Firepower, VPN, ISE, защита сети, анализ инцидентов"
+  ],
+  "ccie": [
+   "Cisco CCIE",
+   "8-часовой лабораторный экзамен, проектирование и диагностика больших сетей"
+  ],
+  "mtcna": [
+   "MikroTik MTCNA",
+   "RouterOS, Winbox, firewall, NAT, DHCP, Wi-Fi, курс и экзамен MTCNA"
+  ],
+  "mtcre": [
+   "MikroTik MTCRE и MTCTCE",
+   "Маршрутизация и OSPF, VPN и туннели, VLAN, QoS, контроль трафика"
+  ],
+  "voip": [
+   "IP-телефония: Asterisk, FreePBX, SIP",
+   "АТС на Asterisk, диалплан, SIP-транки, кодеки, очереди и запись звонков"
+  ],
+  "backupSt": [
+   "Резервное копирование и хранилища",
+   "Veeam, Synology и TrueNAS, RAID, правило 3-2-1, восстановление после сбоя"
+  ],
+  "secPlus": [
+   "CompTIA Security+",
+   "Угрозы и атаки, защита сетей, управление доступом, реагирование, экзамен SY0"
+  ],
+  "ceh": [
+   "CEH (Certified Ethical Hacker)",
+   "Методология атак, сканирование, эксплуатация уязвимостей, экзамен EC-Council"
+  ],
+  "oscp": [
+   "OSCP",
+   "24-часовой практический экзамен: взлом машин, повышение привилегий, Active Directory, отчёт"
+  ],
+  "itil": [
+   "ITIL и управление IT-службой",
+   "Процессы ITIL 4, SLA, инциденты и изменения, бюджет IT, команда поддержки"
   ]
  },
  "professions": {
@@ -2389,6 +2453,16 @@
   "P_cloudEng": "Облачный инженер (Cloud Engineer)",
   "P_platform": "Kubernetes-инженер (Platform Engineer)",
   "P_sre": "SRE-инженер",
-  "P_virtAdmin": "Администратор виртуализации (Proxmox, VMware)"
+  "P_virtAdmin": "Администратор виртуализации (Proxmox, VMware)",
+  "P_winAdmin": "Администратор Windows (Active Directory)",
+  "P_linuxAdm": "Linux-администратор (RHCSA)",
+  "P_mikrotik": "Сетевой инженер MikroTik",
+  "P_ccnp": "Старший сетевой инженер (CCNP)",
+  "P_netSec": "Инженер сетевой безопасности (Cisco)",
+  "P_netArch": "Сетевой архитектор (CCIE)",
+  "P_voip": "Инженер IP-телефонии (Asterisk)",
+  "P_backupAdm": "Администратор хранилищ и резервного копирования",
+  "P_pentestPro": "Сертифицированный пентестер (OSCP)",
+  "P_itHead": "Руководитель IT-отдела"
  }
 }

@@ -2349,7 +2349,7 @@
     "name": "Етичний хакер (пентестер)",
     "requires": [
       "P_sec",
-      "pentest"
+      "ceh"
     ],
     "payFactor": 1.8
   },
@@ -2491,6 +2491,7 @@
     "requires": [
       "virt",
       "monit",
+      "scripting",
       "engB"
     ],
     "payFactor": 1.2
@@ -2737,6 +2738,7 @@
     "name": "Аналітик SOC",
     "requires": [
       "soc",
+      "secPlus",
       "engB"
     ],
     "payFactor": 1.35
@@ -3071,6 +3073,106 @@
       "monit"
     ],
     "payFactor": 1.3,
+    "payLike": "P_sys"
+  },
+  {
+    "id": "P_winAdmin",
+    "name": "Адміністратор Windows (Active Directory)",
+    "requires": [
+      "winServer",
+      "scripting"
+    ],
+    "payFactor": 1.25,
+    "payLike": "P_sys"
+  },
+  {
+    "id": "P_linuxAdm",
+    "name": "Linux-адміністратор (RHCSA)",
+    "requires": [
+      "lpic",
+      "engB"
+    ],
+    "payFactor": 1.3,
+    "payLike": "P_sys"
+  },
+  {
+    "id": "P_mikrotik",
+    "name": "Мережевий інженер MikroTik",
+    "requires": [
+      "mtcre",
+      "engB"
+    ],
+    "payFactor": 1.35,
+    "payLike": "P_sys"
+  },
+  {
+    "id": "P_ccnp",
+    "name": "Старший мережевий інженер (CCNP)",
+    "requires": [
+      "P_neteng",
+      "ccnp"
+    ],
+    "payFactor": 1.7,
+    "payLike": "P_sys"
+  },
+  {
+    "id": "P_netSec",
+    "name": "Інженер мережевої безпеки (Cisco)",
+    "requires": [
+      "ccnpSec",
+      "engB"
+    ],
+    "payFactor": 1.75,
+    "payLike": "P_sys"
+  },
+  {
+    "id": "P_netArch",
+    "name": "Мережевий архітектор (CCIE)",
+    "requires": [
+      "P_neteng",
+      "ccie"
+    ],
+    "payFactor": 2.3,
+    "payLike": "P_sys"
+  },
+  {
+    "id": "P_voip",
+    "name": "Інженер IP-телефонії (Asterisk)",
+    "requires": [
+      "voip",
+      "scripting"
+    ],
+    "payFactor": 1.2,
+    "payLike": "P_sys"
+  },
+  {
+    "id": "P_backupAdm",
+    "name": "Адміністратор сховищ і резервного копіювання",
+    "requires": [
+      "backupSt",
+      "engB"
+    ],
+    "payFactor": 1.25,
+    "payLike": "P_sys"
+  },
+  {
+    "id": "P_pentestPro",
+    "name": "Сертифікований пентестер (OSCP)",
+    "requires": [
+      "P_hack",
+      "oscp"
+    ],
+    "payFactor": 2.2,
+    "payLike": "P_hack"
+  },
+  {
+    "id": "P_itHead",
+    "name": "Керівник IT-відділу",
+    "requires": [
+      "P_sys",
+      "itil"
+    ],
+    "payFactor": 2.0,
     "payLike": "P_sys"
   }
 ]

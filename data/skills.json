@@ -232,6 +232,15 @@
     "learn": "Python або C#, алгоритми, Git, структури даних"
   },
   {
+    "id": "git",
+    "name": "Git і командна розробка",
+    "level": 3,
+    "requires": [
+      "pc"
+    ],
+    "learn": "Коміти, гілки, merge і rebase, pull request, GitHub і GitLab"
+  },
+  {
     "id": "pyLang",
     "name": "Python (мова)",
     "level": 3,
@@ -446,6 +455,15 @@
     "learn": "TCP/IP, DNS, DHCP, VLAN, Windows Server, MikroTik"
   },
   {
+    "id": "winServer",
+    "name": "Windows Server і Active Directory",
+    "level": 3,
+    "requires": [
+      "net"
+    ],
+    "learn": "Домен, групові політики, DNS і DHCP у Windows, файлові сервери, сертифікат AZ-800"
+  },
+  {
     "id": "virt",
     "name": "Віртуалізація: Proxmox, VMware, Hyper-V",
     "level": 3,
@@ -454,6 +472,15 @@
       "net"
     ],
     "learn": "Гіпервізори, кластери, міграція ВМ, сховища, резервне копіювання"
+  },
+  {
+    "id": "backupSt",
+    "name": "Резервне копіювання й сховища",
+    "level": 3,
+    "requires": [
+      "virt"
+    ],
+    "learn": "Veeam, Synology і TrueNAS, RAID, правило 3-2-1, відновлення після збою"
   },
   {
     "id": "monit",
@@ -594,6 +621,17 @@
     "learn": "Планування, делегування, мотивація, зворотний зв'язок"
   },
   {
+    "id": "itil",
+    "name": "ITIL і управління IT-службою",
+    "level": 4,
+    "requires": [
+      "manage",
+      "helpdesk"
+    ],
+    "learn": "Процеси ITIL 4, SLA, інциденти й зміни, бюджет IT, команда підтримки",
+    "years": 0.5
+  },
+  {
     "id": "mgmtFac",
     "name": "Менеджмент (університет)",
     "level": 4,
@@ -681,6 +719,24 @@
     "learn": "Bash, права, systemd, пакети, SSH"
   },
   {
+    "id": "scripting",
+    "name": "Скрипти: Bash і PowerShell",
+    "level": 3,
+    "requires": [
+      "linux"
+    ],
+    "learn": "Автоматизація рутини, cron і планувальник, обробка журналів, змінні й цикли"
+  },
+  {
+    "id": "lpic",
+    "name": "Linux-сертифікати: LPIC або RHCSA",
+    "level": 3,
+    "requires": [
+      "scripting"
+    ],
+    "learn": "Адміністрування Linux на рівні іспиту: користувачі, диски, мережа, SELinux, systemd"
+  },
+  {
     "id": "docker",
     "name": "Docker і контейнери",
     "level": 3,
@@ -704,7 +760,8 @@
     "name": "CI/CD",
     "level": 3,
     "requires": [
-      "docker"
+      "docker",
+      "git"
     ],
     "learn": "GitLab CI, GitHub Actions, Jenkins, автотести й автоматичне розгортання"
   },
@@ -748,6 +805,15 @@
     "learn": "Загрози, шифрування, файрволи, журнали, ISO 27001"
   },
   {
+    "id": "secPlus",
+    "name": "CompTIA Security+",
+    "level": 3,
+    "requires": [
+      "secbase"
+    ],
+    "learn": "Загрози й атаки, захист мереж, керування доступом, реагування, іспит SY0"
+  },
+  {
     "id": "pentest",
     "name": "Етичний хакінг (пентест)",
     "level": 3,
@@ -756,6 +822,25 @@
       "prog"
     ],
     "learn": "Kali, Nmap, Burp, OWASP Top 10, CTF"
+  },
+  {
+    "id": "ceh",
+    "name": "CEH (Certified Ethical Hacker)",
+    "level": 3,
+    "requires": [
+      "pentest"
+    ],
+    "learn": "Методологія атак, сканування, експлуатація вразливостей, іспит EC-Council"
+  },
+  {
+    "id": "oscp",
+    "name": "OSCP",
+    "level": 4,
+    "requires": [
+      "ceh"
+    ],
+    "learn": "24-годинний практичний іспит: злам машин, підвищення привілеїв, Active Directory, звіт",
+    "years": 1
   },
   {
     "id": "soc",
@@ -836,12 +921,72 @@
   },
   {
     "id": "route",
-    "name": "Маршрутизація (рівень CCNA)",
+    "name": "Cisco CCNA",
+    "level": 3,
+    "requires": [
+      "net",
+      "ccst"
+    ],
+    "learn": "Курс і іспит CCNA: IP-адресація, VLAN, OSPF, Wi-Fi, основи безпеки й автоматизації"
+  },
+  {
+    "id": "ccnp",
+    "name": "Cisco CCNP Enterprise",
+    "level": 4,
+    "requires": [
+      "route"
+    ],
+    "learn": "BGP, складна маршрутизація, SD-WAN, QoS, автоматизація, іспити ENCOR і ENARSI",
+    "years": 1
+  },
+  {
+    "id": "ccnpSec",
+    "name": "Cisco CCNP Security і CyberOps",
+    "level": 4,
+    "requires": [
+      "route",
+      "secbase"
+    ],
+    "learn": "Firepower, VPN, ISE, захист мережі, аналіз інцидентів",
+    "years": 1
+  },
+  {
+    "id": "ccie",
+    "name": "Cisco CCIE",
+    "level": 5,
+    "requires": [
+      "ccnp"
+    ],
+    "learn": "8-годинний лабораторний іспит, проєктування й діагностика великих мереж",
+    "years": 1.5
+  },
+  {
+    "id": "mtcna",
+    "name": "MikroTik MTCNA",
     "level": 3,
     "requires": [
       "net"
     ],
-    "learn": "OSPF, BGP, комутація, курс CCNA"
+    "learn": "RouterOS, Winbox, firewall, NAT, DHCP, Wi-Fi, курс та іспит MTCNA"
+  },
+  {
+    "id": "mtcre",
+    "name": "MikroTik MTCRE і MTCTCE",
+    "level": 3,
+    "requires": [
+      "mtcna"
+    ],
+    "learn": "Маршрутизація й OSPF, VPN і тунелі, VLAN, QoS, контроль трафіку"
+  },
+  {
+    "id": "voip",
+    "name": "IP-телефонія: Asterisk, FreePBX, SIP",
+    "level": 3,
+    "requires": [
+      "net",
+      "linux"
+    ],
+    "learn": "АТС на Asterisk, діалплан, SIP-транки, кодеки, черги й запис дзвінків"
   },
   {
     "id": "bi",
@@ -2459,6 +2604,15 @@
     "learn": "IP-адреса, маска, PoE, роутер, прокидання портів"
   },
   {
+    "id": "ccst",
+    "name": "Cisco Networking Academy: IT Essentials і CCST",
+    "level": 2,
+    "requires": [
+      "inf11"
+    ],
+    "learn": "Будова ПК, основи мереж, Packet Tracer, вступні сертифікати Cisco"
+  },
+  {
     "id": "cctvSoft",
     "name": "Налаштування реєстраторів і ПЗ",
     "level": 3,
@@ -2662,7 +2816,8 @@
     "level": 3,
     "requires": [
       "qa",
-      "prog"
+      "prog",
+      "git"
     ],
     "learn": "Python або Java, pytest, Selenium або Playwright, CI"
   },
