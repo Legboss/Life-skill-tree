@@ -120,6 +120,7 @@ svg.zoomed .sl,.node.got .sl,.node.need .sl,.node.goal .sl,.node:hover .sl,.node
 
 <style>
 .panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px;padding:24px 0 48px}
+.planCol{position:sticky;top:12px;align-self:start;max-height:calc(100vh - 24px);overflow:auto;padding-right:6px;background:var(--bg);border-radius:12px}@media(max-width:720px){.planCol{position:static;max-height:none}}
 .panels h2{font-size:24px;margin-bottom:12px}
 .row{display:grid;grid-template-columns:minmax(0,1fr) 3.5em;gap:10px;align-items:center;padding:6px 0;cursor:pointer}
 .sortbar{display:flex;gap:8px;align-items:center;margin-bottom:8px}.sortbar label{color:var(--mute);font-size:14px}.more{margin-top:10px;width:100%}.row b{font-weight:500}.row small{display:block;font-weight:400;font-size:13px;color:var(--mute)}.pay{margin:-4px 0 12px;font-weight:500;color:var(--got)}.yrs{margin:-8px 0 12px;font-weight:500;color:var(--open)}
@@ -133,7 +134,7 @@ ol li small{display:block;color:var(--mute);font-size:14px}ol li b{font-weight:5
 </style>
 <div class="wrap panels">
   <div><h2 data-i="closest">Куда ты ближе всего</h2><p class="hint" data-i="closestHint">Процент показывает, какая часть пути пройдена, а срок учёбы примерный: техникум около 3 лет, университет 4, медуниверситет 6, плюс опыт для карьерных ступеней. Продвинутые навыки весят больше школьных: вуз и практика стоят дороже, чем 9 классов. Простые работы, вроде дворника, грузчика или охранника в магазине, открыты сразу после школы, научат на месте.</p><div class="sortbar"><label for="sortBy" data-i="sort">Сортировка:</label><select id="sortBy"><option value="near" data-i="sNear">Ближе к цели</option><option value="nearpay" data-i="sNearPay">Ближе к цели, затем по зарплате</option><option value="pay" data-i="sPay">По зарплате</option><option value="fast" data-i="sFast">Быстрее всего выучиться</option><option value="abc" data-i="sAbc">По алфавиту</option></select></div><div id="profs"></div><button id="more" class="more"></button></div>
-  <div><h2 id="planH" data-i="plan">План к цели</h2><p class="pay" id="planPay"></p><p class="yrs" id="planYrs"></p><div id="plan"></div></div>
+  <div class="planCol"><h2 id="planH" data-i="plan">План к цели</h2><p class="pay" id="planPay"></p><p class="yrs" id="planYrs"></p><div id="plan"></div></div>
 </div>
 
 <script src="data.js"></script>
