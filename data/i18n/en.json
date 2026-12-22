@@ -1916,6 +1916,30 @@
   "seaLaw": [
    "Maritime law",
    "International maritime law, transport legislation, cargo insurance, disputes"
+  ],
+  "webBasics": [
+   "Web basics: HTML, CSS, JavaScript",
+   "Layout, responsive design, the DOM, how browsers work, Git"
+  ],
+  "frontend": [
+   "Frontend frameworks",
+   "React, Vue or Angular, TypeScript, application state, working with APIs"
+  ],
+  "backend": [
+   "Backend development",
+   "Python, Java, C#, Go or Node.js, REST APIs, databases, security, tests"
+  ],
+  "gameProg": [
+   "Game programming",
+   "Unity (C#) or Unreal (C++), the game loop, physics, optimisation, shaders"
+  ],
+  "desktopDev": [
+   "Desktop development",
+   "C# and .NET (WPF, WinForms) or C++ and Qt, user interfaces, files and hardware"
+  ],
+  "dataEng": [
+   "Data engineering",
+   "ETL, Spark, Airflow, data warehouses, stream processing"
   ]
  },
  "professions": {
@@ -2206,7 +2230,7 @@
   "P_prof": "University professor",
   "P_asu": "Industrial automation engineer",
   "P_sys": "System administrator",
-  "P_dev": "Programmer",
+  "P_dev": "Backend developer",
   "P_eln": "Electronics engineer",
   "P_chem": "Process engineer",
   "P_cosmo": "Astronaut",
@@ -2247,6 +2271,12 @@
   "P_eto": "Electro-technical officer (ETO)",
   "P_shipAuto": "Marine automation engineer",
   "P_shipAgent": "Shipping manager (ship's agent)",
-  "P_seaLawyer": "Maritime lawyer"
+  "P_seaLawyer": "Maritime lawyer",
+  "P_frontend": "Frontend developer",
+  "P_fullstack": "Fullstack developer",
+  "P_webdev": "Website developer (layout, WordPress)",
+  "P_gamedev": "Game developer (Unity, Unreal)",
+  "P_desktop": "Desktop developer (C#, C++)",
+  "P_dataEng": "Data engineer"
  }
 }

@@ -2496,13 +2496,72 @@
   },
   {
     "id": "P_dev",
-    "name": "Програміст",
+    "name": "Backend-розробник",
     "requires": [
-      "prog",
-      "engB",
-      "hmath"
+      "backend",
+      "engB"
     ],
     "payFactor": 1.6
+  },
+  {
+    "id": "P_frontend",
+    "name": "Frontend-розробник",
+    "requires": [
+      "frontend",
+      "engB"
+    ],
+    "payFactor": 1.5,
+    "payLike": "P_dev"
+  },
+  {
+    "id": "P_fullstack",
+    "name": "Fullstack-розробник",
+    "requires": [
+      "frontend",
+      "backend",
+      "engB"
+    ],
+    "payFactor": 1.7,
+    "payLike": "P_dev"
+  },
+  {
+    "id": "P_webdev",
+    "name": "Веброзробник сайтів (верстка, WordPress)",
+    "requires": [
+      "webBasics"
+    ],
+    "payFactor": 1.0,
+    "payLike": "P_dev"
+  },
+  {
+    "id": "P_gamedev",
+    "name": "Розробник ігор (Unity, Unreal)",
+    "requires": [
+      "gameProg",
+      "engB"
+    ],
+    "payFactor": 1.4,
+    "payLike": "P_dev"
+  },
+  {
+    "id": "P_desktop",
+    "name": "Desktop-розробник (C#, C++)",
+    "requires": [
+      "desktopDev",
+      "engB"
+    ],
+    "payFactor": 1.45,
+    "payLike": "P_dev"
+  },
+  {
+    "id": "P_dataEng",
+    "name": "Інженер даних (Data Engineer)",
+    "requires": [
+      "dataEng",
+      "engB"
+    ],
+    "payFactor": 1.9,
+    "payLike": "P_dev"
   },
   {
     "id": "P_eln",

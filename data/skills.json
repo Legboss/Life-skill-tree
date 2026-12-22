@@ -232,6 +232,52 @@
     "learn": "Python або C#, алгоритми, Git, структури даних"
   },
   {
+    "id": "webBasics",
+    "name": "Основи вебу: HTML, CSS, JavaScript",
+    "level": 3,
+    "requires": [
+      "prog"
+    ],
+    "learn": "Верстка, адаптивність, DOM, як працює браузер, Git"
+  },
+  {
+    "id": "frontend",
+    "name": "Frontend-фреймворки",
+    "level": 3,
+    "requires": [
+      "webBasics"
+    ],
+    "learn": "React, Vue або Angular, TypeScript, стан застосунку, робота з API"
+  },
+  {
+    "id": "backend",
+    "name": "Backend-розробка",
+    "level": 3,
+    "requires": [
+      "sql",
+      "linux"
+    ],
+    "learn": "Python, Java, C#, Go або Node.js, REST API, бази даних, безпека, тести"
+  },
+  {
+    "id": "gameProg",
+    "name": "Програмування ігор",
+    "level": 3,
+    "requires": [
+      "prog"
+    ],
+    "learn": "Unity (C#) або Unreal (C++), ігровий цикл, фізика, оптимізація, шейдери"
+  },
+  {
+    "id": "desktopDev",
+    "name": "Desktop-розробка",
+    "level": 3,
+    "requires": [
+      "prog"
+    ],
+    "learn": "C# і .NET (WPF, WinForms) або C++ і Qt, інтерфейси, робота з файлами й залізом"
+  },
+  {
     "id": "hmath",
     "name": "Вища математика",
     "level": 4,
@@ -491,6 +537,16 @@
       "prog"
     ],
     "learn": "SELECT, JOIN, індекси, PostgreSQL"
+  },
+  {
+    "id": "dataEng",
+    "name": "Data Engineering",
+    "level": 4,
+    "requires": [
+      "sql",
+      "cloud"
+    ],
+    "learn": "ETL, Spark, Airflow, сховища даних, потокова обробка"
   },
   {
     "id": "infoSys",

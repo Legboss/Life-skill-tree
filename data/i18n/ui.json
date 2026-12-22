@@ -696,11 +696,11 @@
   "ko": "법 변호사 법원"
  },
  "kw_prog": {
-  "uk": "it айті програмування розробка",
-  "en": "it software programming developer",
-  "zh": "it 编程 软件 开发",
-  "ja": "it プログラミング ソフトウェア 開発",
-  "ko": "it 프로그래밍 소프트웨어 개발"
+  "uk": "it айті програмування розробка програміст розробник",
+  "en": "it software programming developer programmer coder",
+  "zh": "it 编程 软件 开发 程序员",
+  "ja": "it プログラミング ソフトウェア 開発 プログラマー エンジニア",
+  "ko": "it 프로그래밍 소프트웨어 개발 프로그래머 개발자"
  },
  "kw_net": {
   "uk": "it айті мережі",
