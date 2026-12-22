@@ -98,7 +98,7 @@
   },
   {
     "id": "P_design",
-    "name": "Дизайнер",
+    "name": "Графічний дизайнер",
     "requires": [
       "designPortf",
       "designTools",
@@ -792,7 +792,7 @@
   },
   {
     "id": "P_ux",
-    "name": "UX-дизайнер",
+    "name": "UI/UX-дизайнер",
     "requires": [
       "uxCase",
       "comm"
@@ -3205,5 +3205,58 @@
     ],
     "payFactor": 1.9,
     "payLike": "P_sec"
+  },
+  {
+    "id": "P_webDesigner",
+    "name": "Вебдизайнер",
+    "requires": [
+      "webDesign",
+      "comm"
+    ],
+    "payFactor": 1.15
+  },
+  {
+    "id": "P_aiDev",
+    "name": "Розробник AI-застосунків (LLM)",
+    "requires": [
+      "aiApps",
+      "engB"
+    ],
+    "payFactor": 1.8,
+    "payLike": "P_dev"
+  },
+  {
+    "id": "P_ppc",
+    "name": "Фахівець з платної реклами (PPC)",
+    "requires": [
+      "ppc"
+    ],
+    "payFactor": 1.15
+  },
+  {
+    "id": "P_digitalPM",
+    "name": "Менеджер цифрових проєктів",
+    "requires": [
+      "pmCert",
+      "digital"
+    ],
+    "payFactor": 1.4
+  },
+  {
+    "id": "P_kidsIT",
+    "name": "Викладач дитячих IT-гуртків",
+    "requires": [
+      "kidsTeach"
+    ],
+    "payFactor": 0.8
+  },
+  {
+    "id": "P_itMentor",
+    "name": "Викладач IT-курсів (ментор)",
+    "requires": [
+      "P_dev",
+      "pedag"
+    ],
+    "payFactor": 1.3
   }
 ]

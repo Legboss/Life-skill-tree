@@ -2139,6 +2139,22 @@
   "incResp": [
    "Incident response and forensics",
    "Response plans, containment, collecting evidence, malware analysis, Volatility, recovery"
+  ],
+  "webDesign": [
+   "Web design",
+   "Designing websites and landing pages in Figma, responsive layouts, web typography, Tilda or Webflow"
+  ],
+  "aiApps": [
+   "Building AI applications",
+   "OpenAI and Anthropic APIs, RAG and vector databases, tool-using agents, adding AI to products"
+  ],
+  "ppc": [
+   "Paid ads: Google Ads and Meta",
+   "Search and targeted ads, budgets, ad A/B tests, conversion analytics"
+  ],
+  "kidsTeach": [
+   "Teaching IT to children",
+   "Scratch, LEGO and Arduino robotics, making games, running a children's club"
   ]
  },
  "professions": {
@@ -2153,7 +2169,7 @@
   "P_electric": "Electrician",
   "P_automech": "Car mechanic",
   "P_cook": "Cook",
-  "P_design": "Designer",
+  "P_design": "Graphic designer",
   "P_photo": "Photographer",
   "P_video": "Video editor",
   "P_sales": "Sales manager",
@@ -2230,7 +2246,7 @@
   "P_emerg": "Emergency physician",
   "P_paramed": "Paramedic",
   "P_qa": "QA tester",
-  "P_ux": "UX designer",
+  "P_ux": "UI/UX designer",
   "P_dba": "Database administrator",
   "P_massage": "Massage therapist",
   "P_bar": "Bartender",
@@ -2505,6 +2521,12 @@
   "P_pentestPro": "Certified penetration tester (OSCP)",
   "P_itHead": "Head of IT",
   "P_helpdesk2": "Second-line support engineer",
-  "P_appsec": "Application security specialist (AppSec)"
+  "P_appsec": "Application security specialist (AppSec)",
+  "P_webDesigner": "Web designer",
+  "P_aiDev": "AI application developer (LLM)",
+  "P_ppc": "Paid advertising specialist (PPC)",
+  "P_digitalPM": "Digital project manager",
+  "P_kidsIT": "Children's IT club teacher",
+  "P_itMentor": "IT course instructor (mentor)"
  }
 }

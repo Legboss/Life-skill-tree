@@ -728,6 +728,17 @@
     "learn": "Вікова психологія, методика, плани уроків"
   },
   {
+    "id": "kidsTeach",
+    "name": "Методика дитячої IT-освіти",
+    "level": 3,
+    "requires": [
+      "prog",
+      "pedag"
+    ],
+    "learn": "Scratch, LEGO- і Arduino-робототехніка, створення ігор, ведення гуртка для дітей",
+    "years": 0.5
+  },
+  {
     "id": "pract",
     "name": "Педпрактика",
     "level": 3,
@@ -1320,6 +1331,16 @@
     "learn": "Figma, Photoshop, Illustrator, шрифти, логотипи"
   },
   {
+    "id": "webDesign",
+    "name": "Вебдизайн",
+    "level": 3,
+    "requires": [
+      "graphic"
+    ],
+    "learn": "Дизайн сайтів і лендінгів у Figma, адаптивні макети, типографіка для вебу, Tilda або Webflow",
+    "years": 0.5
+  },
+  {
     "id": "photo",
     "name": "Фотографія",
     "level": 3,
@@ -1385,6 +1406,16 @@
       "pc"
     ],
     "learn": "Таргет, SEO, контекстна реклама, аналітика"
+  },
+  {
+    "id": "ppc",
+    "name": "Платна реклама: Google Ads і Meta",
+    "level": 3,
+    "requires": [
+      "digital"
+    ],
+    "learn": "Пошукова й таргетована реклама, бюджети, A/B-тести оголошень, аналітика конверсій",
+    "years": 0.5
   },
   {
     "id": "lawbase",
@@ -2689,6 +2720,17 @@
       "prog"
     ],
     "learn": "Тестові набори, автооцінювання, API, агенти з інструментами"
+  },
+  {
+    "id": "aiApps",
+    "name": "Розробка AI-застосунків",
+    "level": 3,
+    "requires": [
+      "evals",
+      "backend"
+    ],
+    "learn": "API OpenAI й Anthropic, RAG і векторні бази, агенти з інструментами, інтеграція ШІ в продукти",
+    "years": 0.5
   },
   {
     "id": "massCourse",
