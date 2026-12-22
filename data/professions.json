@@ -2646,5 +2646,103 @@
       "agroMechSk"
     ],
     "payFactor": 0.95
+  },
+  {
+    "id": "P_compEng",
+    "name": "Інженер комп'ютерних систем",
+    "requires": [
+      "compArch"
+    ],
+    "payFactor": 1.3
+  },
+  {
+    "id": "P_sysAnalyst",
+    "name": "Системний аналітик",
+    "requires": [
+      "infoSys",
+      "ba"
+    ],
+    "payFactor": 1.45
+  },
+  {
+    "id": "P_isDev",
+    "name": "Розробник інформаційних систем",
+    "requires": [
+      "infoSys"
+    ],
+    "payFactor": 1.4
+  },
+  {
+    "id": "P_radiotech",
+    "name": "Радіотехнік",
+    "requires": [
+      "radioTech"
+    ],
+    "payFactor": 0.95
+  },
+  {
+    "id": "P_telecom",
+    "name": "Інженер телекомунікацій",
+    "requires": [
+      "telecom"
+    ],
+    "payFactor": 1.25
+  },
+  {
+    "id": "P_metrolog",
+    "name": "Інженер-метролог",
+    "requires": [
+      "metrology"
+    ],
+    "payFactor": 1.1
+  },
+  {
+    "id": "P_transportEng",
+    "name": "Фахівець з транспортних систем",
+    "requires": [
+      "transportSys"
+    ],
+    "payFactor": 1.15
+  },
+  {
+    "id": "P_finAnalyst",
+    "name": "Фінансовий аналітик",
+    "requires": [
+      "finAnalysis",
+      "engB"
+    ],
+    "payFactor": 1.5
+  },
+  {
+    "id": "P_manager",
+    "name": "Менеджер (керівник підрозділу)",
+    "requires": [
+      "mgmtFac"
+    ],
+    "payFactor": 1.4
+  },
+  {
+    "id": "P_adSpec",
+    "name": "Фахівець з реклами",
+    "requires": [
+      "adv"
+    ],
+    "payFactor": 1.05
+  },
+  {
+    "id": "P_editor",
+    "name": "Редактор",
+    "requires": [
+      "P_journ"
+    ],
+    "payFactor": 1.1
+  },
+  {
+    "id": "P_sociologist",
+    "name": "Соціолог",
+    "requires": [
+      "socio"
+    ],
+    "payFactor": 1.05
   }
 ]

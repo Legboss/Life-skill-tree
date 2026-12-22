@@ -1848,6 +1848,46 @@
   "agroMechSk": [
    "Farm machinery repair",
    "Hydraulics, engines, diagnostics, repairing assemblies, servicing tractors and combines"
+  ],
+  "compArch": [
+   "Computer engineering",
+   "Computer architecture, microprocessors, operating systems, hardware, designing computer systems"
+  ],
+  "infoSys": [
+   "Information systems and technology",
+   "Designing and rolling out information systems, ERP and CRM, integrations, requirements"
+  ],
+  "radioTech": [
+   "Radio engineering and comms equipment",
+   "Radios, antennas, signals, test equipment, repairing equipment"
+  ],
+  "telecom": [
+   "Telecommunications",
+   "Communication networks, fibre optics, mobile networks, data transmission, design"
+  ],
+  "metrology": [
+   "Metrology and measurement technology",
+   "Measuring instruments, calibration, errors, standards, signal processing"
+  ],
+  "transportSys": [
+   "Transport technology",
+   "Transport systems, organising freight and passengers, traffic safety, flow modelling"
+  ],
+  "finAnalysis": [
+   "Financial analysis",
+   "Financial statements, Excel models, investment appraisal, budgeting"
+  ],
+  "mgmtFac": [
+   "Management (university)",
+   "Running a business, marketing, finance, managing people and processes"
+  ],
+  "adv": [
+   "Advertising and creative",
+   "Ad campaigns, media planning, creative concepts, working from a brief"
+  ],
+  "socio": [
+   "Sociology",
+   "Research methods, surveys, focus groups, SPSS, public opinion analysis"
   ]
  },
  "professions": {
@@ -2155,6 +2195,18 @@
   "P_buyer": "Procurement specialist",
   "P_illustr": "Illustrator",
   "P_tourAgent": "Travel agent",
-  "P_agroMech": "Farm machinery mechanic"
+  "P_agroMech": "Farm machinery mechanic",
+  "P_compEng": "Computer systems engineer",
+  "P_sysAnalyst": "Systems analyst",
+  "P_isDev": "Information systems developer",
+  "P_radiotech": "Radio technician",
+  "P_telecom": "Telecommunications engineer",
+  "P_metrolog": "Metrology engineer",
+  "P_transportEng": "Transport systems specialist",
+  "P_finAnalyst": "Financial analyst",
+  "P_manager": "Manager (head of department)",
+  "P_adSpec": "Advertising specialist",
+  "P_editor": "Editor",
+  "P_sociologist": "Sociologist"
  }
 }
