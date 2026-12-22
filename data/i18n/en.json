@@ -114,8 +114,8 @@
  },
  "skills": {
   "math9": [
-   "Mathematics (grade 9)",
-   "Fractions, equations, functions, geometry, Pythagorean theorem"
+   "Algebra (grade 9)",
+   "Equations and inequalities, functions, progressions, fractions"
   ],
   "phys9": [
    "Physics (grade 9)",
@@ -126,20 +126,20 @@
    "Periodic table, reactions, acids and bases"
   ],
   "eng": [
-   "English A2",
+   "English (grade 9), A2",
    "Basic grammar, 1000 words, simple conversations"
   ],
   "fit": [
-   "Sport and health",
-   "Regular exercise, sleep, nutrition, endurance"
+   "Physical education (grade 9)",
+   "Regular exercise, endurance, strength, team sports"
   ],
   "math11": [
-   "Algebra and calculus",
-   "Trigonometry, logarithms, derivatives, integrals"
+   "Mathematics (grade 11): algebra, calculus basics, geometry",
+   "Trigonometry, logarithms, derivatives, integrals, solid geometry"
   ],
   "phys11": [
-   "Physics (grade 11)",
-   "Electromagnetism, optics, oscillations, atomic physics"
+   "Physics and astronomy (grade 11)",
+   "Electromagnetism, optics, atomic physics, the structure of the universe"
   ],
   "chem11": [
    "Chemistry (grade 11)",
@@ -154,7 +154,7 @@
    "DC and AC circuits, power, schematics"
   ],
   "engB": [
-   "English B1+",
+   "English (grade 11), B1+",
    "Reading documentation freely, correspondence, interviews"
   ],
   "elmach": [
@@ -210,8 +210,8 @@
    "Flight school, flight hours, navigation, radio"
   ],
   "pc": [
-   "Basic computer skills",
-   "Office, email, files, online safety"
+   "Computer science (grade 9)",
+   "Office, email, files, basic algorithms, online safety"
   ],
   "comm": [
    "Communication and teamwork",
@@ -310,11 +310,11 @@
    "Cells, the human body, plants, animals"
   ],
   "art": [
-   "Drawing and composition",
-   "Pencil, perspective, colour, composition"
+   "Art (grade 9)",
+   "Drawing, composition, colour, forms of art"
   ],
   "bio11": [
-   "Biology (grade 11)",
+   "Biology and ecology (grade 11)",
    "Genetics, evolution, ecology, biochemistry"
   ],
   "anat": [
@@ -462,12 +462,12 @@
    "Sowing, animal care, machinery, the seasonal cycle"
   ],
   "lit": [
-   "Literature and native language",
-   "Literacy, style, reading classics, essays"
+   "Ukrainian language (grade 9)",
+   "Spelling, punctuation, complex sentences, formal writing"
   ],
   "hist": [
-   "History and society",
-   "National and world history, society, politics"
+   "History of Ukraine (grade 9)",
+   "Ukraine from ancient times to the 19th century, sources, chronology"
   ],
   "swim": [
    "Swimming and water survival",
@@ -1728,6 +1728,78 @@
   "animPortf": [
    "Showreel and portfolio",
    "Short clips, studio practice"
+  ],
+  "ukrlit9": [
+   "Ukrainian literature (grade 9)",
+   "Classic works, text analysis, essays"
+  ],
+  "worldlit9": [
+   "World literature (grade 9)",
+   "World classics, genres, comparing works"
+  ],
+  "whist9": [
+   "World history (grade 9)",
+   "Early modern era, revolutions, the rise of nation states"
+  ],
+  "law9": [
+   "Basics of law (grade 9)",
+   "Citizens' rights and duties, the Constitution, types of liability"
+  ],
+  "geom9": [
+   "Geometry (grade 9)",
+   "Triangles, Pythagorean theorem, areas, vectors, coordinates"
+  ],
+  "geog9": [
+   "Geography (grade 9)",
+   "Maps, climate, population, the economy of Ukraine and the world"
+  ],
+  "trud9": [
+   "Technology and crafts (grade 9)",
+   "Hand tools, woodwork and metalwork, sewing, projects"
+  ],
+  "health9": [
+   "Health education (grade 9)",
+   "Healthy lifestyle, safety, basic first aid"
+  ],
+  "ukr11": [
+   "Ukrainian language (grade 11)",
+   "Style, difficult spelling cases, national exam preparation"
+  ],
+  "ukrlit11": [
+   "Ukrainian literature (grade 11)",
+   "20th and 21st century literature, analysis, exam preparation"
+  ],
+  "worldlit11": [
+   "World literature (grade 11)",
+   "20th century world literature, modernism, contemporary prose"
+  ],
+  "histua11": [
+   "History of Ukraine (grade 11)",
+   "20th and 21st centuries, independence, exam preparation"
+  ],
+  "whist11": [
+   "World history (grade 11)",
+   "World wars, the Cold War, the modern world"
+  ],
+  "fit11": [
+   "Physical education (grade 11)",
+   "Fitness standards, endurance, strength, team sports"
+  ],
+  "defense11": [
+   "Defence of Ukraine (grade 11)",
+   "Drill and weapons training, tactical medicine, civil protection"
+  ],
+  "art11": [
+   "Art (grade 11)",
+   "Art history, styles, your own creative projects"
+  ],
+  "tech11": [
+   "Technology (grade 11)",
+   "Product design, materials, drawings, making things"
+  ],
+  "inf11": [
+   "Computer science (grade 11)",
+   "Algorithms, programming basics, databases, networks"
   ]
  },
  "professions": {
