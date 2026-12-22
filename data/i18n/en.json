@@ -2167,6 +2167,30 @@
   "cissp": [
    "CISSP and CISM",
    "Company-level security management: strategy, risk, budget, security programme, team"
+  ],
+  "cabling": [
+   "Structured cabling",
+   "Installing structured cabling, patch panels and racks, line testing, fibre optics and splicing"
+  ],
+  "cleanCode": [
+   "Clean code, patterns and code review",
+   "SOLID, design patterns, refactoring, reviewing others' code, unit tests"
+  ],
+  "perf": [
+   "Performance and reliability",
+   "Profiling, caching, load testing, queues, fault tolerance"
+  ],
+  "sysDesign": [
+   "Software architecture and system design",
+   "Microservices and monoliths, API design, scaling, choosing technologies, architecture docs"
+  ],
+  "lowvDesign": [
+   "Designing security systems",
+   "Building codes and standards, AutoCAD schematics, specifications, cost estimates, project approvals"
+  ],
+  "nurseMgmt": [
+   "Nursing management",
+   "Running a ward, rotas, medicine records, quality standards, training staff"
   ]
  },
  "professions": {
@@ -2541,6 +2565,18 @@
   "P_kidsIT": "Children's IT club teacher",
   "P_itMentor": "IT course instructor (mentor)",
   "P_socJr": "Junior SOC analyst (L1)",
-  "P_secConsult": "Security consultant"
+  "P_secConsult": "Security consultant",
+  "P_netTech": "Network technician (cabling)",
+  "P_juniorDev": "Junior developer",
+  "P_middleDev": "Middle developer",
+  "P_seniorDev": "Senior developer",
+  "P_swArch": "Software architect",
+  "P_lowvInst": "Low-voltage systems installer",
+  "P_lowvDesigner": "Security systems designer",
+  "P_lowvChief": "Chief engineer (security systems)",
+  "P_nurseAsst": "Nursing assistant",
+  "P_seniorNurse": "Senior ward nurse",
+  "P_headNurse": "Director of nursing",
+  "P_cfo": "Chief financial officer (CFO)"
  }
 }
