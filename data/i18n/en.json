@@ -889,8 +889,8 @@
    "Copyright, defamation, protecting sources"
   ],
   "netBasic": [
-   "Networking for cameras",
-   "IP address, subnet mask, PoE, router, port forwarding"
+   "Networking basics",
+   "IP addresses and masks, DHCP, DNS, Wi-Fi, PoE, routers, port forwarding, crimping cable"
   ],
   "cctvSoft": [
    "Recorder and software setup",
@@ -1822,7 +1822,7 @@
   ],
   "helpdesk": [
    "User technical support",
-   "Installing software, user accounts, ticket systems, PC troubleshooting, talking to users"
+   "Ticket systems, remote help (AnyDesk, RDP), accounts and passwords, user guides, dealing with people"
   ],
   "soc": [
    "Threat monitoring (SOC)",
@@ -2099,6 +2099,46 @@
   "itil": [
    "ITIL and IT service management",
    "ITIL 4 processes, SLAs, incidents and changes, IT budget, support team"
+  ],
+  "pcHw": [
+   "PC hardware and peripherals",
+   "Building PCs, replacing parts, diagnostics, printers and MFPs, UPS units, laptops"
+  ],
+  "winDesk": [
+   "Windows and Office for support",
+   "Installing and configuring Windows 10/11, drivers, updates, Microsoft 365, Outlook, OneDrive, antivirus"
+  ],
+  "itilBasic": [
+   "ITIL Foundation and working to SLAs",
+   "Incidents and requests, priorities, SLAs, knowledge base, escalating to second line"
+  ],
+  "crypto": [
+   "Cryptography and PKI",
+   "Encryption, hashes, digital signatures, TLS certificates, PKI, qualified e-signatures, VPNs"
+  ],
+  "netSecSk": [
+   "Network security",
+   "Firewalls, IDS/IPS, segmentation and VLANs, VPNs, Wi-Fi security, NAC"
+  ],
+  "winSec": [
+   "Windows and Active Directory security",
+   "Security group policies, privileged accounts, attacks on AD, EDR, Windows event logs"
+  ],
+  "vulnMgmt": [
+   "Vulnerability management",
+   "Nessus and OpenVAS scanners, CVE and CVSS, updates and patch management, reports"
+  ],
+  "appSec": [
+   "Web application security (OWASP)",
+   "OWASP Top 10, SQL injection, XSS, authentication, secure development, Burp"
+  ],
+  "secGov": [
+   "Security standards and law",
+   "ISO 27001, NIST, GDPR, cyber-protection and personal data laws, security policies, audits"
+  ],
+  "incResp": [
+   "Incident response and forensics",
+   "Response plans, containment, collecting evidence, malware analysis, Volatility, recovery"
   ]
  },
  "professions": {
@@ -2463,6 +2503,8 @@
   "P_voip": "VoIP engineer (Asterisk)",
   "P_backupAdm": "Storage and backup administrator",
   "P_pentestPro": "Certified penetration tester (OSCP)",
-  "P_itHead": "Head of IT"
+  "P_itHead": "Head of IT",
+  "P_helpdesk2": "Second-line support engineer",
+  "P_appsec": "Application security specialist (AppSec)"
  }
 }

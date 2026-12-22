@@ -577,7 +577,36 @@
       "inf11",
       "comm"
     ],
-    "learn": "Встановлення ПЗ, облікові записи, тікет-системи, діагностика ПК, спілкування з користувачами"
+    "learn": "Тікет-системи, віддалена допомога (AnyDesk, RDP), облікові записи й паролі, інструкції для користувачів, спілкування з людьми"
+  },
+  {
+    "id": "pcHw",
+    "name": "Обладнання ПК і периферія",
+    "level": 2,
+    "requires": [
+      "pc",
+      "trud9"
+    ],
+    "learn": "Збирання ПК, заміна комплектуючих, діагностика, принтери й МФУ, ДБЖ, ноутбуки"
+  },
+  {
+    "id": "winDesk",
+    "name": "Windows і Office для підтримки",
+    "level": 2,
+    "requires": [
+      "pc"
+    ],
+    "learn": "Встановлення й налаштування Windows 10/11, драйвери, оновлення, Microsoft 365, Outlook, OneDrive, антивірус"
+  },
+  {
+    "id": "itilBasic",
+    "name": "ITIL Foundation і робота за SLA",
+    "level": 2,
+    "requires": [
+      "helpdesk"
+    ],
+    "learn": "Інциденти й запити, пріоритети, SLA, база знань, ескалація на другу лінію",
+    "years": 0.25
   },
   {
     "id": "comm",
@@ -826,6 +855,80 @@
       "linux"
     ],
     "learn": "Загрози, шифрування, файрволи, журнали, ISO 27001"
+  },
+  {
+    "id": "crypto",
+    "name": "Криптографія й PKI",
+    "level": 3,
+    "requires": [
+      "secbase"
+    ],
+    "learn": "Шифрування, хеші, цифровий підпис, TLS-сертифікати, PKI, КЕП, VPN",
+    "years": 0.5
+  },
+  {
+    "id": "netSecSk",
+    "name": "Захист мереж",
+    "level": 3,
+    "requires": [
+      "secbase"
+    ],
+    "learn": "Файрволи, IDS/IPS, сегментація й VLAN, VPN, Wi-Fi-безпека, NAC",
+    "years": 0.5
+  },
+  {
+    "id": "winSec",
+    "name": "Безпека Windows і Active Directory",
+    "level": 3,
+    "requires": [
+      "secbase",
+      "winServer"
+    ],
+    "learn": "Групові політики безпеки, привілейовані облікові записи, атаки на AD, EDR, журнали Windows",
+    "years": 0.5
+  },
+  {
+    "id": "vulnMgmt",
+    "name": "Керування вразливостями",
+    "level": 3,
+    "requires": [
+      "secbase"
+    ],
+    "learn": "Сканери Nessus і OpenVAS, CVE і CVSS, оновлення й патч-менеджмент, звіти",
+    "years": 0.5
+  },
+  {
+    "id": "appSec",
+    "name": "Безпека веб-застосунків (OWASP)",
+    "level": 3,
+    "requires": [
+      "secbase",
+      "webBasics"
+    ],
+    "learn": "OWASP Top 10, SQL-ін'єкції, XSS, автентифікація, безпечна розробка, Burp",
+    "years": 0.5
+  },
+  {
+    "id": "secGov",
+    "name": "Стандарти й право ІБ",
+    "level": 3,
+    "requires": [
+      "secbase",
+      "lawbase"
+    ],
+    "learn": "ISO 27001, NIST, GDPR, закони про кіберзахист і захист персональних даних, політики безпеки, аудит",
+    "years": 0.5
+  },
+  {
+    "id": "incResp",
+    "name": "Реагування на інциденти й форензика",
+    "level": 3,
+    "requires": [
+      "secbase",
+      "scripting"
+    ],
+    "learn": "План реагування, ізоляція, збір доказів, аналіз шкідливого ПЗ, Volatility, відновлення",
+    "years": 0.5
   },
   {
     "id": "secPlus",
@@ -2626,12 +2729,12 @@
   },
   {
     "id": "netBasic",
-    "name": "Мережі для камер",
+    "name": "Основи мереж",
     "level": 2,
     "requires": [
       "pc"
     ],
-    "learn": "IP-адреса, маска, PoE, роутер, прокидання портів"
+    "learn": "IP-адреса й маска, DHCP, DNS, Wi-Fi, PoE, роутер, прокидання портів, обтискання кабелю"
   },
   {
     "id": "ccst",

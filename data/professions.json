@@ -2339,7 +2339,13 @@
     "id": "P_sec",
     "name": "Фахівець з кібербезпеки",
     "requires": [
-      "secbase",
+      "secPlus",
+      "crypto",
+      "netSecSk",
+      "winSec",
+      "vulnMgmt",
+      "secGov",
+      "incResp",
       "engB"
     ],
     "payFactor": 1.6
@@ -2729,7 +2735,10 @@
     "id": "P_helpdesk",
     "name": "Фахівець технічної підтримки",
     "requires": [
-      "helpdesk"
+      "itilBasic",
+      "winDesk",
+      "pcHw",
+      "netBasic"
     ],
     "payFactor": 0.8
   },
@@ -2739,6 +2748,7 @@
     "requires": [
       "soc",
       "secPlus",
+      "incResp",
       "engB"
     ],
     "payFactor": 1.35
@@ -3174,5 +3184,26 @@
     ],
     "payFactor": 2.0,
     "payLike": "P_sys"
+  },
+  {
+    "id": "P_helpdesk2",
+    "name": "Інженер підтримки 2-ї лінії",
+    "requires": [
+      "P_helpdesk",
+      "winServer",
+      "scripting"
+    ],
+    "payFactor": 1.05,
+    "payLike": "P_sys"
+  },
+  {
+    "id": "P_appsec",
+    "name": "Фахівець з безпеки застосунків (AppSec)",
+    "requires": [
+      "P_sec",
+      "appSec"
+    ],
+    "payFactor": 1.9,
+    "payLike": "P_sec"
   }
 ]
