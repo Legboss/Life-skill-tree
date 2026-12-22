@@ -35,7 +35,8 @@ header.top{display:flex;align-items:center;justify-content:space-between;gap:12p
 </style>
 <header class="wrap top">
   <h1 data-i="title">Древо навыков жизни</h1>
-  <label class="langsel"><span data-i="lang">Язык</span> <select id="langSel"></select></label>
+  <div class="hright"><span class="views" role="group" aria-label="Вид" data-ia="aria-label:view"><button id="tTree" aria-pressed="true" data-i="tree">Древо</button><button id="tSphere" aria-pressed="false" data-i="sphere">Сфера</button></span>
+<label class="langsel"><span data-i="lang">Язык</span> <select id="langSel"></select></label></div>
 </header>
 <p class="wrap intro" data-i="intro">Карьерный навигатор в виде дерева талантов из игр.</p>
 <style>
@@ -72,7 +73,7 @@ svg.zoomed .sl,.node.got .sl,.node.need .sl,.node.goal .sl,.node:hover .sl,.node
 
 </style>
 <style>
-.tabs{padding-bottom:6px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}.spin{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mute)}.spin[hidden]{display:none}.spin input{width:160px;accent-color:var(--got);min-height:44px}.spin output{min-width:3em;color:var(--ink)}.views{display:flex;gap:6px;margin-right:4px}.bar>button,.bar .pbtn,.views button,#skillsBtn{padding:0 11px}.bar{gap:8px!important}.views button[aria-pressed=true]{background:var(--got);border-color:var(--got);color:#04140d;font-weight:700}
+.tabs{padding-bottom:6px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}.spin{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mute)}.spin[hidden]{display:none}.spin input{width:160px;accent-color:var(--got);min-height:44px}.spin output{min-width:3em;color:var(--ink)}.views{display:flex;gap:6px}.hright{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.bar>button,.bar .pbtn,.views button,#skillsBtn{padding:0 11px}.bar{gap:8px!important}.views button[aria-pressed=true]{background:var(--got);border-color:var(--got);color:#04140d;font-weight:700}
 
 #sphereBox{position:relative;background:radial-gradient(circle at 50% 45%,var(--glow),var(--bg) 70%);border-block:1px solid var(--line);touch-action:none}
 #sphere{display:block;width:100%;height:min(78vh,720px);cursor:grab}
@@ -85,7 +86,6 @@ svg.zoomed .sl,.node.got .sl,.node.need .sl,.node.goal .sl,.node:hover .sl,.node
 <div class="controls">
 <div class="wrap">
   <div class="bar">
-    <span class="views" role="group" aria-label="Вид" data-ia="aria-label:view"><button id="tTree" aria-pressed="true" data-i="tree">Древо</button><button id="tSphere" aria-pressed="false" data-i="sphere">Сфера</button></span>
     <div class="dd" id="dd"><button id="skillsBtn" aria-expanded="false" aria-controls="skillsPanel"><span data-i="mySkills">Мои навыки</span> <span id="skillsCount"></span> ▾</button>
      <div id="skillsPanel" class="panel" hidden>
       <input id="skillsQ" type="search" placeholder="Найти навык" aria-label="Найти навык" data-ia="placeholder:findSkill,aria-label:findSkill">
