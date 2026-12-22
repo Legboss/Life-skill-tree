@@ -2235,6 +2235,74 @@
   "sgtCourse": [
    "Sergeant school",
    "Leading a squad, training soldiers, small-unit tactics"
+  ],
+  "secMgmt": [
+   "Organising site security",
+   "Posts and patrol routes, shift rotas, briefings, working with the police, reporting"
+  ],
+  "secBiz": [
+   "Running a security company",
+   "Licensing, client contracts, pricing, liability insurance"
+  ],
+  "substation": [
+   "Substation operation",
+   "Transformers, switchgear, relay protection, switching operations, work permits"
+  ],
+  "energyMgmt": [
+   "Industrial energy management",
+   "Energy balance, metering and saving energy, maintenance plans, chief power engineer's office"
+  ],
+  "railInstr": [
+   "Training train drivers",
+   "Training and checking crews, reviewing incidents, simulators"
+  ],
+  "depotMgmt": [
+   "Running a locomotive depot",
+   "Rolling stock repair and schedules, staff, traffic safety, depot budget"
+  ],
+  "fireCmd": [
+   "Fire service command training",
+   "Leading a crew and a watch at fires, firefighting tactics, inter-agency work"
+  ],
+  "fireUni": [
+   "Civil protection university",
+   "Fire safety, civil protection, commanding fire service units, inspection"
+  ],
+  "lawBizDev": [
+   "Building a legal practice",
+   "Winning clients, pricing services, managing a legal team, partnership"
+  ],
+  "drSci": [
+   "Doctor of Science dissertation",
+   "Your own research school, a monograph, defending the habilitation, supervising PhD students"
+  ],
+  "ccMgmt": [
+   "Contact centre management",
+   "KPIs and SLAs, shift planning, scripts, call quality control, CRM and telephony"
+  ],
+  "salonBiz": [
+   "Running a beauty salon",
+   "Premises and equipment, pricing, marketing, bookkeeping, hiring stylists"
+  ],
+  "prodMgmt": [
+   "Production management and Lean",
+   "Production planning, Lean and 5S, quality, unit costs, workshop safety"
+  ],
+  "hrbpSk": [
+   "HR strategy and organisational development",
+   "Org design, performance and development, reward systems, partnering with managers"
+  ],
+  "qaMgmt": [
+   "Software quality management",
+   "Test strategy, quality metrics, release processes, ISTQB Advanced"
+  ],
+  "programMgmt": [
+   "Programme and portfolio management",
+   "Running several projects at once, portfolio priorities, risks, reporting to management"
+  ],
+  "prodAnalytics": [
+   "A/B testing and product analytics",
+   "Experiments, cohorts and funnels, product metrics, analytical reports for the business"
   ]
  },
  "professions": {
@@ -2491,7 +2559,7 @@
   "P_physio": "Physiotherapist",
   "P_diet": "Dietitian",
   "P_clinPsy": "Clinical psychologist",
-  "P_provizor": "Pharmacist (pharmacy manager)",
+  "P_provizor": "Pharmacist (provisor)",
   "P_rifleman": "Rifleman",
   "P_tanker": "Tank crewman",
   "P_artillery": "Artilleryman",
@@ -2656,6 +2724,55 @@
   "P_hotelMgr": "Hotel manager",
   "P_hotelGM": "Hotel general manager",
   "P_milSgt": "Sergeant (squad leader)",
-  "P_coyCmd": "Company commander"
+  "P_coyCmd": "Company commander",
+  "P_guardSenior": "Security shift supervisor",
+  "P_guardChief": "Head of site security",
+  "P_secFirmDir": "Security company director",
+  "P_operatorSenior": "Senior alarm monitoring operator",
+  "P_substationHead": "Substation manager",
+  "P_chiefPower": "Chief power engineer",
+  "P_trainAsst": "Assistant train driver",
+  "P_trainInstr": "Train driver instructor",
+  "P_depotHead": "Depot manager",
+  "P_fireSquad": "Fire crew commander",
+  "P_fireWatch": "Watch commander",
+  "P_fireStation": "Fire station chief",
+  "P_seniorLaw": "Senior associate (law)",
+  "P_lawPartner": "Law firm partner",
+  "P_phdStudent": "PhD student",
+  "P_docent": "Associate professor",
+  "P_deptHead": "Head of department (university)",
+  "P_customsSenior": "Senior customs inspector",
+  "P_customsPost": "Customs post chief",
+  "P_customsHead": "Head of a customs office",
+  "P_pharmHead": "Pharmacy manager",
+  "P_pharmChain": "Pharmacy chain director",
+  "P_callcSenior": "Senior call centre agent",
+  "P_supervisor": "Call centre supervisor",
+  "P_ccHead": "Contact centre manager",
+  "P_topHair": "Top stylist",
+  "P_salonAdmin": "Beauty salon manager",
+  "P_salonOwner": "Beauty salon owner",
+  "P_worker": "Factory worker",
+  "P_shiftMaster": "Shift foreman",
+  "P_shopHead": "Production department head",
+  "P_plantDir": "Plant director",
+  "P_recruiter": "Recruiter",
+  "P_hrbp": "HR business partner",
+  "P_hrDir": "HR director",
+  "P_juniorQA": "Junior QA engineer",
+  "P_qaLead": "QA lead",
+  "P_qaHead": "Head of QA",
+  "P_seniorPM": "Senior programme manager",
+  "P_pmoHead": "Head of PMO",
+  "P_seniorDA": "Senior data analyst",
+  "P_headData": "Head of data",
+  "P_chiefAgro": "Chief agronomist",
+  "P_agroDir": "Farm enterprise director",
+  "P_broker": "Real estate broker",
+  "P_agencyDir": "Real estate agency director",
+  "P_seniorCoach": "Senior fitness coach",
+  "P_clubMgr": "Fitness club manager",
+  "P_cpo": "Chief product officer (CPO)"
  }
 }
