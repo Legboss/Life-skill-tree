@@ -299,8 +299,7 @@
     "id": "P_captain",
     "name": "Капітан судна",
     "requires": [
-      "P_sailor",
-      "seaExp",
+      "P_mate",
       "manage"
     ],
     "payFactor": 3
@@ -2744,5 +2743,103 @@
       "socio"
     ],
     "payFactor": 1.05
+  },
+  {
+    "id": "P_cncTech",
+    "name": "Технік-налагоджувальник ЧПК і роботів",
+    "requires": [
+      "cncService"
+    ],
+    "payFactor": 1.05
+  },
+  {
+    "id": "P_mechTech",
+    "name": "Технік-технолог машинобудування",
+    "requires": [
+      "machDesign"
+    ],
+    "payFactor": 1.05
+  },
+  {
+    "id": "P_accAsst",
+    "name": "Помічник бухгалтера",
+    "requires": [
+      "acc"
+    ],
+    "payFactor": 0.75
+  },
+  {
+    "id": "P_autoElec",
+    "name": "Автоелектрик",
+    "requires": [
+      "autoElec",
+      "autoTools"
+    ],
+    "payFactor": 0.95
+  },
+  {
+    "id": "P_autoTech",
+    "name": "Технік з автоматики",
+    "requires": [
+      "plc",
+      "safe"
+    ],
+    "payFactor": 1.0
+  },
+  {
+    "id": "P_fleetMgr",
+    "name": "Технік з перевезень (начальник автоколони)",
+    "requires": [
+      "fleet"
+    ],
+    "payFactor": 1.0
+  },
+  {
+    "id": "P_roadMaster",
+    "name": "Майстер дорожніх робіт",
+    "requires": [
+      "roadBuild"
+    ],
+    "payFactor": 1.05
+  },
+  {
+    "id": "P_mate",
+    "name": "Штурман (помічник капітана)",
+    "requires": [
+      "seaExp"
+    ],
+    "payFactor": 1.3
+  },
+  {
+    "id": "P_eto",
+    "name": "Судновий електромеханік (ETO)",
+    "requires": [
+      "shipElec"
+    ],
+    "payFactor": 1.5
+  },
+  {
+    "id": "P_shipAuto",
+    "name": "Інженер суднової автоматики",
+    "requires": [
+      "P_eto"
+    ],
+    "payFactor": 1.6
+  },
+  {
+    "id": "P_shipAgent",
+    "name": "Менеджер морського транспорту (агент судна)",
+    "requires": [
+      "seaLogist"
+    ],
+    "payFactor": 1.15
+  },
+  {
+    "id": "P_seaLawyer",
+    "name": "Юрист з морського права",
+    "requires": [
+      "seaLaw"
+    ],
+    "payFactor": 1.45
   }
 ]

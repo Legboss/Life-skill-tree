@@ -1888,6 +1888,34 @@
   "socio": [
    "Sociology",
    "Research methods, surveys, focus groups, SPSS, public opinion analysis"
+  ],
+  "cncService": [
+   "Setting up CNC machines and robots",
+   "Setting up and servicing CNC machines and industrial robots, mechanics, electronics"
+  ],
+  "machDesign": [
+   "Mechanical engineering technology",
+   "Designing machines and assemblies, CAD/CAM, manufacturing processes, tolerances"
+  ],
+  "fleet": [
+   "Road haulage and fleet management",
+   "Organising transport, fleet records, transport economics, trip sheets"
+  ],
+  "roadBuild": [
+   "Road construction and repair",
+   "Road materials, asphalt, surveying, road machinery, site supervision"
+  ],
+  "shipElec": [
+   "Ship electrical equipment and automation",
+   "Ship power networks, generators, power plant automation, sensors"
+  ],
+  "seaLogist": [
+   "Maritime transport management",
+   "Sea freight, chartering, port operations, shipping economics"
+  ],
+  "seaLaw": [
+   "Maritime law",
+   "International maritime law, transport legislation, cargo insurance, disputes"
   ]
  },
  "professions": {
@@ -2207,6 +2235,18 @@
   "P_manager": "Manager (head of department)",
   "P_adSpec": "Advertising specialist",
   "P_editor": "Editor",
-  "P_sociologist": "Sociologist"
+  "P_sociologist": "Sociologist",
+  "P_cncTech": "CNC and robotics setup technician",
+  "P_mechTech": "Mechanical engineering technician",
+  "P_accAsst": "Accounting assistant",
+  "P_autoElec": "Auto electrician",
+  "P_autoTech": "Automation technician",
+  "P_fleetMgr": "Fleet and transport supervisor",
+  "P_roadMaster": "Road works foreman",
+  "P_mate": "Navigating officer (mate)",
+  "P_eto": "Electro-technical officer (ETO)",
+  "P_shipAuto": "Marine automation engineer",
+  "P_shipAgent": "Shipping manager (ship's agent)",
+  "P_seaLawyer": "Maritime lawyer"
  }
 }
