@@ -278,6 +278,98 @@
     "learn": "C# і .NET (WPF, WinForms) або C++ і Qt, інтерфейси, робота з файлами й залізом"
   },
   {
+    "id": "pyDev",
+    "name": "Python для backend",
+    "level": 3,
+    "requires": [
+      "backend"
+    ],
+    "learn": "Django або FastAPI, ORM, асинхронність, Celery, pytest"
+  },
+  {
+    "id": "javaDev",
+    "name": "Java і Spring",
+    "level": 3,
+    "requires": [
+      "backend"
+    ],
+    "learn": "Java Core, Spring Boot, Hibernate, Maven або Gradle, мікросервіси"
+  },
+  {
+    "id": "csDev",
+    "name": "C# і .NET",
+    "level": 3,
+    "requires": [
+      "backend"
+    ],
+    "learn": "C#, ASP.NET Core, Entity Framework, LINQ, Azure"
+  },
+  {
+    "id": "phpDev",
+    "name": "PHP і Laravel",
+    "level": 3,
+    "requires": [
+      "backend"
+    ],
+    "learn": "PHP 8, Laravel або Symfony, MySQL, Composer, CMS"
+  },
+  {
+    "id": "goDev",
+    "name": "Go (Golang)",
+    "level": 3,
+    "requires": [
+      "backend"
+    ],
+    "learn": "Go, горутини й канали, gRPC, мікросервіси, Docker"
+  },
+  {
+    "id": "nodeDev",
+    "name": "Node.js і TypeScript",
+    "level": 3,
+    "requires": [
+      "backend",
+      "webBasics"
+    ],
+    "learn": "Node.js, TypeScript, Express або NestJS, REST і GraphQL"
+  },
+  {
+    "id": "cppDev",
+    "name": "C++",
+    "level": 3,
+    "requires": [
+      "prog",
+      "linux"
+    ],
+    "learn": "STL, керування пам'яттю, багатопотоковість, CMake, продуктивність"
+  },
+  {
+    "id": "rustDev",
+    "name": "Rust",
+    "level": 3,
+    "requires": [
+      "cppDev"
+    ],
+    "learn": "Володіння й позичання, Cargo, async, системне програмування"
+  },
+  {
+    "id": "iosDev",
+    "name": "iOS: Swift і SwiftUI",
+    "level": 3,
+    "requires": [
+      "mobile"
+    ],
+    "learn": "Swift, SwiftUI і UIKit, Xcode, публікація в App Store"
+  },
+  {
+    "id": "androidDev",
+    "name": "Android: Kotlin",
+    "level": 3,
+    "requires": [
+      "mobile"
+    ],
+    "learn": "Kotlin, Jetpack Compose, Android Studio, публікація в Google Play"
+  },
+  {
     "id": "hmath",
     "name": "Вища математика",
     "level": 4,

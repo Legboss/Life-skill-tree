@@ -1940,6 +1940,46 @@
   "dataEng": [
    "Data engineering",
    "ETL, Spark, Airflow, data warehouses, stream processing"
+  ],
+  "pyDev": [
+   "Python for the backend",
+   "Django or FastAPI, ORM, async, Celery, pytest"
+  ],
+  "javaDev": [
+   "Java and Spring",
+   "Core Java, Spring Boot, Hibernate, Maven or Gradle, microservices"
+  ],
+  "csDev": [
+   "C# and .NET",
+   "C#, ASP.NET Core, Entity Framework, LINQ, Azure"
+  ],
+  "phpDev": [
+   "PHP and Laravel",
+   "PHP 8, Laravel or Symfony, MySQL, Composer, CMS"
+  ],
+  "goDev": [
+   "Go (Golang)",
+   "Go, goroutines and channels, gRPC, microservices, Docker"
+  ],
+  "nodeDev": [
+   "Node.js and TypeScript",
+   "Node.js, TypeScript, Express or NestJS, REST and GraphQL"
+  ],
+  "cppDev": [
+   "C++",
+   "STL, memory management, multithreading, CMake, performance"
+  ],
+  "rustDev": [
+   "Rust",
+   "Ownership and borrowing, Cargo, async, systems programming"
+  ],
+  "iosDev": [
+   "iOS: Swift and SwiftUI",
+   "Swift, SwiftUI and UIKit, Xcode, publishing to the App Store"
+  ],
+  "androidDev": [
+   "Android: Kotlin",
+   "Kotlin, Jetpack Compose, Android Studio, publishing to Google Play"
   ]
  },
  "professions": {
@@ -2277,6 +2317,16 @@
   "P_webdev": "Website developer (layout, WordPress)",
   "P_gamedev": "Game developer (Unity, Unreal)",
   "P_desktop": "Desktop developer (C#, C++)",
-  "P_dataEng": "Data engineer"
+  "P_dataEng": "Data engineer",
+  "P_python": "Python developer",
+  "P_java": "Java developer",
+  "P_csharp": "C#/.NET developer",
+  "P_php": "PHP developer",
+  "P_golang": "Go developer",
+  "P_node": "Node.js developer",
+  "P_cpp": "C++ developer",
+  "P_rust": "Rust developer",
+  "P_ios": "iOS developer (Swift)",
+  "P_android": "Android developer (Kotlin)"
  }
 }

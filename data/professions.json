@@ -2564,6 +2564,106 @@
     "payLike": "P_dev"
   },
   {
+    "id": "P_python",
+    "name": "Python-розробник",
+    "requires": [
+      "pyDev",
+      "engB"
+    ],
+    "payFactor": 1.65,
+    "payLike": "P_dev"
+  },
+  {
+    "id": "P_java",
+    "name": "Java-розробник",
+    "requires": [
+      "javaDev",
+      "engB"
+    ],
+    "payFactor": 1.7,
+    "payLike": "P_dev"
+  },
+  {
+    "id": "P_csharp",
+    "name": "C#/.NET-розробник",
+    "requires": [
+      "csDev",
+      "engB"
+    ],
+    "payFactor": 1.6,
+    "payLike": "P_dev"
+  },
+  {
+    "id": "P_php",
+    "name": "PHP-розробник",
+    "requires": [
+      "phpDev",
+      "engB"
+    ],
+    "payFactor": 1.35,
+    "payLike": "P_dev"
+  },
+  {
+    "id": "P_golang",
+    "name": "Go-розробник",
+    "requires": [
+      "goDev",
+      "engB"
+    ],
+    "payFactor": 1.8,
+    "payLike": "P_dev"
+  },
+  {
+    "id": "P_node",
+    "name": "Node.js-розробник",
+    "requires": [
+      "nodeDev",
+      "engB"
+    ],
+    "payFactor": 1.6,
+    "payLike": "P_dev"
+  },
+  {
+    "id": "P_cpp",
+    "name": "C++-розробник",
+    "requires": [
+      "cppDev",
+      "engB"
+    ],
+    "payFactor": 1.7,
+    "payLike": "P_dev"
+  },
+  {
+    "id": "P_rust",
+    "name": "Rust-розробник",
+    "requires": [
+      "rustDev",
+      "engB"
+    ],
+    "payFactor": 1.85,
+    "payLike": "P_dev"
+  },
+  {
+    "id": "P_ios",
+    "name": "iOS-розробник (Swift)",
+    "requires": [
+      "iosDev",
+      "engB"
+    ],
+    "payFactor": 1.75,
+    "payLike": "P_dev"
+  },
+  {
+    "id": "P_android",
+    "name": "Android-розробник (Kotlin)",
+    "requires": [
+      "androidDev",
+      "engB"
+    ],
+    "payFactor": 1.7,
+    "payLike": "P_dev"
+  },
+  {
     "id": "P_eln",
     "name": "Інженер-електронік",
     "requires": [

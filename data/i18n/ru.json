@@ -1940,6 +1940,46 @@
   "dataEng": [
    "Data Engineering",
    "ETL, Spark, Airflow, хранилища данных, потоковая обработка"
+  ],
+  "pyDev": [
+   "Python для backend",
+   "Django или FastAPI, ORM, асинхронность, Celery, pytest"
+  ],
+  "javaDev": [
+   "Java и Spring",
+   "Java Core, Spring Boot, Hibernate, Maven или Gradle, микросервисы"
+  ],
+  "csDev": [
+   "C# и .NET",
+   "C#, ASP.NET Core, Entity Framework, LINQ, Azure"
+  ],
+  "phpDev": [
+   "PHP и Laravel",
+   "PHP 8, Laravel или Symfony, MySQL, Composer, CMS"
+  ],
+  "goDev": [
+   "Go (Golang)",
+   "Go, горутины и каналы, gRPC, микросервисы, Docker"
+  ],
+  "nodeDev": [
+   "Node.js и TypeScript",
+   "Node.js, TypeScript, Express или NestJS, REST и GraphQL"
+  ],
+  "cppDev": [
+   "C++",
+   "STL, управление памятью, многопоточность, CMake, производительность"
+  ],
+  "rustDev": [
+   "Rust",
+   "Владение и заимствование, Cargo, async, системное программирование"
+  ],
+  "iosDev": [
+   "iOS: Swift и SwiftUI",
+   "Swift, SwiftUI и UIKit, Xcode, публикация в App Store"
+  ],
+  "androidDev": [
+   "Android: Kotlin",
+   "Kotlin, Jetpack Compose, Android Studio, публикация в Google Play"
   ]
  },
  "professions": {
@@ -2277,6 +2317,16 @@
   "P_webdev": "Веб-разработчик сайтов (вёрстка, WordPress)",
   "P_gamedev": "Разработчик игр (Unity, Unreal)",
   "P_desktop": "Desktop-разработчик (C#, C++)",
-  "P_dataEng": "Инженер данных (Data Engineer)"
+  "P_dataEng": "Инженер данных (Data Engineer)",
+  "P_python": "Python-разработчик",
+  "P_java": "Java-разработчик",
+  "P_csharp": "C#/.NET-разработчик",
+  "P_php": "PHP-разработчик",
+  "P_golang": "Go-разработчик",
+  "P_node": "Node.js-разработчик",
+  "P_cpp": "C++-разработчик",
+  "P_rust": "Rust-разработчик",
+  "P_ios": "iOS-разработчик (Swift)",
+  "P_android": "Android-разработчик (Kotlin)"
  }
 }
