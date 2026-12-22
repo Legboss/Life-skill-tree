@@ -176,7 +176,7 @@ const ringR=[];for(let d=0;d<=MAXL;d++)ringR[d]=Math.max(d?ringR[d-1]+75:60,need
 for(let d=0;d<=MAXL;d++){const ring=N.filter(n=>!n.prof&&n.lv===d).map(n=>(n.a=((n.a%TAU)+TAU)%TAU,n)).sort((a,b)=>a.a-b.a),k=ring.length;if(!k)continue;const r=ringR[d],g=Math.min(TAU/k*.95,20/r);
  for(let it=0;it<120;it++)for(let q=0;q<k;q++){const A=ring[q],B=ring[(q+1)%k];let df=B.a-A.a;if(q===k-1)df+=TAU;if(df<g&&k>1){const m=(g-df)/2;A.a-=m;B.a+=m}}
  ring.forEach(n=>n.r=r)}
-const cdep={},cd=n=>cdep[n.id]??=Math.min(3,Math.max(0,...n.req.filter(r=>M[r].prof).map(r=>1+cd(M[r]))));const PRG=90,PRN=1+Math.max(...RP.map(cd));
+const cdep={},cd=n=>cdep[n.id]??=Math.min(6,Math.max(0,...n.req.filter(r=>M[r].prof).map(r=>1+cd(M[r]))));const PRG=90,PRN=1+Math.max(...RP.map(cd));
 RP.forEach(n=>n.r=R0+PRG*cd(n));N.forEach(n=>{[n.x,n.y]=pol(n.a,n.r)});
 const SPAN=2*(R0+PRG*(PRN-1)+280);
 
@@ -278,7 +278,7 @@ function treeDraw(){
  const Cc={got:col('--got'),open:col('--open'),goal:col('--goal'),line:col('--line'),ink:col('--ink'),mute:col('--mute'),bg:col('--bg'),panel:col('--panel')};
  // rings
  g.setLineDash([2,6]);g.strokeStyle=Cc.line;g.globalAlpha=.6;g.lineWidth=1;for(const r of [...ringR,...Array.from({length:PRN},(_,i)=>R0+PRG*i)]){g.beginPath();g.arc(cx,cy,r*k,0,TAU);g.stroke()}g.setLineDash([]);
- if(!moving){g.globalAlpha=1;g.fillStyle=Cc.mute;g.font='400 12px "Russo One",sans-serif';g.textAlign='center';ringR.forEach((r,d)=>g.fillText(LVN[d],cx,cy-r*k-8));for(let i=0;i<PRN;i++)g.fillText(T('pring'+i),cx,cy+(R0+PRG*i)*k+18)}
+ if(!moving){g.globalAlpha=1;g.fillStyle=Cc.mute;g.font='400 12px "Russo One",sans-serif';g.textAlign='center';ringR.forEach((r,d)=>g.fillText(LVN[d],cx,cy-r*k-8));for(let i=0;i<PRN;i++)g.fillText(i?T('pringN',{n:i+1}):T('pring0'),cx,cy+(R0+PRG*i)*k+18)}
  // edges batched by style
  const bat={plain:new Path2D(),got:new Path2D(),need:new Path2D()};
  for(const n of N)for(const r of n.req){const a=M[r],on=path.has(r)&&path.has(n.id),gg=got.has(r)&&got.has(n.id),t=gg?'got':on?'need':'plain';if(moving&&t==='plain')continue;
