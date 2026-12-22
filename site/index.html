@@ -64,6 +64,7 @@ svg.zoomed .sl,.node.got .sl,.node.need .sl,.node.goal .sl,.node:hover .sl,.node
 .col{fill:var(--mute);font:400 12px "Russo One",sans-serif}
 .zoomBtns{position:absolute;right:12px;top:12px;display:flex;gap:6px}
 .zoomBtns button{min-width:44px;padding:0 10px;background:var(--panel)}
+.viewSel{position:absolute;right:12px;top:64px;display:flex;flex-direction:column;gap:4px;align-items:flex-end;font-size:13px;color:var(--mute);z-index:2}.viewSel select{background:var(--panel);font-size:15px;padding:6px 8px;border-radius:10px}
 .hint{font-size:13px;color:var(--mute);padding:6px 0 0}
 .cmp{padding-bottom:40px}.cmp h2{font-size:24px;margin-bottom:6px}
 .cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:8px}
@@ -82,7 +83,7 @@ svg.zoomed .sl,.node.got .sl,.node.need .sl,.node.goal .sl,.node:hover .sl,.node
 </style>
 <section id="sphereBox" hidden><canvas id="sphere"></canvas><div id="tip"></div><div class="zoomBtns"><button id="sIn" aria-label="+" data-ia="aria-label:zIn,title:zIn">+</button><button id="sOut" aria-label="−" data-ia="aria-label:zOut,title:zOut">−</button><button class="fullBtn" data-i="fullOn">На весь экран</button></div></section>
 <section class="board">
-  <canvas id="treeC" data-ia="aria-label:treeAria" aria-label="Древо навыков: в центре база, по краю профессии. Отмечать навыки можно и кнопкой «Мои навыки»."></canvas><div id="ttip" class="ttip"></div><div class="zoomBtns"><button id="zIn" aria-label="Приблизить" data-ia="aria-label:zIn,title:zIn">+</button><button id="zOut" aria-label="Отдалить" data-ia="aria-label:zOut,title:zOut">−</button><button id="zFit" data-i="zFit">Вписать</button><button class="fullBtn" data-i="fullOn">На весь экран</button></div>
+  <canvas id="treeC" data-ia="aria-label:treeAria" aria-label="Древо навыков: в центре база, по краю профессии. Отмечать навыки можно и кнопкой «Мои навыки»."></canvas><div id="ttip" class="ttip"></div><div class="zoomBtns"><button id="zIn" aria-label="Приблизить" data-ia="aria-label:zIn,title:zIn">+</button><button id="zOut" aria-label="Отдалить" data-ia="aria-label:zOut,title:zOut">−</button><button id="zFit" data-i="zFit">Вписать</button><button class="fullBtn" data-i="fullOn">На весь экран</button></div><label class="viewSel"><span data-i="rings">Круги профессий</span><select id="ringSel"><option value="pay" data-i="ringPay">по зарплате</option><option value="career" data-i="ringCareer">по карьере</option><option value="study" data-i="ringStudy">по годам учёбы</option><option value="near" data-i="ringNear">насколько близко ко мне</option></select></label>
 </section>
 <div class="controls">
 <div class="wrap">
@@ -109,7 +110,6 @@ svg.zoomed .sl,.node.got .sl,.node.need .sl,.node.goal .sl,.node:hover .sl,.node
     <span><i style="background:var(--open)"></i><span data-i="lgOpen">Можно изучать</span></span>
     <span><i style="background:var(--goal)"></i><span data-i="lgPath">Путь к цели</span></span>
     <span><i style="background:var(--line)"></i><span data-i="lgClosed">Закрыто</span></span>
-    <label class="spin"><span data-i="rings">Круги профессий</span> <select id="ringSel"><option value="pay" data-i="ringPay">по зарплате</option><option value="career" data-i="ringCareer">по карьере</option></select></label>
     <label class="spin"><span data-i="txt">Размер текста</span> <input id="txtS" data-ia="aria-label:txtT" type="range" min="0.6" max="2.5" step="0.1" value="1" aria-label="Размер всего текста на древе и сфере"><output id="txtV">100%</output></label>
     <label class="spin"><span data-i="ptxt">Текст пути к цели</span> <input id="ptxtS" data-ia="aria-label:ptxtT" type="range" min="0.6" max="2.5" step="0.1" value="1" aria-label="Размер текста на пути к выбранной профессии"><output id="ptxtV">100%</output></label>
   </div>
@@ -188,8 +188,8 @@ function layoutRings(){const fy=new Intl.NumberFormat(LOC[LANG]);
   RP.forEach(n=>{const k=c?payVal(n.id)/avg:K[n.id];let i=0;while(i<PB.length&&k>=PB[i])i++;n.ri=i});PRN=PB.length+1;
   const f=t=>c?fmt.format(round(avg*t))+' '+c.cur:'×'+fy.format(t);
   RLAB=Array.from({length:PRN},(_,i)=>i%4?'':i===0?T('payLow',{b:f(PB[0])}):i===PRN-1?T('payHigh',{a:f(PB[PRN-2])}):(c?'':'')+f(PB[i-1])+' – '+f(PB[i])+(c?'':' '+T('ofAvg')))}
- else{const mn=Math.min(...RP.map(car)),mx=Math.max(...RP.map(car)),st1=(mx-mn)/(QR-1)||1;RP.forEach(n=>n.ri=Math.round((car(n)-mn)/st1));PRN=QR;
-  RLAB=Array.from({length:PRN},(_,i)=>i%4?'':T('ringYears',{y:fy.format(Math.round((mn+i*st1)*2)/2)}))}
+ else{const md=st.rings,f=md==='study'?eduY:md==='near'?(n=>yearsTo(n.id,true)):car,key=md==='study'?'ringStudyY':md==='near'?'ringNearY':'ringYears';const v=new Map(RP.map(n=>[n,f(n)])),vs=[...v.values()],mn=Math.min(...vs),mx=Math.max(...vs),st1=(mx-mn)/(QR-1)||1;RP.forEach(n=>n.ri=Math.round((v.get(n)-mn)/st1));PRN=QR;
+  RLAB=Array.from({length:PRN},(_,i)=>i%4?'':T(key,{y:fy.format(Math.round((mn+i*st1)*2)/2)}))}
  PRG=Math.min(90,RMAX/Math.max(1,PRN-1));RP.forEach(n=>{n.r=R0+PRG*n.ri;[n.x,n.y]=pol(n.a,n.r)});window.__rings={PRN,ri:RP.map(n=>[n.name,n.ri]),lab:RLAB.filter(Boolean)}}
 RP.forEach(n=>{n.r??=R0;n.ri=0});N.forEach(n=>{[n.x,n.y]=pol(n.a,n.r)});
 const SPAN=2*(R0+RMAX+280);
