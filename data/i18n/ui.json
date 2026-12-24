@@ -696,11 +696,11 @@
   "ko": "법 변호사 법원"
  },
  "kw_prog": {
-  "uk": "it айті програмування розробка програміст розробник",
-  "en": "it software programming developer programmer coder",
-  "zh": "it 编程 软件 开发 程序员",
-  "ja": "it プログラミング ソフトウェア 開発 プログラマー エンジニア",
-  "ko": "it 프로그래밍 소프트웨어 개발 프로그래머 개발자"
+  "uk": "it айті програмування розробка",
+  "en": "it software programming development",
+  "zh": "it 编程 软件 开发",
+  "ja": "it プログラミング ソフトウェア 開発",
+  "ko": "it 프로그래밍 소프트웨어 개발"
  },
  "kw_net": {
   "uk": "it айті мережі",
@@ -1194,5 +1194,2949 @@
   "zh": "水平轴旋转",
   "ja": "横軸の回転",
   "ko": "가로축 회전"
+ },
+ "kw_P_dev": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_juniorDev": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_middleDev": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_seniorDev": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_swArch": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_frontend": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_fullstack": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_webdev": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_gamedev": {
+  "uk": "програміст розробник кодер девелопер айті it ігри геймдев",
+  "ru": "программист разработчик кодер девелопер айти it игры геймдев",
+  "en": "programmer developer coder software engineer it tech games gamedev",
+  "zh": "程序员 开发者 it 游戏",
+  "ja": "プログラマー 開発者 it ゲーム",
+  "ko": "프로그래머 개발자 it 게임"
+ },
+ "kw_P_desktop": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_python": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_java": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_csharp": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_php": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_golang": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_node": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_cpp": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_rust": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_ios": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_android": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_mobile": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_onec": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_embedded": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_sysprog": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_sciProg": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_dataEng": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_aiDev": {
+  "uk": "програміст розробник кодер девелопер айті it штучний інтелект ші нейромережі ai",
+  "ru": "программист разработчик кодер девелопер айти it искусственный интеллект ии нейросети ai",
+  "en": "programmer developer coder software engineer it tech artificial intelligence ai machine learning",
+  "zh": "程序员 开发者 it 人工智能",
+  "ja": "プログラマー 開発者 it 人工知能",
+  "ko": "프로그래머 개발자 it 인공지능"
+ },
+ "kw_P_isDev": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_aqa": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_lead": {
+  "uk": "програміст розробник кодер девелопер айті it",
+  "ru": "программист разработчик кодер девелопер айти it",
+  "en": "programmer developer coder software engineer it tech",
+  "zh": "程序员 开发者 it",
+  "ja": "プログラマー 開発者 it",
+  "ko": "프로그래머 개발자 it"
+ },
+ "kw_P_devops": {
+  "uk": "айті it докер кубернетіс хмари devops",
+  "ru": "айти it докер кубернетис облака devops",
+  "en": "it tech docker kubernetes cloud devops",
+  "zh": "it 云 运维",
+  "ja": "it クラウド",
+  "ko": "it 클라우드"
+ },
+ "kw_P_neteng": {
+  "uk": "айті it мережі мережевик сетевик cisco циско сіско",
+  "ru": "айти it сети сетевик cisco циско",
+  "en": "it tech network networking cisco",
+  "zh": "it 网络",
+  "ja": "it ネットワーク",
+  "ko": "it 네트워크"
+ },
+ "kw_P_da": {
+  "uk": "айті it",
+  "ru": "айти it",
+  "en": "it tech",
+  "zh": "it",
+  "ja": "it",
+  "ko": "it"
+ },
+ "kw_P_game": {
+  "uk": "айті it ігри геймдев",
+  "ru": "айти it игры геймдев",
+  "en": "it tech games gamedev",
+  "zh": "it 游戏",
+  "ja": "it ゲーム",
+  "ko": "it 게임"
+ },
+ "kw_P_cto": {
+  "uk": "айті it керівник начальник директор бос менеджмент",
+  "ru": "айти it руководитель начальник директор босс менеджмент",
+  "en": "it tech manager boss head director",
+  "zh": "it 经理 主管",
+  "ja": "it 管理職 責任者",
+  "ko": "it 관리자 책임자"
+ },
+ "kw_P_ciso": {
+  "uk": "айті it кібербезпека інфобез хакер безпека керівник начальник директор бос менеджмент",
+  "ru": "айти it кибербезопасность инфобез хакер безопасность руководитель начальник директор босс менеджмент",
+  "en": "it tech cybersecurity infosec hacker security manager boss head director",
+  "zh": "it 网络安全 黑客 经理 主管",
+  "ja": "it サイバーセキュリティ ハッカー 管理職 責任者",
+  "ko": "it 사이버보안 해커 관리자 책임자"
+ },
+ "kw_P_ai": {
+  "uk": "айті it штучний інтелект ші нейромережі ai",
+  "ru": "айти it искусственный интеллект ии нейросети ai",
+  "en": "it tech artificial intelligence ai machine learning",
+  "zh": "it 人工智能",
+  "ja": "it 人工知能",
+  "ko": "it 인공지능"
+ },
+ "kw_P_prompt": {
+  "uk": "айті it штучний інтелект ші нейромережі ai",
+  "ru": "айти it искусственный интеллект ии нейросети ai",
+  "en": "it tech artificial intelligence ai machine learning",
+  "zh": "it 人工智能",
+  "ja": "it 人工知能",
+  "ko": "it 인공지능"
+ },
+ "kw_P_robot": {
+  "uk": "айті it штучний інтелект ші нейромережі ai",
+  "ru": "айти it искусственный интеллект ии нейросети ai",
+  "en": "it tech artificial intelligence ai machine learning",
+  "zh": "it 人工智能",
+  "ja": "it 人工知能",
+  "ko": "it 인공지능"
+ },
+ "kw_P_qa": {
+  "uk": "айті it",
+  "ru": "айти it",
+  "en": "it tech",
+  "zh": "it",
+  "ja": "it",
+  "ko": "it"
+ },
+ "kw_P_dba": {
+  "uk": "айті it сисадмін адмін айтішник системний адміністратор",
+  "ru": "айти it сисадмин админ айтишник системный администратор",
+  "en": "it tech sysadmin admin support",
+  "zh": "it 系统管理员",
+  "ja": "it システム管理者",
+  "ko": "it 시스템 관리자"
+ },
+ "kw_P_cctv": {
+  "uk": "айті it охорона охоронець сигналізація",
+  "ru": "айти it охрана охранник сигнализация",
+  "en": "it tech security guard alarm",
+  "zh": "it 保安",
+  "ja": "it 警備",
+  "ko": "it 경비"
+ },
+ "kw_P_ba": {
+  "uk": "айті it",
+  "ru": "айти it",
+  "en": "it tech",
+  "zh": "it",
+  "ja": "it",
+  "ko": "it"
+ },
+ "kw_P_socJr": {
+  "uk": "айті it кібербезпека інфобез хакер безпека",
+  "ru": "айти it кибербезопасность инфобез хакер безопасность",
+  "en": "it tech cybersecurity infosec hacker security",
+  "zh": "it 网络安全 黑客",
+  "ja": "it サイバーセキュリティ ハッカー",
+  "ko": "it 사이버보안 해커"
+ },
+ "kw_P_secConsult": {
+  "uk": "айті it кібербезпека інфобез хакер безпека",
+  "ru": "айти it кибербезопасность инфобез хакер безопасность",
+  "en": "it tech cybersecurity infosec hacker security",
+  "zh": "it 网络安全 黑客",
+  "ja": "it サイバーセキュリティ ハッカー",
+  "ko": "it 사이버보안 해커"
+ },
+ "kw_P_sec": {
+  "uk": "айті it кібербезпека інфобез хакер безпека",
+  "ru": "айти it кибербезопасность инфобез хакер безопасность",
+  "en": "it tech cybersecurity infosec hacker security",
+  "zh": "it 网络安全 黑客",
+  "ja": "it サイバーセキュリティ ハッカー",
+  "ko": "it 사이버보안 해커"
+ },
+ "kw_P_hack": {
+  "uk": "айті it кібербезпека інфобез хакер безпека",
+  "ru": "айти it кибербезопасность инфобез хакер безопасность",
+  "en": "it tech cybersecurity infosec hacker security",
+  "zh": "it 网络安全 黑客",
+  "ja": "it サイバーセキュリティ ハッカー",
+  "ko": "it 사이버보안 해커"
+ },
+ "kw_P_ds": {
+  "uk": "айті it штучний інтелект ші нейромережі ai",
+  "ru": "айти it искусственный интеллект ии нейросети ai",
+  "en": "it tech artificial intelligence ai machine learning",
+  "zh": "it 人工智能",
+  "ja": "it 人工知能",
+  "ko": "it 인공지능"
+ },
+ "kw_P_asu": {
+  "uk": "айті it",
+  "ru": "айти it",
+  "en": "it tech",
+  "zh": "it",
+  "ja": "it",
+  "ko": "it"
+ },
+ "kw_P_sys": {
+  "uk": "айті it сисадмін адмін айтішник системний адміністратор",
+  "ru": "айти it сисадмин админ айтишник системный администратор",
+  "en": "it tech sysadmin admin support",
+  "zh": "it 系统管理员",
+  "ja": "it システム管理者",
+  "ko": "it 시스템 관리자"
+ },
+ "kw_P_helpdesk": {
+  "uk": "айті it сисадмін адмін айтішник системний адміністратор",
+  "ru": "айти it сисадмин админ айтишник системный администратор",
+  "en": "it tech sysadmin admin support",
+  "zh": "it 系统管理员",
+  "ja": "it システム管理者",
+  "ko": "it 시스템 관리자"
+ },
+ "kw_P_soc": {
+  "uk": "айті it кібербезпека інфобез хакер безпека",
+  "ru": "айти it кибербезопасность инфобез хакер безопасность",
+  "en": "it tech cybersecurity infosec hacker security",
+  "zh": "it 网络安全 黑客",
+  "ja": "it サイバーセキュリティ ハッカー",
+  "ko": "it 사이버보안 해커"
+ },
+ "kw_P_compEng": {
+  "uk": "айті it",
+  "ru": "айти it",
+  "en": "it tech",
+  "zh": "it",
+  "ja": "it",
+  "ko": "it"
+ },
+ "kw_P_sysAnalyst": {
+  "uk": "айті it",
+  "ru": "айти it",
+  "en": "it tech",
+  "zh": "it",
+  "ja": "it",
+  "ko": "it"
+ },
+ "kw_P_telecom": {
+  "uk": "айті it мережі мережевик сетевик cisco циско сіско",
+  "ru": "айти it сети сетевик cisco циско",
+  "en": "it tech network networking cisco",
+  "zh": "it 网络",
+  "ja": "it ネットワーク",
+  "ko": "it 네트워크"
+ },
+ "kw_P_cncTech": {
+  "uk": "айті it",
+  "ru": "айти it",
+  "en": "it tech",
+  "zh": "it",
+  "ja": "it",
+  "ko": "it"
+ },
+ "kw_P_autoTech": {
+  "uk": "айті it",
+  "ru": "айти it",
+  "en": "it tech",
+  "zh": "it",
+  "ja": "it",
+  "ko": "it"
+ },
+ "kw_P_eto": {
+  "uk": "айті it моряк флот море судно",
+  "ru": "айти it моряк флот море судно",
+  "en": "it tech sailor sea ship maritime",
+  "zh": "it 海员 航海",
+  "ja": "it 船員 海事",
+  "ko": "it 선원 해운"
+ },
+ "kw_P_shipAuto": {
+  "uk": "айті it моряк флот море судно",
+  "ru": "айти it моряк флот море судно",
+  "en": "it tech sailor sea ship maritime",
+  "zh": "it 海员 航海",
+  "ja": "it 船員 海事",
+  "ko": "it 선원 해운"
+ },
+ "kw_P_cloudEng": {
+  "uk": "айті it докер кубернетіс хмари devops",
+  "ru": "айти it докер кубернетис облака devops",
+  "en": "it tech docker kubernetes cloud devops",
+  "zh": "it 云 运维",
+  "ja": "it クラウド",
+  "ko": "it 클라우드"
+ },
+ "kw_P_platform": {
+  "uk": "айті it докер кубернетіс хмари devops",
+  "ru": "айти it докер кубернетис облака devops",
+  "en": "it tech docker kubernetes cloud devops",
+  "zh": "it 云 运维",
+  "ja": "it クラウド",
+  "ko": "it 클라우드"
+ },
+ "kw_P_sre": {
+  "uk": "айті it докер кубернетіс хмари devops",
+  "ru": "айти it докер кубернетис облака devops",
+  "en": "it tech docker kubernetes cloud devops",
+  "zh": "it 云 运维",
+  "ja": "it クラウド",
+  "ko": "it 클라우드"
+ },
+ "kw_P_virtAdmin": {
+  "uk": "айті it сисадмін адмін айтішник системний адміністратор",
+  "ru": "айти it сисадмин админ айтишник системный администратор",
+  "en": "it tech sysadmin admin support",
+  "zh": "it 系统管理员",
+  "ja": "it システム管理者",
+  "ko": "it 시스템 관리자"
+ },
+ "kw_P_winAdmin": {
+  "uk": "айті it сисадмін адмін айтішник системний адміністратор",
+  "ru": "айти it сисадмин админ айтишник системный администратор",
+  "en": "it tech sysadmin admin support",
+  "zh": "it 系统管理员",
+  "ja": "it システム管理者",
+  "ko": "it 시스템 관리자"
+ },
+ "kw_P_linuxAdm": {
+  "uk": "айті it сисадмін адмін айтішник системний адміністратор",
+  "ru": "айти it сисадмин админ айтишник системный администратор",
+  "en": "it tech sysadmin admin support",
+  "zh": "it 系统管理员",
+  "ja": "it システム管理者",
+  "ko": "it 시스템 관리자"
+ },
+ "kw_P_mikrotik": {
+  "uk": "айті it сисадмін адмін айтішник системний адміністратор мережі мережевик сетевик cisco циско сіско",
+  "ru": "айти it сисадмин админ айтишник системный администратор сети сетевик cisco циско",
+  "en": "it tech sysadmin admin support network networking cisco",
+  "zh": "it 系统管理员 网络",
+  "ja": "it システム管理者 ネットワーク",
+  "ko": "it 시스템 관리자 네트워크"
+ },
+ "kw_P_ccnp": {
+  "uk": "айті it мережі мережевик сетевик cisco циско сіско",
+  "ru": "айти it сети сетевик cisco циско",
+  "en": "it tech network networking cisco",
+  "zh": "it 网络",
+  "ja": "it ネットワーク",
+  "ko": "it 네트워크"
+ },
+ "kw_P_netSec": {
+  "uk": "айті it кібербезпека інфобез хакер безпека мережі мережевик сетевик cisco циско сіско",
+  "ru": "айти it кибербезопасность инфобез хакер безопасность сети сетевик cisco циско",
+  "en": "it tech cybersecurity infosec hacker security network networking cisco",
+  "zh": "it 网络安全 黑客 网络",
+  "ja": "it サイバーセキュリティ ハッカー ネットワーク",
+  "ko": "it 사이버보안 해커 네트워크"
+ },
+ "kw_P_netArch": {
+  "uk": "айті it мережі мережевик сетевик cisco циско сіско",
+  "ru": "айти it сети сетевик cisco циско",
+  "en": "it tech network networking cisco",
+  "zh": "it 网络",
+  "ja": "it ネットワーク",
+  "ko": "it 네트워크"
+ },
+ "kw_P_voip": {
+  "uk": "айті it сисадмін адмін айтішник системний адміністратор",
+  "ru": "айти it сисадмин админ айтишник системный администратор",
+  "en": "it tech sysadmin admin support",
+  "zh": "it 系统管理员",
+  "ja": "it システム管理者",
+  "ko": "it 시스템 관리자"
+ },
+ "kw_P_backupAdm": {
+  "uk": "айті it сисадмін адмін айтішник системний адміністратор",
+  "ru": "айти it сисадмин админ айтишник системный администратор",
+  "en": "it tech sysadmin admin support",
+  "zh": "it 系统管理员",
+  "ja": "it システム管理者",
+  "ko": "it 시스템 관리자"
+ },
+ "kw_P_pentestPro": {
+  "uk": "айті it кібербезпека інфобез хакер безпека",
+  "ru": "айти it кибербезопасность инфобез хакер безопасность",
+  "en": "it tech cybersecurity infosec hacker security",
+  "zh": "it 网络安全 黑客",
+  "ja": "it サイバーセキュリティ ハッカー",
+  "ko": "it 사이버보안 해커"
+ },
+ "kw_P_itHead": {
+  "uk": "айті it сисадмін адмін айтішник системний адміністратор керівник начальник директор бос менеджмент",
+  "ru": "айти it сисадмин админ айтишник системный администратор руководитель начальник директор босс менеджмент",
+  "en": "it tech sysadmin admin support manager boss head director",
+  "zh": "it 系统管理员 经理 主管",
+  "ja": "it システム管理者 管理職 責任者",
+  "ko": "it 시스템 관리자 책임자"
+ },
+ "kw_P_helpdesk2": {
+  "uk": "айті it сисадмін адмін айтішник системний адміністратор",
+  "ru": "айти it сисадмин админ айтишник системный администратор",
+  "en": "it tech sysadmin admin support",
+  "zh": "it 系统管理员",
+  "ja": "it システム管理者",
+  "ko": "it 시스템 관리자"
+ },
+ "kw_P_appsec": {
+  "uk": "айті it кібербезпека інфобез хакер безпека",
+  "ru": "айти it кибербезопасность инфобез хакер безопасность",
+  "en": "it tech cybersecurity infosec hacker security",
+  "zh": "it 网络安全 黑客",
+  "ja": "it サイバーセキュリティ ハッカー",
+  "ko": "it 사이버보안 해커"
+ },
+ "kw_P_netTech": {
+  "uk": "айті it мережі мережевик сетевик cisco циско сіско",
+  "ru": "айти it сети сетевик cisco циско",
+  "en": "it tech network networking cisco",
+  "zh": "it 网络",
+  "ja": "it ネットワーク",
+  "ko": "it 네트워크"
+ },
+ "kw_P_juniorQA": {
+  "uk": "айті it",
+  "ru": "айти it",
+  "en": "it tech",
+  "zh": "it",
+  "ja": "it",
+  "ko": "it"
+ },
+ "kw_P_qaLead": {
+  "uk": "айті it",
+  "ru": "айти it",
+  "en": "it tech",
+  "zh": "it",
+  "ja": "it",
+  "ko": "it"
+ },
+ "kw_P_qaHead": {
+  "uk": "айті it керівник начальник директор бос менеджмент",
+  "ru": "айти it руководитель начальник директор босс менеджмент",
+  "en": "it tech manager boss head director",
+  "zh": "it 经理 主管",
+  "ja": "it 管理職 責任者",
+  "ko": "it 관리자 책임자"
+ },
+ "kw_P_seniorDA": {
+  "uk": "айті it",
+  "ru": "айти it",
+  "en": "it tech",
+  "zh": "it",
+  "ja": "it",
+  "ko": "it"
+ },
+ "kw_P_headData": {
+  "uk": "айті it керівник начальник директор бос менеджмент",
+  "ru": "айти it руководитель начальник директор босс менеджмент",
+  "en": "it tech manager boss head director",
+  "zh": "it 经理 主管",
+  "ja": "it 管理職 責任者",
+  "ko": "it 관리자 책임자"
+ },
+ "kw_P_gameDir": {
+  "uk": "айті it ігри геймдев керівник начальник директор бос менеджмент",
+  "ru": "айти it игры геймдев руководитель начальник директор босс менеджмент",
+  "en": "it tech games gamedev manager boss head director",
+  "zh": "it 游戏 经理 主管",
+  "ja": "it ゲーム 管理職 責任者",
+  "ko": "it 게임 관리자 책임자"
+ },
+ "kw_P_aiLead": {
+  "uk": "айті it штучний інтелект ші нейромережі ai керівник начальник директор бос менеджмент",
+  "ru": "айти it искусственный интеллект ии нейросети ai руководитель начальник директор босс менеджмент",
+  "en": "it tech artificial intelligence ai machine learning manager boss head director",
+  "zh": "it 人工智能 经理 主管",
+  "ja": "it 人工知能 管理職 責任者",
+  "ko": "it 인공지능 관리자 책임자"
+ },
+ "kw_P_cloudArch": {
+  "uk": "айті it докер кубернетіс хмари devops",
+  "ru": "айти it докер кубернетис облака devops",
+  "en": "it tech docker kubernetes cloud devops",
+  "zh": "it 云 运维",
+  "ja": "it クラウド",
+  "ko": "it 클라우드"
+ },
+ "kw_P_baLead": {
+  "uk": "айті it керівник начальник директор бос менеджмент",
+  "ru": "айти it руководитель начальник директор босс менеджмент",
+  "en": "it tech manager boss head director",
+  "zh": "it 经理 主管",
+  "ja": "it 管理職 責任者",
+  "ko": "it 관리자 책임자"
+ },
+ "kw_P_doc": {
+  "uk": "лікар доктор медицина медик",
+  "ru": "врач доктор медицина медик",
+  "en": "doctor physician medicine medical healthcare",
+  "zh": "医生 医疗",
+  "ja": "医師 医療",
+  "ko": "의사 의료"
+ },
+ "kw_P_internDoc": {
+  "uk": "лікар доктор медицина медик",
+  "ru": "врач доктор медицина медик",
+  "en": "doctor physician medicine medical healthcare",
+  "zh": "医生 医疗",
+  "ja": "医師 医療",
+  "ko": "의사 의료"
+ },
+ "kw_P_headDept": {
+  "uk": "лікар доктор медицина медик керівник начальник директор бос менеджмент",
+  "ru": "врач доктор медицина медик руководитель начальник директор босс менеджмент",
+  "en": "doctor physician medicine medical healthcare manager boss head director",
+  "zh": "医生 医疗 经理 主管",
+  "ja": "医師 医療 管理職 責任者",
+  "ko": "의사 의료 관리자 책임자"
+ },
+ "kw_P_chiefdoc": {
+  "uk": "лікар доктор медицина медик керівник начальник директор бос менеджмент",
+  "ru": "врач доктор медицина медик руководитель начальник директор босс менеджмент",
+  "en": "doctor physician medicine medical healthcare manager boss head director",
+  "zh": "医生 医疗 经理 主管",
+  "ja": "医師 医療 管理職 責任者",
+  "ko": "의사 의료 관리자 책임자"
+ },
+ "kw_P_surg": {
+  "uk": "лікар доктор медицина медик",
+  "ru": "врач доктор медицина медик",
+  "en": "doctor physician medicine medical healthcare",
+  "zh": "医生 医疗",
+  "ja": "医師 医療",
+  "ko": "의사 의료"
+ },
+ "kw_P_anest": {
+  "uk": "лікар доктор медицина медик",
+  "ru": "врач доктор медицина медик",
+  "en": "doctor physician medicine medical healthcare",
+  "zh": "医生 医疗",
+  "ja": "医師 医療",
+  "ko": "의사 의료"
+ },
+ "kw_P_cardio": {
+  "uk": "лікар доктор медицина медик",
+  "ru": "врач доктор медицина медик",
+  "en": "doctor physician medicine medical healthcare",
+  "zh": "医生 医疗",
+  "ja": "医師 医療",
+  "ko": "의사 의료"
+ },
+ "kw_P_neuro": {
+  "uk": "лікар доктор медицина медик",
+  "ru": "врач доктор медицина медик",
+  "en": "doctor physician medicine medical healthcare",
+  "zh": "医生 医疗",
+  "ja": "医師 医療",
+  "ko": "의사 의료"
+ },
+ "kw_P_ped": {
+  "uk": "лікар доктор медицина медик",
+  "ru": "врач доктор медицина медик",
+  "en": "doctor physician medicine medical healthcare",
+  "zh": "医生 医疗",
+  "ja": "医師 医療",
+  "ko": "의사 의료"
+ },
+ "kw_P_obgyn": {
+  "uk": "лікар доктор медицина медик",
+  "ru": "врач доктор медицина медик",
+  "en": "doctor physician medicine medical healthcare",
+  "zh": "医生 医疗",
+  "ja": "医師 医療",
+  "ko": "의사 의료"
+ },
+ "kw_P_ophth": {
+  "uk": "лікар доктор медицина медик",
+  "ru": "врач доктор медицина медик",
+  "en": "doctor physician medicine medical healthcare",
+  "zh": "医生 医疗",
+  "ja": "医師 医療",
+  "ko": "의사 의료"
+ },
+ "kw_P_psychiatrist": {
+  "uk": "лікар доктор медицина медик",
+  "ru": "врач доктор медицина медик",
+  "en": "doctor physician medicine medical healthcare",
+  "zh": "医生 医疗",
+  "ja": "医師 医療",
+  "ko": "의사 의료"
+ },
+ "kw_P_radio": {
+  "uk": "лікар доктор медицина медик",
+  "ru": "врач доктор медицина медик",
+  "en": "doctor physician medicine medical healthcare",
+  "zh": "医生 医疗",
+  "ja": "医師 医療",
+  "ko": "의사 의료"
+ },
+ "kw_P_emerg": {
+  "uk": "лікар доктор медицина медик",
+  "ru": "врач доктор медицина медик",
+  "en": "doctor physician medicine medical healthcare",
+  "zh": "医生 医疗",
+  "ja": "医師 医療",
+  "ko": "의사 의료"
+ },
+ "kw_P_onco": {
+  "uk": "лікар доктор медицина медик",
+  "ru": "врач доктор медицина медик",
+  "en": "doctor physician medicine medical healthcare",
+  "zh": "医生 医疗",
+  "ja": "医師 医療",
+  "ko": "의사 의료"
+ },
+ "kw_P_derm": {
+  "uk": "лікар доктор медицина медик",
+  "ru": "врач доктор медицина медик",
+  "en": "doctor physician medicine medical healthcare",
+  "zh": "医生 医疗",
+  "ja": "医師 医療",
+  "ko": "의사 의료"
+ },
+ "kw_P_endo": {
+  "uk": "лікар доктор медицина медик",
+  "ru": "врач доктор медицина медик",
+  "en": "doctor physician medicine medical healthcare",
+  "zh": "医生 医疗",
+  "ja": "医師 医療",
+  "ko": "의사 의료"
+ },
+ "kw_P_uro": {
+  "uk": "лікар доктор медицина медик",
+  "ru": "врач доктор медицина медик",
+  "en": "doctor physician medicine medical healthcare",
+  "zh": "医生 医疗",
+  "ja": "医師 医療",
+  "ko": "의사 의료"
+ },
+ "kw_P_ent": {
+  "uk": "лікар доктор медицина медик",
+  "ru": "врач доктор медицина медик",
+  "en": "doctor physician medicine medical healthcare",
+  "zh": "医生 医疗",
+  "ja": "医師 医療",
+  "ko": "의사 의료"
+ },
+ "kw_P_trauma": {
+  "uk": "лікар доктор медицина медик",
+  "ru": "врач доктор медицина медик",
+  "en": "doctor physician medicine medical healthcare",
+  "zh": "医生 医疗",
+  "ja": "医師 医療",
+  "ko": "의사 의료"
+ },
+ "kw_P_dent": {
+  "uk": "лікар доктор медицина медик",
+  "ru": "врач доктор медицина медик",
+  "en": "doctor physician medicine medical healthcare",
+  "zh": "医生 医疗",
+  "ja": "医師 医療",
+  "ko": "의사 의료"
+ },
+ "kw_P_dentSurg": {
+  "uk": "лікар доктор медицина медик",
+  "ru": "врач доктор медицина медик",
+  "en": "doctor physician medicine medical healthcare",
+  "zh": "医生 医疗",
+  "ja": "医師 医療",
+  "ko": "의사 의료"
+ },
+ "kw_P_ortho": {
+  "uk": "лікар доктор медицина медик",
+  "ru": "врач доктор медицина медик",
+  "en": "doctor physician medicine medical healthcare",
+  "zh": "医生 医疗",
+  "ja": "医師 医療",
+  "ko": "의사 의료"
+ },
+ "kw_P_dentHead": {
+  "uk": "лікар доктор медицина медик керівник начальник директор бос менеджмент",
+  "ru": "врач доктор медицина медик руководитель начальник директор босс менеджмент",
+  "en": "doctor physician medicine medical healthcare manager boss head director",
+  "zh": "医生 医疗 经理 主管",
+  "ja": "医師 医療 管理職 責任者",
+  "ko": "의사 의료 관리자 책임자"
+ },
+ "kw_P_formed": {
+  "uk": "лікар доктор медицина медик",
+  "ru": "врач доктор медицина медик",
+  "en": "doctor physician medicine medical healthcare",
+  "zh": "医生 医疗",
+  "ja": "医師 医療",
+  "ko": "의사 의료"
+ },
+ "kw_P_sanDoc": {
+  "uk": "лікар доктор медицина медик",
+  "ru": "врач доктор медицина медик",
+  "en": "doctor physician medicine medical healthcare",
+  "zh": "医生 医疗",
+  "ja": "医師 医療",
+  "ko": "의사 의료"
+ },
+ "kw_P_epid": {
+  "uk": "лікар доктор медицина медик",
+  "ru": "врач доктор медицина медик",
+  "en": "doctor physician medicine medical healthcare",
+  "zh": "医生 医疗",
+  "ja": "医師 医療",
+  "ko": "의사 의료"
+ },
+ "kw_P_chiefSan": {
+  "uk": "лікар доктор медицина медик керівник начальник директор бос менеджмент",
+  "ru": "врач доктор медицина медик руководитель начальник директор босс менеджмент",
+  "en": "doctor physician medicine medical healthcare manager boss head director",
+  "zh": "医生 医疗 经理 主管",
+  "ja": "医師 医療 管理職 責任者",
+  "ko": "의사 의료 관리자 책임자"
+ },
+ "kw_P_emsHead": {
+  "uk": "лікар доктор медицина медик керівник начальник директор бос менеджмент",
+  "ru": "врач доктор медицина медик руководитель начальник директор босс менеджмент",
+  "en": "doctor physician medicine medical healthcare manager boss head director",
+  "zh": "医生 医疗 经理 主管",
+  "ja": "医師 医療 管理職 責任者",
+  "ko": "의사 의료 관리자 책임자"
+ },
+ "kw_P_nurse": {
+  "uk": "медицина медик медсестра медбрат",
+  "ru": "медицина медик медсестра медбрат",
+  "en": "medicine medical healthcare nurse",
+  "zh": "医疗 护士",
+  "ja": "医療 看護師",
+  "ko": "의료 간호사"
+ },
+ "kw_P_pharm": {
+  "uk": "медицина медик",
+  "ru": "медицина медик",
+  "en": "medicine medical healthcare",
+  "zh": "医疗",
+  "ja": "医療",
+  "ko": "의료"
+ },
+ "kw_P_psy": {
+  "uk": "медицина медик",
+  "ru": "медицина медик",
+  "en": "medicine medical healthcare",
+  "zh": "医疗",
+  "ja": "医療",
+  "ko": "의료"
+ },
+ "kw_P_vet": {
+  "uk": "медицина медик",
+  "ru": "медицина медик",
+  "en": "medicine medical healthcare",
+  "zh": "医疗",
+  "ja": "医療",
+  "ko": "의료"
+ },
+ "kw_P_coach": {
+  "uk": "медицина медик",
+  "ru": "медицина медик",
+  "en": "medicine medical healthcare",
+  "zh": "医疗",
+  "ja": "医療",
+  "ko": "의료"
+ },
+ "kw_P_paramed": {
+  "uk": "медицина медик медсестра медбрат",
+  "ru": "медицина медик медсестра медбрат",
+  "en": "medicine medical healthcare nurse",
+  "zh": "医疗 护士",
+  "ja": "医療 看護師",
+  "ko": "의료 간호사"
+ },
+ "kw_P_massage": {
+  "uk": "медицина медик",
+  "ru": "медицина медик",
+  "en": "medicine medical healthcare",
+  "zh": "医疗",
+  "ja": "医療",
+  "ko": "의료"
+ },
+ "kw_P_midwife": {
+  "uk": "медицина медик медсестра медбрат",
+  "ru": "медицина медик медсестра медбрат",
+  "en": "medicine medical healthcare nurse",
+  "zh": "医疗 护士",
+  "ja": "医療 看護師",
+  "ko": "의료 간호사"
+ },
+ "kw_P_orderly": {
+  "uk": "медицина медик медсестра медбрат",
+  "ru": "медицина медик медсестра медбрат",
+  "en": "medicine medical healthcare nurse",
+  "zh": "医疗 护士",
+  "ja": "医療 看護師",
+  "ko": "의료 간호사"
+ },
+ "kw_P_medlab": {
+  "uk": "медицина медик",
+  "ru": "медицина медик",
+  "en": "medicine medical healthcare",
+  "zh": "医疗",
+  "ja": "医療",
+  "ko": "의료"
+ },
+ "kw_P_carer": {
+  "uk": "медицина медик",
+  "ru": "медицина медик",
+  "en": "medicine medical healthcare",
+  "zh": "医疗",
+  "ja": "医療",
+  "ko": "의료"
+ },
+ "kw_P_sportcoach": {
+  "uk": "медицина медик",
+  "ru": "медицина медик",
+  "en": "medicine medical healthcare",
+  "zh": "医疗",
+  "ja": "医療",
+  "ko": "의료"
+ },
+ "kw_P_physio": {
+  "uk": "медицина медик",
+  "ru": "медицина медик",
+  "en": "medicine medical healthcare",
+  "zh": "医疗",
+  "ja": "医療",
+  "ko": "의료"
+ },
+ "kw_P_diet": {
+  "uk": "медицина медик",
+  "ru": "медицина медик",
+  "en": "medicine medical healthcare",
+  "zh": "医疗",
+  "ja": "医療",
+  "ko": "의료"
+ },
+ "kw_P_clinPsy": {
+  "uk": "медицина медик",
+  "ru": "медицина медик",
+  "en": "medicine medical healthcare",
+  "zh": "医疗",
+  "ja": "医療",
+  "ko": "의료"
+ },
+ "kw_P_provizor": {
+  "uk": "медицина медик",
+  "ru": "медицина медик",
+  "en": "medicine medical healthcare",
+  "zh": "医疗",
+  "ja": "医療",
+  "ko": "의료"
+ },
+ "kw_P_vetTech": {
+  "uk": "медицина медик",
+  "ru": "медицина медик",
+  "en": "medicine medical healthcare",
+  "zh": "医疗",
+  "ja": "医療",
+  "ko": "의료"
+ },
+ "kw_P_nurseAsst": {
+  "uk": "медицина медик медсестра медбрат",
+  "ru": "медицина медик медсестра медбрат",
+  "en": "medicine medical healthcare nurse",
+  "zh": "医疗 护士",
+  "ja": "医療 看護師",
+  "ko": "의료 간호사"
+ },
+ "kw_P_seniorNurse": {
+  "uk": "медицина медик медсестра медбрат",
+  "ru": "медицина медик медсестра медбрат",
+  "en": "medicine medical healthcare nurse",
+  "zh": "医疗 护士",
+  "ja": "医療 看護師",
+  "ko": "의료 간호사"
+ },
+ "kw_P_headNurse": {
+  "uk": "медицина медик медсестра медбрат керівник начальник директор бос менеджмент",
+  "ru": "медицина медик медсестра медбрат руководитель начальник директор босс менеджмент",
+  "en": "medicine medical healthcare nurse manager boss head director",
+  "zh": "医疗 护士 经理 主管",
+  "ja": "医療 看護師 管理職 責任者",
+  "ko": "의료 간호사 관리자 책임자"
+ },
+ "kw_P_pharmHead": {
+  "uk": "медицина медик керівник начальник директор бос менеджмент",
+  "ru": "медицина медик руководитель начальник директор босс менеджмент",
+  "en": "medicine medical healthcare manager boss head director",
+  "zh": "医疗 经理 主管",
+  "ja": "医療 管理職 責任者",
+  "ko": "의료 관리자 책임자"
+ },
+ "kw_P_pharmChain": {
+  "uk": "медицина медик керівник начальник директор бос менеджмент",
+  "ru": "медицина медик руководитель начальник директор босс менеджмент",
+  "en": "medicine medical healthcare manager boss head director",
+  "zh": "医疗 经理 主管",
+  "ja": "医療 管理職 責任者",
+  "ko": "의료 관리자 책임자"
+ },
+ "kw_P_seniorCoach": {
+  "uk": "медицина медик",
+  "ru": "медицина медик",
+  "en": "medicine medical healthcare",
+  "zh": "医疗",
+  "ja": "医療",
+  "ko": "의료"
+ },
+ "kw_P_clubMgr": {
+  "uk": "медицина медик керівник начальник директор бос менеджмент",
+  "ru": "медицина медик руководитель начальник директор босс менеджмент",
+  "en": "medicine medical healthcare manager boss head director",
+  "zh": "医疗 经理 主管",
+  "ja": "医療 管理職 責任者",
+  "ko": "의료 관리자 책임자"
+ },
+ "kw_P_labHead": {
+  "uk": "медицина медик керівник начальник директор бос менеджмент",
+  "ru": "медицина медик руководитель начальник директор босс менеджмент",
+  "en": "medicine medical healthcare manager boss head director",
+  "zh": "医疗 经理 主管",
+  "ja": "医療 管理職 責任者",
+  "ko": "의료 관리자 책임자"
+ },
+ "kw_P_rehabHead": {
+  "uk": "медицина медик керівник начальник директор бос менеджмент",
+  "ru": "медицина медик руководитель начальник директор босс менеджмент",
+  "en": "medicine medical healthcare manager boss head director",
+  "zh": "医疗 经理 主管",
+  "ja": "医療 管理職 責任者",
+  "ko": "의료 관리자 책임자"
+ },
+ "kw_P_psyHead": {
+  "uk": "медицина медик керівник начальник директор бос менеджмент",
+  "ru": "медицина медик руководитель начальник директор босс менеджмент",
+  "en": "medicine medical healthcare manager boss head director",
+  "zh": "医疗 经理 主管",
+  "ja": "医療 管理職 責任者",
+  "ko": "의료 관리자 책임자"
+ },
+ "kw_P_vetClinic": {
+  "uk": "медицина медик керівник начальник директор бос менеджмент",
+  "ru": "медицина медик руководитель начальник директор босс менеджмент",
+  "en": "medicine medical healthcare manager boss head director",
+  "zh": "医疗 经理 主管",
+  "ja": "医療 管理職 責任者",
+  "ko": "의료 관리자 책임자"
+ },
+ "kw_P_careHead": {
+  "uk": "медицина медик керівник начальник директор бос менеджмент",
+  "ru": "медицина медик руководитель начальник директор босс менеджмент",
+  "en": "medicine medical healthcare manager boss head director",
+  "zh": "医疗 经理 主管",
+  "ja": "医療 管理職 責任者",
+  "ko": "의료 관리자 책임자"
+ },
+ "kw_P_truck": {
+  "uk": "водій шофер",
+  "ru": "водитель шофёр",
+  "en": "driver",
+  "zh": "司机",
+  "ja": "運転手",
+  "ko": "운전기사"
+ },
+ "kw_P_bus": {
+  "uk": "водій шофер",
+  "ru": "водитель шофёр",
+  "en": "driver",
+  "zh": "司机",
+  "ja": "運転手",
+  "ko": "운전기사"
+ },
+ "kw_P_taxi": {
+  "uk": "водій шофер",
+  "ru": "водитель шофёр",
+  "en": "driver",
+  "zh": "司机",
+  "ja": "運転手",
+  "ko": "운전기사"
+ },
+ "kw_P_courierCar": {
+  "uk": "водій шофер",
+  "ru": "водитель шофёр",
+  "en": "driver",
+  "zh": "司机",
+  "ja": "運転手",
+  "ko": "운전기사"
+ },
+ "kw_P_tractor": {
+  "uk": "водій шофер",
+  "ru": "водитель шофёр",
+  "en": "driver",
+  "zh": "司机",
+  "ja": "運転手",
+  "ko": "운전기사"
+ },
+ "kw_P_forklift": {
+  "uk": "водій шофер",
+  "ru": "водитель шофёр",
+  "en": "driver",
+  "zh": "司机",
+  "ja": "運転手",
+  "ko": "운전기사"
+ },
+ "kw_P_fleetMgr": {
+  "uk": "водій шофер",
+  "ru": "водитель шофёр",
+  "en": "driver",
+  "zh": "司机",
+  "ja": "運転手",
+  "ko": "운전기사"
+ },
+ "kw_P_mil": {
+  "uk": "військовий армія зсу солдат",
+  "ru": "военный армия всу солдат",
+  "en": "military army soldier",
+  "zh": "军人 军队",
+  "ja": "軍人 軍",
+  "ko": "군인 군대"
+ },
+ "kw_P_rifleman": {
+  "uk": "військовий армія зсу солдат",
+  "ru": "военный армия всу солдат",
+  "en": "military army soldier",
+  "zh": "军人 军队",
+  "ja": "軍人 軍",
+  "ko": "군인 군대"
+ },
+ "kw_P_tanker": {
+  "uk": "військовий армія зсу солдат",
+  "ru": "военный армия всу солдат",
+  "en": "military army soldier",
+  "zh": "军人 军队",
+  "ja": "軍人 軍",
+  "ko": "군인 군대"
+ },
+ "kw_P_artillery": {
+  "uk": "військовий армія зсу солдат",
+  "ru": "военный армия всу солдат",
+  "en": "military army soldier",
+  "zh": "军人 军队",
+  "ja": "軍人 軍",
+  "ko": "군인 군대"
+ },
+ "kw_P_combatMedic": {
+  "uk": "військовий армія зсу солдат",
+  "ru": "военный армия всу солдат",
+  "en": "military army soldier",
+  "zh": "军人 军队",
+  "ja": "軍人 軍",
+  "ko": "군인 군대"
+ },
+ "kw_P_signaler": {
+  "uk": "військовий армія зсу солдат",
+  "ru": "военный армия всу солдат",
+  "en": "military army soldier",
+  "zh": "军人 军队",
+  "ja": "軍人 軍",
+  "ko": "군인 군대"
+ },
+ "kw_P_milDrone": {
+  "uk": "військовий армія зсу солдат",
+  "ru": "военный армия всу солдат",
+  "en": "military army soldier",
+  "zh": "军人 军队",
+  "ja": "軍人 軍",
+  "ko": "군인 군대"
+ },
+ "kw_P_milSgt": {
+  "uk": "військовий армія зсу солдат",
+  "ru": "военный армия всу солдат",
+  "en": "military army soldier",
+  "zh": "军人 军队",
+  "ja": "軍人 軍",
+  "ko": "군인 군대"
+ },
+ "kw_P_officer": {
+  "uk": "військовий армія зсу солдат",
+  "ru": "военный армия всу солдат",
+  "en": "military army soldier",
+  "zh": "军人 军队",
+  "ja": "軍人 軍",
+  "ko": "군인 군대"
+ },
+ "kw_P_coyCmd": {
+  "uk": "військовий армія зсу солдат керівник начальник директор бос менеджмент",
+  "ru": "военный армия всу солдат руководитель начальник директор босс менеджмент",
+  "en": "military army soldier manager boss head director",
+  "zh": "军人 军队 经理 主管",
+  "ja": "軍人 軍 管理職 責任者",
+  "ko": "군인 군대 관리자 책임자"
+ },
+ "kw_P_commander": {
+  "uk": "військовий армія зсу солдат керівник начальник директор бос менеджмент",
+  "ru": "военный армия всу солдат руководитель начальник директор босс менеджмент",
+  "en": "military army soldier manager boss head director",
+  "zh": "军人 军队 经理 主管",
+  "ja": "軍人 軍 管理職 責任者",
+  "ko": "군인 군대 관리자 책임자"
+ },
+ "kw_P_eod": {
+  "uk": "військовий армія зсу солдат",
+  "ru": "военный армия всу солдат",
+  "en": "military army soldier",
+  "zh": "军人 军队",
+  "ja": "軍人 軍",
+  "ko": "군인 군대"
+ },
+ "kw_P_droneLead": {
+  "uk": "військовий армія зсу солдат керівник начальник директор бос менеджмент",
+  "ru": "военный армия всу солдат руководитель начальник директор босс менеджмент",
+  "en": "military army soldier manager boss head director",
+  "zh": "军人 军队 经理 主管",
+  "ja": "軍人 軍 管理職 責任者",
+  "ko": "군인 군대 관리자 책임자"
+ },
+ "kw_P_police": {
+  "uk": "поліція поліцейський коп мвс",
+  "ru": "полиция полицейский коп мвд",
+  "en": "police officer cop",
+  "zh": "警察",
+  "ja": "警察",
+  "ko": "경찰"
+ },
+ "kw_P_patrol": {
+  "uk": "поліція поліцейський коп мвс",
+  "ru": "полиция полицейский коп мвд",
+  "en": "police officer cop",
+  "zh": "警察",
+  "ja": "警察",
+  "ko": "경찰"
+ },
+ "kw_P_district": {
+  "uk": "поліція поліцейський коп мвс",
+  "ru": "полиция полицейский коп мвд",
+  "en": "police officer cop",
+  "zh": "警察",
+  "ja": "警察",
+  "ko": "경찰"
+ },
+ "kw_P_juvenile": {
+  "uk": "поліція поліцейський коп мвс",
+  "ru": "полиция полицейский коп мвд",
+  "en": "police officer cop",
+  "zh": "警察",
+  "ja": "警察",
+  "ko": "경찰"
+ },
+ "kw_P_policeDog": {
+  "uk": "поліція поліцейський коп мвс",
+  "ru": "полиция полицейский коп мвд",
+  "en": "police officer cop",
+  "zh": "警察",
+  "ja": "警察",
+  "ko": "경찰"
+ },
+ "kw_P_sergeant": {
+  "uk": "поліція поліцейський коп мвс",
+  "ru": "полиция полицейский коп мвд",
+  "en": "police officer cop",
+  "zh": "警察",
+  "ja": "警察",
+  "ko": "경찰"
+ },
+ "kw_P_policeOfficer": {
+  "uk": "поліція поліцейський коп мвс",
+  "ru": "полиция полицейский коп мвд",
+  "en": "police officer cop",
+  "zh": "警察",
+  "ja": "警察",
+  "ko": "경찰"
+ },
+ "kw_P_policeChief": {
+  "uk": "поліція поліцейський коп мвс керівник начальник директор бос менеджмент",
+  "ru": "полиция полицейский коп мвд руководитель начальник директор босс менеджмент",
+  "en": "police officer cop manager boss head director",
+  "zh": "警察 经理 主管",
+  "ja": "警察 管理職 責任者",
+  "ko": "경찰 관리자 책임자"
+ },
+ "kw_P_detective": {
+  "uk": "поліція поліцейський коп мвс",
+  "ru": "полиция полицейский коп мвд",
+  "en": "police officer cop",
+  "zh": "警察",
+  "ja": "警察",
+  "ko": "경찰"
+ },
+ "kw_P_invest": {
+  "uk": "поліція поліцейський коп мвс",
+  "ru": "полиция полицейский коп мвд",
+  "en": "police officer cop",
+  "zh": "警察",
+  "ja": "警察",
+  "ko": "경찰"
+ },
+ "kw_P_swat": {
+  "uk": "поліція поліцейський коп мвс",
+  "ru": "полиция полицейский коп мвд",
+  "en": "police officer cop",
+  "zh": "警察",
+  "ja": "警察",
+  "ko": "경찰"
+ },
+ "kw_P_swatCmd": {
+  "uk": "поліція поліцейський коп мвс керівник начальник директор бос менеджмент",
+  "ru": "полиция полицейский коп мвд руководитель начальник директор босс менеджмент",
+  "en": "police officer cop manager boss head director",
+  "zh": "警察 经理 主管",
+  "ja": "警察 管理職 責任者",
+  "ko": "경찰 관리자 책임자"
+ },
+ "kw_P_forensic": {
+  "uk": "поліція поліцейський коп мвс",
+  "ru": "полиция полицейский коп мвд",
+  "en": "police officer cop",
+  "zh": "警察",
+  "ja": "警察",
+  "ko": "경찰"
+ },
+ "kw_P_forensicHead": {
+  "uk": "поліція поліцейський коп мвс керівник начальник директор бос менеджмент",
+  "ru": "полиция полицейский коп мвд руководитель начальник директор босс менеджмент",
+  "en": "police officer cop manager boss head director",
+  "zh": "警察 经理 主管",
+  "ja": "警察 管理職 責任者",
+  "ko": "경찰 관리자 책임자"
+ },
+ "kw_P_teach": {
+  "uk": "вчитель викладач педагог",
+  "ru": "учитель преподаватель педагог",
+  "en": "teacher lecturer educator",
+  "zh": "教师",
+  "ja": "教師",
+  "ko": "교사"
+ },
+ "kw_P_lect": {
+  "uk": "вчитель викладач педагог",
+  "ru": "учитель преподаватель педагог",
+  "en": "teacher lecturer educator",
+  "zh": "教师",
+  "ja": "教師",
+  "ko": "교사"
+ },
+ "kw_P_docent": {
+  "uk": "вчитель викладач педагог",
+  "ru": "учитель преподаватель педагог",
+  "en": "teacher lecturer educator",
+  "zh": "教师",
+  "ja": "教師",
+  "ko": "교사"
+ },
+ "kw_P_prof": {
+  "uk": "вчитель викладач педагог",
+  "ru": "учитель преподаватель педагог",
+  "en": "teacher lecturer educator",
+  "zh": "教师",
+  "ja": "教師",
+  "ko": "교사"
+ },
+ "kw_P_deptHead": {
+  "uk": "вчитель викладач педагог керівник начальник директор бос менеджмент",
+  "ru": "учитель преподаватель педагог руководитель начальник директор босс менеджмент",
+  "en": "teacher lecturer educator manager boss head director",
+  "zh": "教师 经理 主管",
+  "ja": "教師 管理職 責任者",
+  "ko": "교사 관리자 책임자"
+ },
+ "kw_P_kinder": {
+  "uk": "вчитель викладач педагог",
+  "ru": "учитель преподаватель педагог",
+  "en": "teacher lecturer educator",
+  "zh": "教师",
+  "ja": "教師",
+  "ko": "교사"
+ },
+ "kw_P_kinderHead": {
+  "uk": "вчитель викладач педагог керівник начальник директор бос менеджмент",
+  "ru": "учитель преподаватель педагог руководитель начальник директор босс менеджмент",
+  "en": "teacher lecturer educator manager boss head director",
+  "zh": "教师 经理 主管",
+  "ja": "教師 管理職 責任者",
+  "ko": "교사 관리자 책임자"
+ },
+ "kw_P_kidsIT": {
+  "uk": "вчитель викладач педагог",
+  "ru": "учитель преподаватель педагог",
+  "en": "teacher lecturer educator",
+  "zh": "教师",
+  "ja": "教師",
+  "ko": "교사"
+ },
+ "kw_P_itMentor": {
+  "uk": "вчитель викладач педагог",
+  "ru": "учитель преподаватель педагог",
+  "en": "teacher lecturer educator",
+  "zh": "教师",
+  "ja": "教師",
+  "ko": "교사"
+ },
+ "kw_P_methodist": {
+  "uk": "вчитель викладач педагог",
+  "ru": "учитель преподаватель педагог",
+  "en": "teacher lecturer educator",
+  "zh": "教师",
+  "ja": "教師",
+  "ko": "교사"
+ },
+ "kw_P_deputyHead": {
+  "uk": "вчитель викладач педагог",
+  "ru": "учитель преподаватель педагог",
+  "en": "teacher lecturer educator",
+  "zh": "教师",
+  "ja": "教師",
+  "ko": "교사"
+ },
+ "kw_P_director": {
+  "uk": "вчитель викладач педагог керівник начальник директор бос менеджмент",
+  "ru": "учитель преподаватель педагог руководитель начальник директор босс менеджмент",
+  "en": "teacher lecturer educator manager boss head director",
+  "zh": "教师 经理 主管",
+  "ja": "教師 管理職 責任者",
+  "ko": "교사 관리자 책임자"
+ },
+ "kw_P_logoped": {
+  "uk": "вчитель викладач педагог",
+  "ru": "учитель преподаватель педагог",
+  "en": "teacher lecturer educator",
+  "zh": "教师",
+  "ja": "教師",
+  "ko": "교사"
+ },
+ "kw_P_pilotInstr": {
+  "uk": "вчитель викладач педагог авіація літак льотчик пілот",
+  "ru": "учитель преподаватель педагог авиация самолёт лётчик пилот",
+  "en": "teacher lecturer educator aviation aircraft flying pilot",
+  "zh": "教师 航空 飞机",
+  "ja": "教師 航空 飛行機",
+  "ko": "교사 항공 비행기"
+ },
+ "kw_P_trainInstr": {
+  "uk": "вчитель викладач педагог",
+  "ru": "учитель преподаватель педагог",
+  "en": "teacher lecturer educator",
+  "zh": "教师",
+  "ja": "教師",
+  "ko": "교사"
+ },
+ "kw_P_itSchoolDir": {
+  "uk": "вчитель викладач педагог керівник начальник директор бос менеджмент",
+  "ru": "учитель преподаватель педагог руководитель начальник директор босс менеджмент",
+  "en": "teacher lecturer educator manager boss head director",
+  "zh": "教师 经理 主管",
+  "ja": "教師 管理職 責任者",
+  "ko": "교사 관리자 책임자"
+ },
+ "kw_P_law": {
+  "uk": "юрист право закон",
+  "ru": "юрист право закон",
+  "en": "lawyer law legal",
+  "zh": "律师 法律",
+  "ja": "弁護士 法律",
+  "ko": "변호사 법률"
+ },
+ "kw_P_paralegal": {
+  "uk": "юрист право закон",
+  "ru": "юрист право закон",
+  "en": "lawyer law legal",
+  "zh": "律师 法律",
+  "ja": "弁護士 法律",
+  "ko": "변호사 법률"
+ },
+ "kw_P_seniorLaw": {
+  "uk": "юрист право закон",
+  "ru": "юрист право закон",
+  "en": "lawyer law legal",
+  "zh": "律师 法律",
+  "ja": "弁護士 法律",
+  "ko": "변호사 법률"
+ },
+ "kw_P_lawPartner": {
+  "uk": "юрист право закон",
+  "ru": "юрист право закон",
+  "en": "lawyer law legal",
+  "zh": "律师 法律",
+  "ja": "弁護士 法律",
+  "ko": "변호사 법률"
+ },
+ "kw_P_advocate": {
+  "uk": "юрист право закон",
+  "ru": "юрист право закон",
+  "en": "lawyer law legal",
+  "zh": "律师 法律",
+  "ja": "弁護士 法律",
+  "ko": "변호사 법률"
+ },
+ "kw_P_notary": {
+  "uk": "юрист право закон",
+  "ru": "юрист право закон",
+  "en": "lawyer law legal",
+  "zh": "律师 法律",
+  "ja": "弁護士 法律",
+  "ko": "변호사 법률"
+ },
+ "kw_P_judge": {
+  "uk": "юрист право закон",
+  "ru": "юрист право закон",
+  "en": "lawyer law legal",
+  "zh": "律师 法律",
+  "ja": "弁護士 法律",
+  "ko": "변호사 법률"
+ },
+ "kw_P_judgeAsst": {
+  "uk": "юрист право закон",
+  "ru": "юрист право закон",
+  "en": "lawyer law legal",
+  "zh": "律师 法律",
+  "ja": "弁護士 法律",
+  "ko": "변호사 법률"
+ },
+ "kw_P_judgeAppeal": {
+  "uk": "юрист право закон",
+  "ru": "юрист право закон",
+  "en": "lawyer law legal",
+  "zh": "律师 法律",
+  "ja": "弁護士 法律",
+  "ko": "변호사 법률"
+ },
+ "kw_P_judgeSupreme": {
+  "uk": "юрист право закон",
+  "ru": "юрист право закон",
+  "en": "lawyer law legal",
+  "zh": "律师 法律",
+  "ja": "弁護士 法律",
+  "ko": "변호사 법률"
+ },
+ "kw_P_courtChair": {
+  "uk": "юрист право закон керівник начальник директор бос менеджмент",
+  "ru": "юрист право закон руководитель начальник директор босс менеджмент",
+  "en": "lawyer law legal manager boss head director",
+  "zh": "律师 法律 经理 主管",
+  "ja": "弁護士 法律 管理職 責任者",
+  "ko": "변호사 법률 관리자 책임자"
+ },
+ "kw_P_prosecutor": {
+  "uk": "юрист право закон",
+  "ru": "юрист право закон",
+  "en": "lawyer law legal",
+  "zh": "律师 法律",
+  "ja": "弁護士 法律",
+  "ko": "변호사 법률"
+ },
+ "kw_P_seaLawyer": {
+  "uk": "юрист право закон",
+  "ru": "юрист право закон",
+  "en": "lawyer law legal",
+  "zh": "律师 法律",
+  "ja": "弁護士 法律",
+  "ko": "변호사 법률"
+ },
+ "kw_P_legalDrafter": {
+  "uk": "юрист право закон",
+  "ru": "юрист право закон",
+  "en": "lawyer law legal",
+  "zh": "律师 法律",
+  "ja": "弁護士 法律",
+  "ko": "변호사 법률"
+ },
+ "kw_P_privBailiff": {
+  "uk": "юрист право закон",
+  "ru": "юрист право закон",
+  "en": "lawyer law legal",
+  "zh": "律师 法律",
+  "ja": "弁護士 法律",
+  "ko": "변호사 법률"
+ },
+ "kw_P_bailiff": {
+  "uk": "юрист право закон",
+  "ru": "юрист право закон",
+  "en": "lawyer law legal",
+  "zh": "律师 法律",
+  "ja": "弁護士 法律",
+  "ko": "변호사 법률"
+ },
+ "kw_P_clerk": {
+  "uk": "юрист право закон",
+  "ru": "юрист право закон",
+  "en": "lawyer law legal",
+  "zh": "律师 法律",
+  "ja": "弁護士 法律",
+  "ko": "변호사 법률"
+ },
+ "kw_P_cook": {
+  "uk": "кухар кухня ресторан",
+  "ru": "повар кухня ресторан",
+  "en": "cook chef kitchen",
+  "zh": "厨师",
+  "ja": "料理人 シェフ",
+  "ko": "요리사"
+ },
+ "kw_P_cookAsst": {
+  "uk": "кухар кухня ресторан",
+  "ru": "повар кухня ресторан",
+  "en": "cook chef kitchen",
+  "zh": "厨师",
+  "ja": "料理人 シェフ",
+  "ko": "요리사"
+ },
+ "kw_P_sousChef": {
+  "uk": "кухар кухня ресторан",
+  "ru": "повар кухня ресторан",
+  "en": "cook chef kitchen",
+  "zh": "厨师",
+  "ja": "料理人 シェフ",
+  "ko": "요리사"
+ },
+ "kw_P_chef": {
+  "uk": "кухар кухня ресторан",
+  "ru": "повар кухня ресторан",
+  "en": "cook chef kitchen",
+  "zh": "厨师",
+  "ja": "料理人 シェフ",
+  "ko": "요리사"
+ },
+ "kw_P_pastry": {
+  "uk": "кухар кухня ресторан",
+  "ru": "повар кухня ресторан",
+  "en": "cook chef kitchen",
+  "zh": "厨师",
+  "ja": "料理人 シェフ",
+  "ko": "요리사"
+ },
+ "kw_P_baker": {
+  "uk": "кухар кухня ресторан",
+  "ru": "повар кухня ресторан",
+  "en": "cook chef kitchen",
+  "zh": "厨师",
+  "ja": "料理人 シェフ",
+  "ko": "요리사"
+ },
+ "kw_P_butcher": {
+  "uk": "кухар кухня ресторан",
+  "ru": "повар кухня ресторан",
+  "en": "cook chef kitchen",
+  "zh": "厨师",
+  "ja": "料理人 シェフ",
+  "ko": "요리사"
+ },
+ "kw_P_restOwner": {
+  "uk": "кухар кухня ресторан",
+  "ru": "повар кухня ресторан",
+  "en": "cook chef kitchen",
+  "zh": "厨师",
+  "ja": "料理人 シェフ",
+  "ko": "요리사"
+ },
+ "kw_P_sailor": {
+  "uk": "моряк флот море судно",
+  "ru": "моряк флот море судно",
+  "en": "sailor sea ship maritime",
+  "zh": "海员 航海",
+  "ja": "船員 海事",
+  "ko": "선원 해운"
+ },
+ "kw_P_mate": {
+  "uk": "моряк флот море судно",
+  "ru": "моряк флот море судно",
+  "en": "sailor sea ship maritime",
+  "zh": "海员 航海",
+  "ja": "船員 海事",
+  "ko": "선원 해운"
+ },
+ "kw_P_captain": {
+  "uk": "моряк флот море судно",
+  "ru": "моряк флот море судно",
+  "en": "sailor sea ship maritime",
+  "zh": "海员 航海",
+  "ja": "船員 海事",
+  "ko": "선원 해운"
+ },
+ "kw_P_shipmech": {
+  "uk": "моряк флот море судно",
+  "ru": "моряк флот море судно",
+  "en": "sailor sea ship maritime",
+  "zh": "海员 航海",
+  "ja": "船員 海事",
+  "ko": "선원 해운"
+ },
+ "kw_P_chiefMech": {
+  "uk": "моряк флот море судно",
+  "ru": "моряк флот море судно",
+  "en": "sailor sea ship maritime",
+  "zh": "海员 航海",
+  "ja": "船員 海事",
+  "ko": "선원 해운"
+ },
+ "kw_P_seapilot": {
+  "uk": "моряк флот море судно",
+  "ru": "моряк флот море судно",
+  "en": "sailor sea ship maritime",
+  "zh": "海员 航海",
+  "ja": "船員 海事",
+  "ko": "선원 해운"
+ },
+ "kw_P_pilotageHead": {
+  "uk": "моряк флот море судно керівник начальник директор бос менеджмент",
+  "ru": "моряк флот море судно руководитель начальник директор босс менеджмент",
+  "en": "sailor sea ship maritime manager boss head director",
+  "zh": "海员 航海 经理 主管",
+  "ja": "船員 海事 管理職 責任者",
+  "ko": "선원 해운 관리자 책임자"
+ },
+ "kw_P_fishCapt": {
+  "uk": "моряк флот море судно",
+  "ru": "моряк флот море судно",
+  "en": "sailor sea ship maritime",
+  "zh": "海员 航海",
+  "ja": "船員 海事",
+  "ko": "선원 해운"
+ },
+ "kw_P_fisher": {
+  "uk": "моряк флот море судно",
+  "ru": "моряк флот море судно",
+  "en": "sailor sea ship maritime",
+  "zh": "海员 航海",
+  "ja": "船員 海事",
+  "ko": "선원 해운"
+ },
+ "kw_P_docker": {
+  "uk": "моряк флот море судно",
+  "ru": "моряк флот море судно",
+  "en": "sailor sea ship maritime",
+  "zh": "海员 航海",
+  "ja": "船員 海事",
+  "ko": "선원 해운"
+ },
+ "kw_P_stevedore": {
+  "uk": "моряк флот море судно",
+  "ru": "моряк флот море судно",
+  "en": "sailor sea ship maritime",
+  "zh": "海员 航海",
+  "ja": "船員 海事",
+  "ko": "선원 해운"
+ },
+ "kw_P_terminalHead": {
+  "uk": "моряк флот море судно керівник начальник директор бос менеджмент",
+  "ru": "моряк флот море судно руководитель начальник директор босс менеджмент",
+  "en": "sailor sea ship maritime manager boss head director",
+  "zh": "海员 航海 经理 主管",
+  "ja": "船員 海事 管理職 責任者",
+  "ko": "선원 해운 관리자 책임자"
+ },
+ "kw_P_shipAgent": {
+  "uk": "моряк флот море судно",
+  "ru": "моряк флот море судно",
+  "en": "sailor sea ship maritime",
+  "zh": "海员 航海",
+  "ja": "船員 海事",
+  "ko": "선원 해운"
+ },
+ "kw_P_pilot": {
+  "uk": "авіація літак льотчик пілот",
+  "ru": "авиация самолёт лётчик пилот",
+  "en": "aviation aircraft flying pilot",
+  "zh": "航空 飞机",
+  "ja": "航空 飛行機",
+  "ko": "항공 비행기"
+ },
+ "kw_P_kvs": {
+  "uk": "авіація літак льотчик пілот керівник начальник директор бос менеджмент",
+  "ru": "авиация самолёт лётчик пилот руководитель начальник директор босс менеджмент",
+  "en": "aviation aircraft flying pilot manager boss head director",
+  "zh": "航空 飞机 经理 主管",
+  "ja": "航空 飛行機 管理職 責任者",
+  "ko": "항공 비행기 관리자 책임자"
+ },
+ "kw_P_avtech": {
+  "uk": "авіація літак льотчик пілот",
+  "ru": "авиация самолёт лётчик пилот",
+  "en": "aviation aircraft flying pilot",
+  "zh": "航空 飞机",
+  "ja": "航空 飛行機",
+  "ko": "항공 비행기"
+ },
+ "kw_P_steward": {
+  "uk": "авіація літак льотчик пілот",
+  "ru": "авиация самолёт лётчик пилот",
+  "en": "aviation aircraft flying pilot",
+  "zh": "航空 飞机",
+  "ja": "航空 飛行機",
+  "ko": "항공 비행기"
+ },
+ "kw_P_purser": {
+  "uk": "авіація літак льотчик пілот",
+  "ru": "авиация самолёт лётчик пилот",
+  "en": "aviation aircraft flying pilot",
+  "zh": "航空 飞机",
+  "ja": "航空 飛行機",
+  "ko": "항공 비행기"
+ },
+ "kw_P_atc": {
+  "uk": "авіація літак льотчик пілот",
+  "ru": "авиация самолёт лётчик пилот",
+  "en": "aviation aircraft flying pilot",
+  "zh": "航空 飞机",
+  "ja": "航空 飛行機",
+  "ko": "항공 비행기"
+ },
+ "kw_P_atcSup": {
+  "uk": "авіація літак льотчик пілот керівник начальник директор бос менеджмент",
+  "ru": "авиация самолёт лётчик пилот руководитель начальник директор босс менеджмент",
+  "en": "aviation aircraft flying pilot manager boss head director",
+  "zh": "航空 飞机 经理 主管",
+  "ja": "航空 飛行機 管理職 責任者",
+  "ko": "항공 비행기 관리자 책임자"
+ },
+ "kw_P_cosmo": {
+  "uk": "авіація літак льотчик пілот",
+  "ru": "авиация самолёт лётчик пилот",
+  "en": "aviation aircraft flying pilot",
+  "zh": "航空 飞机",
+  "ja": "航空 飛行機",
+  "ko": "항공 비행기"
+ },
+ "kw_P_mason": {
+  "uk": "будівництво будівельник стройка",
+  "ru": "строительство строитель стройка",
+  "en": "construction builder",
+  "zh": "建筑",
+  "ja": "建設",
+  "ko": "건설"
+ },
+ "kw_P_arch": {
+  "uk": "будівництво будівельник стройка",
+  "ru": "строительство строитель стройка",
+  "en": "construction builder",
+  "zh": "建筑",
+  "ja": "建設",
+  "ko": "건설"
+ },
+ "kw_P_foreman": {
+  "uk": "будівництво будівельник стройка",
+  "ru": "строительство строитель стройка",
+  "en": "construction builder",
+  "zh": "建筑",
+  "ja": "建設",
+  "ko": "건설"
+ },
+ "kw_P_plumb": {
+  "uk": "будівництво будівельник стройка",
+  "ru": "строительство строитель стройка",
+  "en": "construction builder",
+  "zh": "建筑",
+  "ja": "建設",
+  "ko": "건설"
+ },
+ "kw_P_alp": {
+  "uk": "будівництво будівельник стройка",
+  "ru": "строительство строитель стройка",
+  "en": "construction builder",
+  "zh": "建筑",
+  "ja": "建設",
+  "ko": "건설"
+ },
+ "kw_P_roof": {
+  "uk": "будівництво будівельник стройка",
+  "ru": "строительство строитель стройка",
+  "en": "construction builder",
+  "zh": "建筑",
+  "ja": "建設",
+  "ko": "건설"
+ },
+ "kw_P_tile": {
+  "uk": "будівництво будівельник стройка",
+  "ru": "строительство строитель стройка",
+  "en": "construction builder",
+  "zh": "建筑",
+  "ja": "建設",
+  "ko": "건설"
+ },
+ "kw_P_gas": {
+  "uk": "будівництво будівельник стройка",
+  "ru": "строительство строитель стройка",
+  "en": "construction builder",
+  "zh": "建筑",
+  "ja": "建設",
+  "ko": "건설"
+ },
+ "kw_P_laborer": {
+  "uk": "будівництво будівельник стройка",
+  "ru": "строительство строитель стройка",
+  "en": "construction builder",
+  "zh": "建筑",
+  "ja": "建設",
+  "ko": "건설"
+ },
+ "kw_P_crane": {
+  "uk": "будівництво будівельник стройка",
+  "ru": "строительство строитель стройка",
+  "en": "construction builder",
+  "zh": "建筑",
+  "ja": "建設",
+  "ko": "건설"
+ },
+ "kw_P_windows": {
+  "uk": "будівництво будівельник стройка",
+  "ru": "строительство строитель стройка",
+  "en": "construction builder",
+  "zh": "建筑",
+  "ja": "建設",
+  "ko": "건설"
+ },
+ "kw_P_geodesist": {
+  "uk": "будівництво будівельник стройка",
+  "ru": "строительство строитель стройка",
+  "en": "construction builder",
+  "zh": "建筑",
+  "ja": "建設",
+  "ko": "건설"
+ },
+ "kw_P_landscape": {
+  "uk": "будівництво будівельник стройка дизайн дизайнер",
+  "ru": "строительство строитель стройка дизайн дизайнер",
+  "en": "construction builder design designer",
+  "zh": "建筑 设计",
+  "ja": "建設 デザイン",
+  "ko": "건설 디자인"
+ },
+ "kw_P_interior": {
+  "uk": "будівництво будівельник стройка дизайн дизайнер",
+  "ru": "строительство строитель стройка дизайн дизайнер",
+  "en": "construction builder design designer",
+  "zh": "建筑 设计",
+  "ja": "建設 デザイン",
+  "ko": "건설 디자인"
+ },
+ "kw_P_hvac": {
+  "uk": "будівництво будівельник стройка",
+  "ru": "строительство строитель стройка",
+  "en": "construction builder",
+  "zh": "建筑",
+  "ja": "建設",
+  "ko": "건설"
+ },
+ "kw_P_lift": {
+  "uk": "будівництво будівельник стройка",
+  "ru": "строительство строитель стройка",
+  "en": "construction builder",
+  "zh": "建筑",
+  "ja": "建設",
+  "ko": "건설"
+ },
+ "kw_P_painter": {
+  "uk": "будівництво будівельник стройка",
+  "ru": "строительство строитель стройка",
+  "en": "construction builder",
+  "zh": "建筑",
+  "ja": "建設",
+  "ko": "건설"
+ },
+ "kw_P_plasterer": {
+  "uk": "будівництво будівельник стройка",
+  "ru": "строительство строитель стройка",
+  "en": "construction builder",
+  "zh": "建筑",
+  "ja": "建設",
+  "ko": "건설"
+ },
+ "kw_P_steelErector": {
+  "uk": "будівництво будівельник стройка",
+  "ru": "строительство строитель стройка",
+  "en": "construction builder",
+  "zh": "建筑",
+  "ja": "建設",
+  "ko": "건설"
+ },
+ "kw_P_roadMaster": {
+  "uk": "будівництво будівельник стройка",
+  "ru": "строительство строитель стройка",
+  "en": "construction builder",
+  "zh": "建筑",
+  "ja": "建設",
+  "ko": "건설"
+ },
+ "kw_P_brigadier": {
+  "uk": "будівництво будівельник стройка",
+  "ru": "строительство строитель стройка",
+  "en": "construction builder",
+  "zh": "建筑",
+  "ja": "建設",
+  "ko": "건설"
+ },
+ "kw_P_siteChief": {
+  "uk": "будівництво будівельник стройка керівник начальник директор бос менеджмент",
+  "ru": "строительство строитель стройка руководитель начальник директор босс менеджмент",
+  "en": "construction builder manager boss head director",
+  "zh": "建筑 经理 主管",
+  "ja": "建設 管理職 責任者",
+  "ko": "건설 관리자 책임자"
+ },
+ "kw_P_gip": {
+  "uk": "будівництво будівельник стройка керівник начальник директор бос менеджмент",
+  "ru": "строительство строитель стройка руководитель начальник директор босс менеджмент",
+  "en": "construction builder manager boss head director",
+  "zh": "建筑 经理 主管",
+  "ja": "建設 管理職 責任者",
+  "ko": "건설 관리자 책임자"
+ },
+ "kw_P_chiefArch": {
+  "uk": "будівництво будівельник стройка керівник начальник директор бос менеджмент",
+  "ru": "строительство строитель стройка руководитель начальник директор босс менеджмент",
+  "en": "construction builder manager boss head director",
+  "zh": "建筑 经理 主管",
+  "ja": "建設 管理職 責任者",
+  "ko": "건설 관리자 책임자"
+ },
+ "kw_P_serviceHead": {
+  "uk": "будівництво будівельник стройка керівник начальник директор бос менеджмент",
+  "ru": "строительство строитель стройка руководитель начальник директор босс менеджмент",
+  "en": "construction builder manager boss head director",
+  "zh": "建筑 经理 主管",
+  "ja": "建設 管理職 責任者",
+  "ko": "건설 관리자 책임자"
+ },
+ "kw_P_electric": {
+  "uk": "електрик енергетика",
+  "ru": "электрик энергетика",
+  "en": "electrician power energy",
+  "zh": "电工 能源",
+  "ja": "電気技師 エネルギー",
+  "ko": "전기 기술자 에너지"
+ },
+ "kw_P_master": {
+  "uk": "електрик енергетика",
+  "ru": "электрик энергетика",
+  "en": "electrician power energy",
+  "zh": "电工 能源",
+  "ja": "電気技師 エネルギー",
+  "ko": "전기 기술자 에너지"
+ },
+ "kw_P_lep": {
+  "uk": "електрик енергетика",
+  "ru": "электрик энергетика",
+  "en": "electrician power energy",
+  "zh": "电工 能源",
+  "ja": "電気技師 エネルギー",
+  "ko": "전기 기술자 에너지"
+ },
+ "kw_P_substationHead": {
+  "uk": "електрик енергетика керівник начальник директор бос менеджмент",
+  "ru": "электрик энергетика руководитель начальник директор босс менеджмент",
+  "en": "electrician power energy manager boss head director",
+  "zh": "电工 能源 经理 主管",
+  "ja": "電気技師 エネルギー 管理職 責任者",
+  "ko": "전기 기술자 에너지 관리자 책임자"
+ },
+ "kw_P_chiefPower": {
+  "uk": "електрик енергетика керівник начальник директор бос менеджмент",
+  "ru": "электрик энергетика руководитель начальник директор босс менеджмент",
+  "en": "electrician power energy manager boss head director",
+  "zh": "电工 能源 经理 主管",
+  "ja": "電気技師 エネルギー 管理職 責任者",
+  "ko": "전기 기술자 에너지 관리자 책임자"
+ },
+ "kw_P_autoElec": {
+  "uk": "електрик енергетика",
+  "ru": "электрик энергетика",
+  "en": "electrician power energy",
+  "zh": "电工 能源",
+  "ja": "電気技師 エネルギー",
+  "ko": "전기 기술자 에너지"
+ },
+ "kw_P_solar": {
+  "uk": "електрик енергетика",
+  "ru": "электрик энергетика",
+  "en": "electrician power energy",
+  "zh": "电工 能源",
+  "ja": "電気技師 エネルギー",
+  "ko": "전기 기술자 에너지"
+ },
+ "kw_P_em": {
+  "uk": "електрик енергетика",
+  "ru": "электрик энергетика",
+  "en": "electrician power energy",
+  "zh": "电工 能源",
+  "ja": "電気技師 エネルギー",
+  "ko": "전기 기술자 에너지"
+ },
+ "kw_P_nuke": {
+  "uk": "електрик енергетика",
+  "ru": "электрик энергетика",
+  "en": "electrician power energy",
+  "zh": "电工 能源",
+  "ja": "電気技師 エネルギー",
+  "ko": "전기 기술자 에너지"
+ },
+ "kw_P_3d": {
+  "uk": "ігри геймдев дизайн дизайнер",
+  "ru": "игры геймдев дизайн дизайнер",
+  "en": "games gamedev design designer",
+  "zh": "游戏 设计",
+  "ja": "ゲーム デザイン",
+  "ko": "게임 디자인"
+ },
+ "kw_P_animator2d": {
+  "uk": "ігри геймдев",
+  "ru": "игры геймдев",
+  "en": "games gamedev",
+  "zh": "游戏",
+  "ja": "ゲーム",
+  "ko": "게임"
+ },
+ "kw_P_esport": {
+  "uk": "ігри геймдев",
+  "ru": "игры геймдев",
+  "en": "games gamedev",
+  "zh": "游戏",
+  "ja": "ゲーム",
+  "ko": "게임"
+ },
+ "kw_P_esCoach": {
+  "uk": "ігри геймдев",
+  "ru": "игры геймдев",
+  "en": "games gamedev",
+  "zh": "游戏",
+  "ja": "ゲーム",
+  "ko": "게임"
+ },
+ "kw_P_design": {
+  "uk": "дизайн дизайнер",
+  "ru": "дизайн дизайнер",
+  "en": "design designer",
+  "zh": "设计",
+  "ja": "デザイン",
+  "ko": "디자인"
+ },
+ "kw_P_juniorDesign": {
+  "uk": "дизайн дизайнер",
+  "ru": "дизайн дизайнер",
+  "en": "design designer",
+  "zh": "设计",
+  "ja": "デザイン",
+  "ko": "디자인"
+ },
+ "kw_P_seniorDesign": {
+  "uk": "дизайн дизайнер",
+  "ru": "дизайн дизайнер",
+  "en": "design designer",
+  "zh": "设计",
+  "ja": "デザイン",
+  "ko": "디자인"
+ },
+ "kw_P_artDir": {
+  "uk": "дизайн дизайнер",
+  "ru": "дизайн дизайнер",
+  "en": "design designer",
+  "zh": "设计",
+  "ja": "デザイン",
+  "ko": "디자인"
+ },
+ "kw_P_ux": {
+  "uk": "дизайн дизайнер",
+  "ru": "дизайн дизайнер",
+  "en": "design designer",
+  "zh": "设计",
+  "ja": "デザイン",
+  "ko": "디자인"
+ },
+ "kw_P_webDesigner": {
+  "uk": "дизайн дизайнер",
+  "ru": "дизайн дизайнер",
+  "en": "design designer",
+  "zh": "设计",
+  "ja": "デザイン",
+  "ko": "디자인"
+ },
+ "kw_P_illustr": {
+  "uk": "дизайн дизайнер",
+  "ru": "дизайн дизайнер",
+  "en": "design designer",
+  "zh": "设计",
+  "ja": "デザイン",
+  "ko": "디자인"
+ },
+ "kw_P_sales": {
+  "uk": "продажі продавець торгівля",
+  "ru": "продажи продавец торговля",
+  "en": "sales seller retail",
+  "zh": "销售",
+  "ja": "販売",
+  "ko": "판매"
+ },
+ "kw_P_salesHead": {
+  "uk": "продажі продавець торгівля керівник начальник директор бос менеджмент",
+  "ru": "продажи продавец торговля руководитель начальник директор босс менеджмент",
+  "en": "sales seller retail manager boss head director",
+  "zh": "销售 经理 主管",
+  "ja": "販売 管理職 責任者",
+  "ko": "판매 관리자 책임자"
+ },
+ "kw_P_commDir": {
+  "uk": "продажі продавець торгівля",
+  "ru": "продажи продавец торговля",
+  "en": "sales seller retail",
+  "zh": "销售",
+  "ja": "販売",
+  "ko": "판매"
+ },
+ "kw_P_cashier": {
+  "uk": "продажі продавець торгівля",
+  "ru": "продажи продавец торговля",
+  "en": "sales seller retail",
+  "zh": "销售",
+  "ja": "販売",
+  "ko": "판매"
+ },
+ "kw_P_seniorCashier": {
+  "uk": "продажі продавець торгівля",
+  "ru": "продажи продавец торговля",
+  "en": "sales seller retail",
+  "zh": "销售",
+  "ja": "販売",
+  "ko": "판매"
+ },
+ "kw_P_shopAdmin": {
+  "uk": "продажі продавець торгівля",
+  "ru": "продажи продавец торговля",
+  "en": "sales seller retail",
+  "zh": "销售",
+  "ja": "販売",
+  "ko": "판매"
+ },
+ "kw_P_shopDir": {
+  "uk": "продажі продавець торгівля керівник начальник директор бос менеджмент",
+  "ru": "продажи продавец торговля руководитель начальник директор босс менеджмент",
+  "en": "sales seller retail manager boss head director",
+  "zh": "销售 经理 主管",
+  "ja": "販売 管理職 責任者",
+  "ko": "판매 관리자 책임자"
+ },
+ "kw_P_realtor": {
+  "uk": "продажі продавець торгівля",
+  "ru": "продажи продавец торговля",
+  "en": "sales seller retail",
+  "zh": "销售",
+  "ja": "販売",
+  "ko": "판매"
+ },
+ "kw_P_broker": {
+  "uk": "продажі продавець торгівля",
+  "ru": "продажи продавец торговля",
+  "en": "sales seller retail",
+  "zh": "销售",
+  "ja": "販売",
+  "ko": "판매"
+ },
+ "kw_P_insur": {
+  "uk": "продажі продавець торгівля",
+  "ru": "продажи продавец торговля",
+  "en": "sales seller retail",
+  "zh": "销售",
+  "ja": "販売",
+  "ko": "판매"
+ },
+ "kw_P_promo": {
+  "uk": "продажі продавець торгівля",
+  "ru": "продажи продавец торговля",
+  "en": "sales seller retail",
+  "zh": "销售",
+  "ja": "販売",
+  "ko": "판매"
+ },
+ "kw_P_mkt": {
+  "uk": "маркетинг реклама smm",
+  "ru": "маркетинг реклама smm",
+  "en": "marketing advertising",
+  "zh": "营销 广告",
+  "ja": "マーケティング 広告",
+  "ko": "마케팅 광고"
+ },
+ "kw_P_mktHead": {
+  "uk": "маркетинг реклама smm керівник начальник директор бос менеджмент",
+  "ru": "маркетинг реклама smm руководитель начальник директор босс менеджмент",
+  "en": "marketing advertising manager boss head director",
+  "zh": "营销 广告 经理 主管",
+  "ja": "マーケティング 広告 管理職 責任者",
+  "ko": "마케팅 광고 관리자 책임자"
+ },
+ "kw_P_cmo": {
+  "uk": "маркетинг реклама smm керівник начальник директор бос менеджмент",
+  "ru": "маркетинг реклама smm руководитель начальник директор босс менеджмент",
+  "en": "marketing advertising manager boss head director",
+  "zh": "营销 广告 经理 主管",
+  "ja": "マーケティング 広告 管理職 責任者",
+  "ko": "마케팅 광고 관리자 책임자"
+ },
+ "kw_P_ppc": {
+  "uk": "маркетинг реклама smm",
+  "ru": "маркетинг реклама smm",
+  "en": "marketing advertising",
+  "zh": "营销 广告",
+  "ja": "マーケティング 広告",
+  "ko": "마케팅 광고"
+ },
+ "kw_P_seo": {
+  "uk": "маркетинг реклама smm",
+  "ru": "маркетинг реклама smm",
+  "en": "marketing advertising",
+  "zh": "营销 广告",
+  "ja": "マーケティング 広告",
+  "ko": "마케팅 광고"
+ },
+ "kw_P_adSpec": {
+  "uk": "маркетинг реклама smm",
+  "ru": "маркетинг реклама smm",
+  "en": "marketing advertising",
+  "zh": "营销 广告",
+  "ja": "マーケティング 広告",
+  "ko": "마케팅 광고"
+ },
+ "kw_P_copy": {
+  "uk": "маркетинг реклама smm",
+  "ru": "маркетинг реклама smm",
+  "en": "marketing advertising",
+  "zh": "营销 广告",
+  "ja": "マーケティング 広告",
+  "ko": "마케팅 광고"
+ },
+ "kw_P_blogger": {
+  "uk": "маркетинг реклама smm",
+  "ru": "маркетинг реклама smm",
+  "en": "marketing advertising",
+  "zh": "营销 广告",
+  "ja": "マーケティング 広告",
+  "ko": "마케팅 광고"
+ },
+ "kw_P_acc": {
+  "uk": "фінанси гроші бухгалтерія банк",
+  "ru": "финансы деньги бухгалтерия банк",
+  "en": "finance money accounting bank",
+  "zh": "金融 会计",
+  "ja": "金融 会計",
+  "ko": "금융 회계"
+ },
+ "kw_P_accAsst": {
+  "uk": "фінанси гроші бухгалтерія банк",
+  "ru": "финансы деньги бухгалтерия банк",
+  "en": "finance money accounting bank",
+  "zh": "金融 会计",
+  "ja": "金融 会計",
+  "ko": "금융 회계"
+ },
+ "kw_P_chacc": {
+  "uk": "фінанси гроші бухгалтерія банк керівник начальник директор бос менеджмент",
+  "ru": "финансы деньги бухгалтерия банк руководитель начальник директор босс менеджмент",
+  "en": "finance money accounting bank manager boss head director",
+  "zh": "金融 会计 经理 主管",
+  "ja": "金融 会計 管理職 責任者",
+  "ko": "금융 회계 관리자 책임자"
+ },
+ "kw_P_cfo": {
+  "uk": "фінанси гроші бухгалтерія банк керівник начальник директор бос менеджмент",
+  "ru": "финансы деньги бухгалтерия банк руководитель начальник директор босс менеджмент",
+  "en": "finance money accounting bank manager boss head director",
+  "zh": "金融 会计 经理 主管",
+  "ja": "金融 会計 管理職 責任者",
+  "ko": "금융 회계 관리자 책임자"
+ },
+ "kw_P_audit": {
+  "uk": "фінанси гроші бухгалтерія банк",
+  "ru": "финансы деньги бухгалтерия банк",
+  "en": "finance money accounting bank",
+  "zh": "金融 会计",
+  "ja": "金融 会計",
+  "ko": "금융 회계"
+ },
+ "kw_P_auditPartner": {
+  "uk": "фінанси гроші бухгалтерія банк",
+  "ru": "финансы деньги бухгалтерия банк",
+  "en": "finance money accounting bank",
+  "zh": "金融 会计",
+  "ja": "金融 会計",
+  "ko": "금융 회계"
+ },
+ "kw_P_finAnalyst": {
+  "uk": "фінанси гроші бухгалтерія банк",
+  "ru": "финансы деньги бухгалтерия банк",
+  "en": "finance money accounting bank",
+  "zh": "金融 会计",
+  "ja": "金融 会計",
+  "ko": "금융 회계"
+ },
+ "kw_P_econ": {
+  "uk": "фінанси гроші бухгалтерія банк",
+  "ru": "финансы деньги бухгалтерия банк",
+  "en": "finance money accounting bank",
+  "zh": "金融 会计",
+  "ja": "金融 会計",
+  "ko": "금융 회계"
+ },
+ "kw_P_bank": {
+  "uk": "фінанси гроші бухгалтерія банк",
+  "ru": "финансы деньги бухгалтерия банк",
+  "en": "finance money accounting bank",
+  "zh": "金融 会计",
+  "ja": "金融 会計",
+  "ko": "금융 회계"
+ },
+ "kw_P_teller": {
+  "uk": "фінанси гроші бухгалтерія банк",
+  "ru": "финансы деньги бухгалтерия банк",
+  "en": "finance money accounting bank",
+  "zh": "金融 会计",
+  "ja": "金融 会計",
+  "ko": "금융 회계"
+ },
+ "kw_P_credit": {
+  "uk": "фінанси гроші бухгалтерія банк",
+  "ru": "финансы деньги бухгалтерия банк",
+  "en": "finance money accounting bank",
+  "zh": "金融 会计",
+  "ja": "金融 会計",
+  "ko": "금융 회계"
+ },
+ "kw_P_branchMgr": {
+  "uk": "фінанси гроші бухгалтерія банк керівник начальник директор бос менеджмент",
+  "ru": "финансы деньги бухгалтерия банк руководитель начальник директор босс менеджмент",
+  "en": "finance money accounting bank manager boss head director",
+  "zh": "金融 会计 经理 主管",
+  "ja": "金融 会計 管理職 責任者",
+  "ko": "금융 회계 관리자 책임자"
+ },
+ "kw_P_taxInsp": {
+  "uk": "фінанси гроші бухгалтерія банк",
+  "ru": "финансы деньги бухгалтерия банк",
+  "en": "finance money accounting bank",
+  "zh": "金融 会计",
+  "ja": "金融 会計",
+  "ko": "금융 회계"
+ },
+ "kw_P_treasury": {
+  "uk": "фінанси гроші бухгалтерія банк",
+  "ru": "финансы деньги бухгалтерия банк",
+  "en": "finance money accounting bank",
+  "zh": "金融 会计",
+  "ja": "金融 会計",
+  "ko": "금융 회계"
+ },
+ "kw_P_guard": {
+  "uk": "охорона охоронець сигналізація",
+  "ru": "охрана охранник сигнализация",
+  "en": "security guard alarm",
+  "zh": "保安",
+  "ja": "警備",
+  "ko": "경비"
+ },
+ "kw_P_guardSenior": {
+  "uk": "охорона охоронець сигналізація",
+  "ru": "охрана охранник сигнализация",
+  "en": "security guard alarm",
+  "zh": "保安",
+  "ja": "警備",
+  "ko": "경비"
+ },
+ "kw_P_guardChief": {
+  "uk": "охорона охоронець сигналізація керівник начальник директор бос менеджмент",
+  "ru": "охрана охранник сигнализация руководитель начальник директор босс менеджмент",
+  "en": "security guard alarm manager boss head director",
+  "zh": "保安 经理 主管",
+  "ja": "警備 管理職 責任者",
+  "ko": "경비 관리자 책임자"
+ },
+ "kw_P_secFirmDir": {
+  "uk": "охорона охоронець сигналізація керівник начальник директор бос менеджмент",
+  "ru": "охрана охранник сигнализация руководитель начальник директор босс менеджмент",
+  "en": "security guard alarm manager boss head director",
+  "zh": "保安 经理 主管",
+  "ja": "警備 管理職 責任者",
+  "ko": "경비 관리자 책임자"
+ },
+ "kw_P_guardShop": {
+  "uk": "охорона охоронець сигналізація",
+  "ru": "охрана охранник сигнализация",
+  "en": "security guard alarm",
+  "zh": "保安",
+  "ja": "警備",
+  "ko": "경비"
+ },
+ "kw_P_parking": {
+  "uk": "охорона охоронець сигналізація",
+  "ru": "охрана охранник сигнализация",
+  "en": "security guard alarm",
+  "zh": "保安",
+  "ja": "警備",
+  "ko": "경비"
+ },
+ "kw_P_cit": {
+  "uk": "охорона охоронець сигналізація",
+  "ru": "охрана охранник сигнализация",
+  "en": "security guard alarm",
+  "zh": "保安",
+  "ja": "警備",
+  "ko": "경비"
+ },
+ "kw_P_operator": {
+  "uk": "охорона охоронець сигналізація",
+  "ru": "охрана охранник сигнализация",
+  "en": "security guard alarm",
+  "zh": "保安",
+  "ja": "警備",
+  "ko": "경비"
+ },
+ "kw_P_operatorSenior": {
+  "uk": "охорона охоронець сигналізація",
+  "ru": "охрана охранник сигнализация",
+  "en": "security guard alarm",
+  "zh": "保安",
+  "ja": "警備",
+  "ko": "경비"
+ },
+ "kw_P_secchief": {
+  "uk": "охорона охоронець сигналізація керівник начальник директор бос менеджмент",
+  "ru": "охрана охранник сигнализация руководитель начальник директор босс менеджмент",
+  "en": "security guard alarm manager boss head director",
+  "zh": "保安 经理 主管",
+  "ja": "警備 管理職 責任者",
+  "ko": "경비 관리자 책임자"
+ },
+ "kw_P_lowv": {
+  "uk": "охорона охоронець сигналізація",
+  "ru": "охрана охранник сигнализация",
+  "en": "security guard alarm",
+  "zh": "保安",
+  "ja": "警備",
+  "ko": "경비"
+ },
+ "kw_P_lowvInst": {
+  "uk": "охорона охоронець сигналізація",
+  "ru": "охрана охранник сигнализация",
+  "en": "security guard alarm",
+  "zh": "保安",
+  "ja": "警備",
+  "ko": "경비"
+ },
+ "kw_P_lowvDesigner": {
+  "uk": "охорона охоронець сигналізація",
+  "ru": "охрана охранник сигнализация",
+  "en": "security guard alarm",
+  "zh": "保安",
+  "ja": "警備",
+  "ko": "경비"
+ },
+ "kw_P_lowvChief": {
+  "uk": "охорона охоронець сигналізація керівник начальник директор бос менеджмент",
+  "ru": "охрана охранник сигнализация руководитель начальник директор босс менеджмент",
+  "en": "security guard alarm manager boss head director",
+  "zh": "保安 经理 主管",
+  "ja": "警備 管理職 責任者",
+  "ko": "경비 관리자 책임자"
+ },
+ "kw_P_fire": {
+  "uk": "пожежник дснс рятувальник",
+  "ru": "пожарный гсчс спасатель",
+  "en": "firefighter rescue",
+  "zh": "消防员",
+  "ja": "消防士",
+  "ko": "소방관"
+ },
+ "kw_P_rescuer": {
+  "uk": "пожежник дснс рятувальник",
+  "ru": "пожарный гсчс спасатель",
+  "en": "firefighter rescue",
+  "zh": "消防员",
+  "ja": "消防士",
+  "ko": "소방관"
+ },
+ "kw_P_fireSquad": {
+  "uk": "пожежник дснс рятувальник керівник начальник директор бос менеджмент",
+  "ru": "пожарный гсчс спасатель руководитель начальник директор босс менеджмент",
+  "en": "firefighter rescue manager boss head director",
+  "zh": "消防员 经理 主管",
+  "ja": "消防士 管理職 責任者",
+  "ko": "소방관 관리자 책임자"
+ },
+ "kw_P_fireWatch": {
+  "uk": "пожежник дснс рятувальник керівник начальник директор бос менеджмент",
+  "ru": "пожарный гсчс спасатель руководитель начальник директор босс менеджмент",
+  "en": "firefighter rescue manager boss head director",
+  "zh": "消防员 经理 主管",
+  "ja": "消防士 管理職 責任者",
+  "ko": "소방관 관리자 책임자"
+ },
+ "kw_P_fireStation": {
+  "uk": "пожежник дснс рятувальник керівник начальник директор бос менеджмент",
+  "ru": "пожарный гсчс спасатель руководитель начальник директор босс менеджмент",
+  "en": "firefighter rescue manager boss head director",
+  "zh": "消防员 经理 主管",
+  "ja": "消防士 管理職 責任者",
+  "ko": "소방관 관리자 책임자"
+ },
+ "kw_P_fireInsp": {
+  "uk": "пожежник дснс рятувальник",
+  "ru": "пожарный гсчс спасатель",
+  "en": "firefighter rescue",
+  "zh": "消防员",
+  "ja": "消防士",
+  "ko": "소방관"
+ },
+ "kw_P_fireInspHead": {
+  "uk": "пожежник дснс рятувальник керівник начальник директор бос менеджмент",
+  "ru": "пожарный гсчс спасатель руководитель начальник директор босс менеджмент",
+  "en": "firefighter rescue manager boss head director",
+  "zh": "消防员 经理 主管",
+  "ja": "消防士 管理職 責任者",
+  "ko": "소방관 관리자 책임자"
+ },
+ "kw_P_chiefeng": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_mayor": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_whHead": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_logDir": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_stoHead": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_editorChief": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_hotelGM": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_depotHead": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_customsPost": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_customsHead": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_ccHead": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_shopHead": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_plantDir": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_pmoHead": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_chiefAgro": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_agroDir": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_agencyDir": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_cpo": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_borderCmd": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_prisonHead": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_civilHead": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_civilDir": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_postHead": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_instDir": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_wineOwner": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_tourDir": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_libDir": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_translBureau": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_insurHead": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
+ },
+ "kw_P_ceo": {
+  "uk": "керівник начальник директор бос менеджмент",
+  "ru": "руководитель начальник директор босс менеджмент",
+  "en": "manager boss head director",
+  "zh": "经理 主管",
+  "ja": "管理職 責任者",
+  "ko": "관리자 책임자"
  }
 }
