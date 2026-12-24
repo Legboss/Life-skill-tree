@@ -651,7 +651,8 @@
     "id": "P_secchief",
     "name": "Начальник пульта охорони",
     "requires": [
-      "P_operatorSenior"
+      "P_operatorSenior",
+      "opsMgmt"
     ],
     "payFactor": 1.2,
     "sector": "security"
@@ -1297,7 +1298,8 @@
     "id": "P_judgeSupreme",
     "name": "Суддя Верховного Суду",
     "requires": [
-      "P_judgeAppeal"
+      "P_judgeAppeal",
+      "judgeSupremeSk"
     ],
     "payFactor": 4.0,
     "payLike": "P_law",
@@ -1572,8 +1574,7 @@
     "id": "P_guardShop",
     "name": "Охоронець у супермаркеті",
     "requires": [
-      "fit",
-      "comm"
+      "guardLic"
     ],
     "payFactor": 0.6,
     "expYears": 2,
@@ -1807,8 +1808,7 @@
     "id": "P_callc",
     "name": "Оператор кол-центру",
     "requires": [
-      "comm",
-      "pc"
+      "callScripts"
     ],
     "payFactor": 0.6,
     "expYears": 1,
@@ -1963,8 +1963,8 @@
     "id": "P_taxidisp",
     "name": "Диспетчер таксі",
     "requires": [
-      "comm",
-      "pc"
+      "callScripts",
+      "geog9"
     ],
     "payFactor": 0.6,
     "expYears": 3,
@@ -2489,7 +2489,7 @@
     "id": "P_partyAnim",
     "name": "Аніматор на святах",
     "requires": [
-      "comm",
+      "hostSk",
       "fit"
     ],
     "payFactor": 0.55,
@@ -3129,7 +3129,7 @@
     "id": "P_cashier",
     "name": "Продавець-касир",
     "requires": [
-      "math9",
+      "cashOps",
       "comm"
     ],
     "payFactor": 0.65,
@@ -3140,7 +3140,7 @@
     "id": "P_waiter",
     "name": "Офіціант",
     "requires": [
-      "comm",
+      "waiterSk",
       "fit"
     ],
     "payFactor": 0.6,
@@ -3721,7 +3721,8 @@
     "id": "P_editor",
     "name": "Редактор",
     "requires": [
-      "P_journ"
+      "P_journ",
+      "editing"
     ],
     "payFactor": 1.1,
     "expYears": 3,
@@ -3849,7 +3850,8 @@
     "id": "P_shipAuto",
     "name": "Інженер суднової автоматики",
     "requires": [
-      "P_eto"
+      "P_eto",
+      "shipControl"
     ],
     "payFactor": 1.6,
     "sector": "it"
@@ -4585,7 +4587,7 @@
     "name": "Старший касир",
     "requires": [
       "P_cashier",
-      "cashOps"
+      "inventory"
     ],
     "payFactor": 0.75,
     "payLike": "P_cashier",
@@ -4867,7 +4869,8 @@
     "id": "P_coyCmd",
     "name": "Командир роти",
     "requires": [
-      "P_officer"
+      "P_officer",
+      "coyCourse"
     ],
     "payFactor": 1.7,
     "payLike": "P_officer",
@@ -5018,7 +5021,8 @@
     "id": "P_fireStation",
     "name": "Начальник пожежної частини",
     "requires": [
-      "P_fireWatch"
+      "P_fireWatch",
+      "fireStationMgmt"
     ],
     "payFactor": 1.6,
     "payLike": "P_fire",

@@ -2323,6 +2323,42 @@
   "judgeAppealSk": [
    "Appeal court selection",
    "Qualification assessment, review of your own judgments, interviews with the judicial councils"
+  ],
+  "opsMgmt": [
+   "Running an alarm monitoring centre",
+   "Operator rotas, working with response teams and the police, alarm analysis, client contracts"
+  ],
+  "judgeSupremeSk": [
+   "Supreme Court selection",
+   "Qualification assessment, a cassation-level practical task, interview with the High Council of Justice"
+  ],
+  "editing": [
+   "Editing and running a publication",
+   "Planning issues, editing other people's copy, editorial standards, working with authors"
+  ],
+  "shipControl": [
+   "Ship control systems",
+   "Integrated ship systems, onboard PLCs and SCADA, remote engine control, class society requirements"
+  ],
+  "coyCourse": [
+   "Company commander course",
+   "Planning company operations, logistics, unit training, leading soldiers"
+  ],
+  "fireStationMgmt": [
+   "Running a fire station",
+   "Station readiness, vehicles and supplies, duty rotas, working with local authorities"
+  ],
+  "callScripts": [
+   "Call centre agent skills",
+   "Call scripts, CRM and telephony, handling objections, staying calm under pressure"
+  ],
+  "waiterSk": [
+   "Table service",
+   "Service standards, menu and serving, POS terminals, etiquette and handling complaints"
+  ],
+  "hostSk": [
+   "Event hosting and entertaining",
+   "Party scripts, games for children and adults, costumes, working with a microphone and music"
   ]
  },
  "professions": {
