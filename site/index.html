@@ -64,7 +64,7 @@ svg.zoomed .sl,.node.got .sl,.node.need .sl,.node.goal .sl,.node:hover .sl,.node
 .col{fill:var(--mute);font:400 12px "Russo One",sans-serif}
 .zoomBtns{position:absolute;right:12px;top:12px;display:flex;gap:6px}
 .zoomBtns button{min-width:44px;padding:0 10px;background:var(--panel)}
-.viewSel{position:absolute;right:12px;top:64px;display:flex;flex-direction:column;gap:4px;align-items:flex-end;font-size:13px;color:var(--mute);z-index:2}.viewSel select{background:var(--panel);font-size:15px;padding:6px 8px;border-radius:10px}.sphCtl .spin{display:flex;align-items:center;gap:6px;background:color-mix(in srgb,var(--panel) 88%,transparent);padding:4px 8px;border-radius:10px;color:var(--ink);font-size:13px}.sphCtl .spin input{width:120px}.secTog{display:flex;gap:6px;align-items:center;font-size:14px;color:var(--ink)}.secTog input{width:18px;height:18px}.secLeg{display:grid;grid-template-columns:auto auto;gap:2px 10px;background:color-mix(in srgb,var(--panel) 88%,transparent);padding:6px 8px;border-radius:10px;font-size:12px;color:var(--ink)}.secLeg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.viewSel{position:absolute;right:12px;top:64px;display:flex;flex-direction:column;gap:4px;align-items:flex-end;font-size:13px;color:var(--mute);z-index:2}.viewSel select{background:var(--panel);font-size:15px;padding:6px 8px;border-radius:10px}.sphCtl .spin{display:flex;align-items:center;gap:6px;background:color-mix(in srgb,var(--panel) 88%,transparent);padding:4px 8px;border-radius:10px;color:var(--ink);font-size:13px}.sphCtl .spin input{width:120px}.secLeg[hidden],.viewSel [hidden]{display:none!important}.rotBox{display:flex;gap:6px}.rotBox button{background:var(--panel);min-height:36px;padding:0 10px;font-size:15px}.secTog{display:flex;gap:6px;align-items:center;font-size:14px;color:var(--ink)}.secTog input{width:18px;height:18px}.secLeg{display:grid;grid-template-columns:auto auto;gap:2px 10px;background:color-mix(in srgb,var(--panel) 88%,transparent);padding:6px 8px;border-radius:10px;font-size:12px;color:var(--ink)}.secLeg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
 .hint{font-size:13px;color:var(--mute);padding:6px 0 0}
 .cmp{padding-bottom:40px}.cmp h2{font-size:24px;margin-bottom:6px}
 .cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:8px}
@@ -83,7 +83,7 @@ svg.zoomed .sl,.node.got .sl,.node.need .sl,.node.goal .sl,.node:hover .sl,.node
 </style>
 <section id="sphereBox" hidden><canvas id="sphere"></canvas><div id="tip"></div><div class="zoomBtns"><button id="sIn" aria-label="+" data-ia="aria-label:zIn,title:zIn">+</button><button id="sOut" aria-label="−" data-ia="aria-label:zOut,title:zOut">−</button><button class="fullBtn" data-i="fullOn">На весь экран</button></div><div class="viewSel sphCtl"><label id="spinL" class="spin"><span data-i="spin">Скорость вращения</span> <input id="spin" data-ia="aria-label:spinT" type="range" min="0" max="3" step="0.25" value="1" aria-label="Скорость вращения сферы"><output id="spinV">1×</output></label><label id="spin2L" class="spin"><span data-i="spin2">Вращение по горизонтали</span> <input id="spin2" type="range" min="0" max="3" step="0.25" value="0"><output id="spin2V"></output></label><label id="fadeL" class="spin"><span data-i="fade">Видимость остального</span> <input id="fade" data-ia="aria-label:fadeT" type="range" min="0" max="100" step="5" value="10" aria-label="Видимость навыков вне пути к цели"><output id="fadeV">10%</output></label><span class="secTog"><input type="checkbox" class="secOnX" id="secOn2"> <label for="secOn2" data-i="secOn">Цвета по сферам</label></span><span class="secLeg secLegX" hidden></span></div></section>
 <section class="board">
-  <canvas id="treeC" data-ia="aria-label:treeAria" aria-label="Древо навыков: в центре база, по краю профессии. Отмечать навыки можно и кнопкой «Мои навыки»."></canvas><div id="ttip" class="ttip"></div><div class="zoomBtns"><button id="zIn" aria-label="Приблизить" data-ia="aria-label:zIn,title:zIn">+</button><button id="zOut" aria-label="Отдалить" data-ia="aria-label:zOut,title:zOut">−</button><button id="zFit" data-i="zFit">Вписать</button><button class="fullBtn" data-i="fullOn">На весь экран</button></div><label class="viewSel"><span data-i="rings">Круги профессий</span><select id="ringSel"><option value="pay" data-i="ringPay">по зарплате</option><option value="career" data-i="ringCareer">по карьере</option><option value="study" data-i="ringStudy">по годам учёбы</option><option value="near" data-i="ringNear">насколько близко ко мне</option></select><span class="secTog"><input type="checkbox" class="secOnX" id="secOn"> <label for="secOn" data-i="secOn">Цвета по сферам</label></span><span id="secLeg" class="secLeg secLegX" hidden></span></label>
+  <canvas id="treeC" data-ia="aria-label:treeAria" aria-label="Древо навыков: в центре база, по краю профессии. Отмечать навыки можно и кнопкой «Мои навыки»."></canvas><div id="ttip" class="ttip"></div><div class="zoomBtns"><button id="zIn" aria-label="Приблизить" data-ia="aria-label:zIn,title:zIn">+</button><button id="zOut" aria-label="Отдалить" data-ia="aria-label:zOut,title:zOut">−</button><button id="zFit" data-i="zFit">Вписать</button><button class="fullBtn" data-i="fullOn">На весь экран</button></div><label class="viewSel"><span data-i="rings">Круги профессий</span><select id="ringSel"><option value="pay" data-i="ringPay">по зарплате</option><option value="career" data-i="ringCareer">по карьере</option><option value="study" data-i="ringStudy">по годам учёбы</option><option value="near" data-i="ringNear">насколько близко ко мне</option></select><span class="rotBox"><button id="rotL" data-ia="title:rotL" title="Повернуть влево">⟲</button><button id="rotR" data-ia="title:rotR" title="Повернуть вправо">⟳</button><button id="rotPath" data-i="rotPath">Путь слева направо</button></span><span class="secTog"><input type="checkbox" class="secOnX" id="secOn"> <label for="secOn" data-i="secOn">Цвета по сферам</label></span><span id="secLeg" class="secLeg secLegX" hidden></span></label>
 </section>
 <div class="controls">
 <div class="wrap">
@@ -165,7 +165,7 @@ const cols=['Школа','Старшие классы','Техникум / ко�
 const colName=i=>i>maxD?(['Профессии','Карьерный рост','Вершина карьеры'][i-maxD-1]||''):(cols[i]||'Мастерство');
 const byCol=[];N.forEach(n=>(byCol[n.d]??=[]).push(n));
 // radial layout: base skills in the centre, professions on the outer ring
-const TAU=Math.PI*2,pol=(a,r)=>[r*Math.cos(a),r*Math.sin(a)],f1=v=>Math.round(v*10)/10;
+let ROT=0;const TAU=Math.PI*2,pol=(a,r)=>[r*Math.cos(a+ROT),r*Math.sin(a+ROT)],f1=v=>Math.round(v*10)/10;
 const deep=x=>x.req.length?M[[...x.req].sort((a,b)=>(M[b].prof-M[a].prof)||(M[b].d-M[a].d))[0]]:null;
 const keyOf=n=>{const k=[];let x=n;while(x){k.unshift(x.name);x=deep(x)}return k.join(' / ')};
 const RP=N.filter(n=>n.prof).map(n=>({n,k:keyOf(n)})).sort((a,b)=>a.k.localeCompare(b.k,LANG)).map(o=>o.n);
@@ -311,7 +311,7 @@ function treeDraw(){
  const pfs=Math.max(4,Math.min(12,TAU*R0*k/RP.length*.85));
  g.lineJoin='round';
  for(const{n,x,y}of vis){if(!n.prof)continue;const on=path.has(n.id),hi=on||got.has(n.id);if(moving&&!hi)continue;if(pfs*(st.txt??1)<5&&!on&&n!==tHover)continue;
-  const TS=st.txt??1,PS=st.ptxt??1,fs=(n.id===st.goal?Math.max(14,pfs):hi?Math.max(11,pfs):pfs)*(hi?PS:TS),left=Math.cos(n.a)<0,ang=left?n.a+Math.PI:n.a;
+  const TS=st.txt??1,PS=st.ptxt??1,fs=(n.id===st.goal?Math.max(14,pfs):hi?Math.max(11,pfs):pfs)*(hi?PS:TS),na=n.a+ROT,left=Math.cos(na)<0,ang=left?na+Math.PI:na;
   g.save();g.translate(x,y);g.rotate(ang);g.textAlign=left?'right':'left';g.textBaseline='middle';g.font=(on?'700 ':'500 ')+fs+'px Rubik,sans-serif';g.globalAlpha=foc&&!on?.22:1;
   const tx=left?-12:12;g.lineWidth=3;g.strokeStyle=Cc.panel;g.strokeText(n.name,tx,0);g.fillStyle=got.has(n.id)?Cc.got:on?Cc.goal:Cc.ink;g.fillText(n.name,tx,0);g.restore()}
  // skill labels with collision avoidance in screen space
@@ -344,6 +344,10 @@ tc.addEventListener('pointerleave',()=>{if(!ptrs.size){tHover=null;ttip.style.di
 document.getElementById('zIn').addEventListener('click',()=>zoomAt(1.4,tc.clientWidth/2,tc.clientHeight/2));
 document.getElementById('zOut').addEventListener('click',()=>zoomAt(1/1.4,tc.clientWidth/2,tc.clientHeight/2));
 document.getElementById('zFit').addEventListener('click',()=>{fitTree();nudge()});
+function setRot(r){ROT=((r%TAU)+TAU)%TAU;st.rot=ROT;save();N.forEach(n=>{[n.x,n.y]=pol(n.a,n.r)});nudge()}
+document.getElementById('rotL').addEventListener('click',()=>setRot(ROT-Math.PI/12));
+document.getElementById('rotR').addEventListener('click',()=>setRot(ROT+Math.PI/12));
+document.getElementById('rotPath').addEventListener('click',()=>{const gl=M[st.goal];if(!gl){msg(T('rotNoGoal'));return}setRot(-gl.a);const W=tc.clientWidth,H=tc.clientHeight;cam.k=Math.max(.05,Math.min(14,W*.7/Math.max(200,gl.r)));cam.x=gl.r*.5;cam.y=0;nudge()});
 new ResizeObserver(()=>reqTree()).observe(tc);
 document.getElementById('profs').addEventListener('click',e=>{const r=e.target.closest('[data-goal]');if(r){const g=r.dataset.goal,off=st.goal===g;set(()=>st.goal=off?'':g);msg(off?T('goalOff'):T('goalSet',{name:M[g].name}))}});
 document.getElementById('goal').addEventListener('change',e=>set(()=>st.goal=e.target.value));
@@ -422,7 +426,7 @@ const fadeI=document.getElementById('fade'),fadeV=document.getElementById('fadeV
 document.getElementById('tTree').addEventListener('click',()=>view('tree'));
 document.getElementById('tSphere').addEventListener('click',()=>view('sphere'));
 const ro=new ResizeObserver(()=>{if(!raf)sphereDraw()});ro.observe(cv);
-const start=d=>{if(d&&d.got){st=d;if(st.country&&!C[st.country])st.country='';st.got=st.got.filter(i=>M[i]);if(st.goal&&!M[st.goal])st.goal=''}pickAny();layoutRings();draw()};
+const start=d=>{if(d&&d.got){st=d;if(st.country&&!C[st.country])st.country='';st.got=st.got.filter(i=>M[i]);if(st.goal&&!M[st.goal])st.goal=''}ROT=+st.rot||0;N.forEach(n=>{[n.x,n.y]=pol(n.a,n.r)});pickAny();layoutRings();draw()};
 h?.ready?h.ready(start):start(h?.data??null);
 if(st.view==='sphere')view('sphere');
 }
