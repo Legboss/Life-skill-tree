@@ -168,8 +168,14 @@ const byCol=[];N.forEach(n=>(byCol[n.d]??=[]).push(n));
 let ROT=0;const TAU=Math.PI*2,pol=(a,r)=>[r*Math.cos(a+ROT),r*Math.sin(a+ROT)],f1=v=>Math.round(v*10)/10;
 const deep=x=>x.req.length?M[[...x.req].sort((a,b)=>(M[b].prof-M[a].prof)||(M[b].d-M[a].d))[0]]:null;
 const keyOf=n=>{const k=[];let x=n;while(x){k.unshift(x.name);x=deep(x)}return k.join(' / ')};
-const RP=N.filter(n=>n.prof).map(n=>({n,k:keyOf(n)})).sort((a,b)=>a.k.localeCompare(b.k,LANG)).map(o=>o.n);
-RP.forEach((n,i)=>n.a=-Math.PI/2+TAU*i/RP.length);
+// professions grouped: each sector gets its own wedge (related sectors side by side), career ladders inside a sector stay adjacent
+const SORD=['it','security','law','business','service','transport','engineering','build','agro','science','medicine','education','creative'];
+const RP=[];{const PF=N.filter(n=>n.prof),K=new Map(PF.map(n=>[n.id,keyOf(n)])),kids=new Map(),roots=[],cmp=(a,b)=>K.get(a.id).localeCompare(K.get(b.id),LANG);
+ PF.forEach(n=>{const ps=[...n.base,...(n.any||[])].map(i=>M[i]).filter(x=>x&&x.prof&&x.sec===n.sec).sort((a,b)=>b.d-a.d);if(ps[0])(kids.get(ps[0].id)??kids.set(ps[0].id,[]).get(ps[0].id)).push(n);else roots.push(n)});
+ const size=new Map(),sz=n=>size.get(n.id)??(size.set(n.id,1+(kids.get(n.id)||[]).reduce((t,c)=>t+sz(c),0)),size.get(n.id));
+ const seen=new Set(),walk=n=>{if(seen.has(n.id))return;seen.add(n.id);RP.push(n);(kids.get(n.id)||[]).sort((a,b)=>sz(a)-sz(b)||cmp(a,b)).forEach(walk)};
+ SORD.forEach(sc=>roots.filter(n=>n.sec===sc).sort(cmp).forEach(walk));PF.forEach(walk);
+ const GAP=2,secs=new Set(RP.map(n=>n.sec)).size,step=TAU/(RP.length+GAP*secs);let pos=0,prev=null;RP.forEach(n=>{if(prev!==null&&n.sec!==prev)pos+=GAP;prev=n.sec;n.a=-Math.PI/2+step*(pos+GAP/2);pos++})}
 {const acc={};RP.forEach(p=>{const seen=new Set();const go=id=>{if(seen.has(id))return;seen.add(id);(acc[id]??=[]).push(p.a);M[id].req.forEach(go)};p.req.forEach(go)});
  N.filter(n=>!n.prof).forEach(n=>{const L=acc[n.id]||[0];const sx=L.reduce((t,a)=>t+Math.cos(a),0),sy=L.reduce((t,a)=>t+Math.sin(a),0);n.a=Math.atan2(sy,sx)})}
 const ringCnt=[];N.filter(n=>!n.prof).forEach(n=>ringCnt[n.lv]=(ringCnt[n.lv]||0)+1);
