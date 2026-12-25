@@ -169,13 +169,16 @@ let ROT=0;const TAU=Math.PI*2,pol=(a,r)=>[r*Math.cos(a+ROT),r*Math.sin(a+ROT)],f
 const deep=x=>x.req.length?M[[...x.req].sort((a,b)=>(M[b].prof-M[a].prof)||(M[b].d-M[a].d))[0]]:null;
 const keyOf=n=>{const k=[];let x=n;while(x){k.unshift(x.name);x=deep(x)}return k.join(' / ')};
 // professions grouped: each sector gets its own wedge (related sectors side by side), career ladders inside a sector stay adjacent
-const SORD=['it','security','law','business','service','transport','engineering','build','agro','science','medicine','education','creative'];
+const COL={},SECMID={},SORD=['it','security','law','business','service','transport','engineering','build','agro','science','medicine','education','creative'];
 const RP=[];{const PF=N.filter(n=>n.prof),K=new Map(PF.map(n=>[n.id,keyOf(n)])),kids=new Map(),roots=[],cmp=(a,b)=>K.get(a.id).localeCompare(K.get(b.id),LANG);
  PF.forEach(n=>{const ps=[...n.base,...(n.any||[])].map(i=>M[i]).filter(x=>x&&x.prof&&x.sec===n.sec).sort((a,b)=>b.d-a.d);if(ps[0])(kids.get(ps[0].id)??kids.set(ps[0].id,[]).get(ps[0].id)).push(n);else roots.push(n)});
  const size=new Map(),sz=n=>size.get(n.id)??(size.set(n.id,1+(kids.get(n.id)||[]).reduce((t,c)=>t+sz(c),0)),size.get(n.id));
  const seen=new Set(),walk=n=>{if(seen.has(n.id))return;seen.add(n.id);RP.push(n);(kids.get(n.id)||[]).sort((a,b)=>sz(a)-sz(b)||cmp(a,b)).forEach(walk)};
  SORD.forEach(sc=>roots.filter(n=>n.sec===sc).sort(cmp).forEach(walk));PF.forEach(walk);
- const GAP=2,secs=new Set(RP.map(n=>n.sec)).size,step=TAU/(RP.length+GAP*secs);let pos=0,prev=null;RP.forEach(n=>{if(prev!==null&&n.sec!==prev)pos+=GAP;prev=n.sec;n.a=-Math.PI/2+step*(pos+GAP/2);pos++})}
+ const GAP=2,secs=new Set(RP.map(n=>n.sec)).size,step=TAU/(RP.length+GAP*secs);let pos=0,prev=null;const TOT=RP.length+GAP*secs,sp={};RP.forEach(n=>{if(prev!==null&&n.sec!==prev)pos+=GAP;prev=n.sec;const q=pos+GAP/2;n.a=-Math.PI/2+step*q;(sp[n.sec]??=[]).push(q);pos++});
+ // smooth colour wheel: hue follows the angle, so neighbouring sectors blend into each other
+ const it0=sp.it?(sp.it[0]+sp.it.at(-1))/2:0,hue=q=>((215+360*(q-it0)/TOT)%360+360)%360,hc=q=>`hsl(${hue(q).toFixed(0)} 72% 55%)`;
+ RP.forEach(n=>COL[n.id]=hc(n.a/step+Math.PI/2/step));for(const k in sp)SECMID[k]=hc((sp[k][0]+sp[k].at(-1))/2)}
 {const acc={};RP.forEach(p=>{const seen=new Set();const go=id=>{if(seen.has(id))return;seen.add(id);(acc[id]??=[]).push(p.a);M[id].req.forEach(go)};p.req.forEach(go)});
  N.filter(n=>!n.prof).forEach(n=>{const L=acc[n.id]||[0];const sx=L.reduce((t,a)=>t+Math.cos(a),0),sy=L.reduce((t,a)=>t+Math.sin(a),0);n.a=Math.atan2(sy,sx)})}
 const ringCnt=[];N.filter(n=>!n.prof).forEach(n=>ringCnt[n.lv]=(ringCnt[n.lv]||0)+1);
@@ -312,7 +315,7 @@ function treeDraw(){
  // nodes
  const vis=[];for(const n of N){const x=X(n.x),y=Y(n.y);if(x<-250||y<-250||x>W+250||y>H+250)continue;const imp=got.has(n.id)||need.has(n.id)||open(n)||path.has(n.id);if(moving&&!n.prof&&!imp)continue;vis.push({n,x,y})}
  for(const{n,x,y}of vis){const r=n.prof?6:4.5,dim=foc&&!path.has(n.id);g.globalAlpha=dim?.22:1;g.beginPath();g.arc(x,y,r,0,TAU);
-  const isG=got.has(n.id),isN=need.has(n.id),isO=open(n);g.fillStyle=isG?Cc.got:isN?Cc.goal:(n.prof?(st.secOn&&SECC[n.sec]?SECC[n.sec]:Cc.panel):Cc.bg);g.fill();g.lineWidth=isN?3:isO?2.5:n.prof?2:1.5;g.strokeStyle=isG?Cc.got:isN?Cc.goal:isO?Cc.open:Cc.mute;g.stroke();
+  const isG=got.has(n.id),isN=need.has(n.id),isO=open(n);g.fillStyle=isG?Cc.got:isN?Cc.goal:(n.prof?(st.secOn&&COL[n.id]?COL[n.id]:Cc.panel):Cc.bg);g.fill();g.lineWidth=isN?3:isO?2.5:n.prof?2:1.5;g.strokeStyle=isG?Cc.got:isN?Cc.goal:isO?Cc.open:Cc.mute;g.stroke();
   if(n.id===st.goal){g.globalAlpha=1;g.lineWidth=2.5;g.strokeStyle=Cc.goal;g.beginPath();g.arc(x,y,13,0,TAU);g.stroke()}}
  // profession labels: radial, size follows spacing
  const pfs=Math.max(4,Math.min(12,TAU*R0*k/RP.length*.85));
@@ -404,7 +407,7 @@ function sphereDraw(){
   g.strokeStyle=st2==='got'?C1.got:st2==='need'?C1.goal:C1.line;g.globalAlpha=on?.95:(st2?.9:.18+.12*(a.z+b.z))*(focus?F:1);g.lineWidth=on?2.5:1;g.beginPath();g.moveTo(a.x,a.y);g.lineTo(b.x,b.y);g.stroke()}));
  g.globalAlpha=1;proj=Object.values(P).sort((a,b)=>a.z-b.z);
  const open=n=>!got.has(n.id)&&n.req.every(r=>got.has(r));
- const L=[];for(const q of proj){const n=q.n,inP=path.has(n.id),dim=focus&&!inP,s=(n.prof?6.5:3.8)*q.f*Math.sqrt(zoom)*(inP?1.35:1),c=got.has(n.id)?C1.got:inP?C1.goal:(st.secOn&&n.prof&&SECC[n.sec])?SECC[n.sec]:open(n)?C1.open:C1.mute;
+ const L=[];for(const q of proj){const n=q.n,inP=path.has(n.id),dim=focus&&!inP,s=(n.prof?6.5:3.8)*q.f*Math.sqrt(zoom)*(inP?1.35:1),c=got.has(n.id)?C1.got:inP?C1.goal:(st.secOn&&n.prof&&COL[n.id])?COL[n.id]:open(n)?C1.open:C1.mute;
   g.globalAlpha=inP?1:(.35+.65*(q.z+1)/2)*(dim?F:1);g.fillStyle=c;g.beginPath();g.arc(q.x,q.y,s,0,7);g.fill();if(n.id===st.goal){g.globalAlpha=1;g.strokeStyle=C1.goal;g.lineWidth=2.5;g.beginPath();g.arc(q.x,q.y,s+6,0,7);g.stroke()}
   if(inP?q.z>-.7:((!focus||F>=.5)&&n.prof&&q.z>-.1)||n===hover)L.push({n,q,s,inP})}
  g.globalAlpha=1;g.textAlign='center';g.lineJoin='round';const pri=o=>(o.n.id===st.goal?4:o.inP?3:o.n===hover?2:0)+(o.q.z+1)/4;L.sort((a,b)=>pri(b)-pri(a));const placed=[],out=[];
@@ -426,7 +429,7 @@ function view(v){const sp=v==='sphere';box.hidden=!sp;board.hidden=sp;document.g
  document.getElementById('tabHint').textContent=sp?T('sphereHint'):'';st.view=v;save();if(!sp)reqTree();document.getElementById('spinL').hidden=!sp;document.getElementById('spin2L').hidden=!sp;document.getElementById('fadeL').hidden=!sp;if(sp&&!raf)loop()}
 {const s2=document.getElementById('spin2'),v2=document.getElementById('spin2V');const sh=()=>{s2.value=st.spin2??0;v2.textContent=(+s2.value?s2.value+'×':T('stop'))};s2.addEventListener('input',()=>{st.spin2=+s2.value;sh();save()});sh()}
 const spinI=document.getElementById('spin'),spinV=document.getElementById('spinV');const showSpin=()=>{spinI.value=st.spin??1;spinV.textContent=(+spinI.value?spinI.value+'×':T('stop'))};spinI.addEventListener('input',()=>{st.spin=+spinI.value;showSpin();save()});showSpin();
-{const sos=[...document.querySelectorAll('.secOnX')],legs=[...document.querySelectorAll('.secLegX')];const showLeg=()=>{sos.forEach(x=>x.checked=!!st.secOn);legs.forEach(l=>{l.hidden=!st.secOn;l.innerHTML=SECS.map(k=>`<span><i style="background:${SECC[k]}"></i>${esc(T('sec_'+k))}</span>`).join('')})};showLeg();sos.forEach(so=>so.addEventListener('change',()=>{set(()=>st.secOn=so.checked);showLeg();if(!raf)sphereDraw()}))}
+{const sos=[...document.querySelectorAll('.secOnX')],legs=[...document.querySelectorAll('.secLegX')];const showLeg=()=>{sos.forEach(x=>x.checked=!!st.secOn);legs.forEach(l=>{l.hidden=!st.secOn;l.innerHTML=SORD.filter(k=>SECMID[k]).map(k=>`<span><i style="background:${SECMID[k]}"></i>${esc(T('sec_'+k))}</span>`).join('')})};showLeg();sos.forEach(so=>so.addEventListener('change',()=>{set(()=>st.secOn=so.checked);showLeg();if(!raf)sphereDraw()}))}
 {const rs=document.getElementById('ringSel');rs.value=st.rings||'pay';rs.addEventListener('change',()=>set(()=>st.rings=rs.value))}
 for(const[id,key]of[['txtS','txt'],['ptxtS','ptxt']]){const el=document.getElementById(id),out=document.getElementById(id.replace('S','V'));const show=()=>{el.value=st[key]??1;out.textContent=Math.round(el.value*100)+'%'};el.addEventListener('input',()=>{st[key]=+el.value;show();save();reqTree();if(!raf)sphereDraw()});show()}
 const fadeI=document.getElementById('fade'),fadeV=document.getElementById('fadeV');const showFade=()=>{fadeI.value=st.fade??10;fadeV.textContent=fadeI.value+'%'};fadeI.addEventListener('input',()=>{st.fade=+fadeI.value;showFade();save();if(!raf)sphereDraw()});showFade();
