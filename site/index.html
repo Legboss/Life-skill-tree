@@ -238,6 +238,8 @@ function needSet(goal,got){const s=new Set();const go=id=>{if(got.has(id)||s.has
 function order(set){return N.filter(n=>set.has(n.id)).sort((a,b)=>a.d-b.d)}
 
 const tc=document.getElementById('treeC'),ttip=document.getElementById('ttip');let treeState=null;
+// path colour adapts to the goal's sector: opposite hue on the colour wheel, so the path stands out from the professions around it
+let GKEY='';function syncGoalCol(){const de=document.documentElement,c=st.secOn&&st.goal&&COL[st.goal],dk=matchMedia('(prefers-color-scheme:dark)').matches,k=c?c+dk:'';if(k===GKEY)return;GKEY=k;if(!c){de.style.removeProperty('--goal');return}de.style.removeProperty('--goal');const dark=dk,h=(+c.match(/hsl\((\d+)/)[1]+180)%360;de.style.setProperty('--goal',`hsl(${h} ${dark?85:80}% ${dark?66:38}%)`)}
 function draw(){
  const got=new Set(st.got),need=st.goal?needSet(st.goal,got):new Set();
  const open=n=>!got.has(n.id)&&n.req.every(r=>got.has(r));
@@ -301,7 +303,7 @@ function treeDraw(){
  if(!cam)fitTree();const g=tc.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);
  const{got,need,open}=treeState,k=cam.k,cx=W/2-cam.x*k,cy=H/2-cam.y*k,X=x=>cx+x*k,Y=y=>cy+y*k;
  const path=new Set();if(st.goal&&M[st.goal]){const go=x=>{if(path.has(x))return;path.add(x);M[x].req.forEach(go)};go(st.goal)}const foc=path.size>0;
- const Cc={got:col('--got'),open:col('--open'),goal:col('--goal'),line:col('--line'),ink:col('--ink'),mute:col('--mute'),bg:col('--bg'),panel:col('--panel')};
+ syncGoalCol();const Cc={got:col('--got'),open:col('--open'),goal:col('--goal'),line:col('--line'),ink:col('--ink'),mute:col('--mute'),bg:col('--bg'),panel:col('--panel')};
  // rings
  const ringBoxes=[],profLab=[];
  g.setLineDash([2,6]);g.strokeStyle=Cc.line;g.globalAlpha=.6;g.lineWidth=1;for(const r of [...ringR,...Array.from({length:PRN},(_,i)=>R0+PRG*i).filter((_,i)=>RLAB[i]||i===0)]){g.beginPath();g.arc(cx,cy,r*k,0,TAU);g.stroke()}g.setLineDash([]);
@@ -401,7 +403,7 @@ function sphereDraw(){
  const R=Math.min(W,H)*.4*zoom,cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch);
  const got=new Set(st.got),need=st.goal?needSet(st.goal,got):new Set();
  const P={};N.forEach(n=>{let[x,y,z]=n.p;[x,z]=[x*cy-z*sy,x*sy+z*cy];[y,z]=[y*cp-z*sp,y*sp+z*cp];const f=3/(3-z);P[n.id]={x:W/2+x*R*f,y:H/2+y*R*f,z,f,n}});
- const C1={got:col('--got'),open:col('--open'),goal:col('--goal'),line:col('--line'),ink:col('--ink'),mute:col('--mute')};
+ syncGoalCol();const C1={got:col('--got'),open:col('--open'),goal:col('--goal'),line:col('--line'),ink:col('--ink'),mute:col('--mute')};
  const path=new Set();if(st.goal&&M[st.goal]){const go=x=>{if(path.has(x))return;path.add(x);M[x].req.forEach(go)};go(st.goal)}const focus=path.size>0,bg=col('--bg'),F=Math.max(0,Math.min(1,(st.fade??10)/100));
  N.forEach(n=>(n.any?[...n.base,...n.any]:n.req).forEach(r=>{const a=P[r],b=P[n.id],on=path.has(r)&&path.has(n.id);const st2=on?(got.has(r)&&got.has(n.id)?'got':'need'):(!focus&&got.has(r)&&got.has(n.id)?'got':'');
   g.strokeStyle=st2==='got'?C1.got:st2==='need'?C1.goal:C1.line;g.globalAlpha=on?.95:(st2?.9:.18+.12*(a.z+b.z))*(focus?F:1);g.lineWidth=on?2.5:1;g.beginPath();g.moveTo(a.x,a.y);g.lineTo(b.x,b.y);g.stroke()}));
