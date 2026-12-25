@@ -294,8 +294,9 @@ function treeDraw(){
  const path=new Set();if(st.goal&&M[st.goal]){const go=x=>{if(path.has(x))return;path.add(x);M[x].req.forEach(go)};go(st.goal)}const foc=path.size>0;
  const Cc={got:col('--got'),open:col('--open'),goal:col('--goal'),line:col('--line'),ink:col('--ink'),mute:col('--mute'),bg:col('--bg'),panel:col('--panel')};
  // rings
+ const ringBoxes=[],profLab=[];
  g.setLineDash([2,6]);g.strokeStyle=Cc.line;g.globalAlpha=.6;g.lineWidth=1;for(const r of [...ringR,...Array.from({length:PRN},(_,i)=>R0+PRG*i).filter((_,i)=>RLAB[i]||i===0)]){g.beginPath();g.arc(cx,cy,r*k,0,TAU);g.stroke()}g.setLineDash([]);
- if(!moving){g.globalAlpha=1;g.fillStyle=Cc.mute;g.font='400 12px "Russo One",sans-serif';g.textAlign='center';ringR.forEach((r,d)=>g.fillText(LVN[d],cx,cy-r*k-8));for(let i=0;i<PRN;i++)g.fillText(RLAB[i]||'',cx,cy+(R0+PRG*i)*k+18)}
+ if(!moving){g.globalAlpha=1;g.fillStyle=Cc.mute;g.font='400 12px "Russo One",sans-serif';g.textAlign='center';const rl=(t,x,y)=>{if(!t)return;const w=g.measureText(t).width+8,b={x:x-w/2,y:y-13,w,h:16};if(ringBoxes.some(q=>b.x<q.x+q.w&&q.x<b.x+b.w&&b.y<q.y+q.h&&q.y<b.y+b.h))return;ringBoxes.push(b);g.fillText(t,x,y)};ringR.forEach((r,d)=>rl(LVN[d],cx,cy-r*k-8));for(let i=0;i<PRN;i++)rl(RLAB[i],cx,cy+(R0+PRG*i)*k+18)}
  // edges batched by style
  const bat={plain:new Path2D(),got:new Path2D(),need:new Path2D()};
  for(const n of N)for(const r of (n.any?[...n.base,...n.any]:n.req)){const a=M[r],on=path.has(r)&&path.has(n.id),gg=got.has(r)&&got.has(n.id),t=gg?'got':on?'need':'plain';if(moving&&t==='plain')continue;
@@ -313,15 +314,15 @@ function treeDraw(){
  for(const{n,x,y}of vis){if(!n.prof)continue;const on=path.has(n.id),hi=on||got.has(n.id);if(moving&&!hi)continue;if(pfs*(st.txt??1)<5&&!on&&n!==tHover)continue;
   const TS=st.txt??1,PS=st.ptxt??1,fs=(n.id===st.goal?Math.max(14,pfs):hi?Math.max(11,pfs):pfs)*(hi?PS:TS),na=n.a+ROT,left=Math.cos(na)<0,ang=left?na+Math.PI:na;
   g.save();g.translate(x,y);g.rotate(ang);g.textAlign=left?'right':'left';g.textBaseline='middle';g.font=(on?'700 ':'500 ')+fs+'px Rubik,sans-serif';g.globalAlpha=foc&&!on?.22:1;
-  const tx=left?-12:12;g.lineWidth=3;g.strokeStyle=Cc.panel;g.strokeText(n.name,tx,0);g.fillStyle=got.has(n.id)?Cc.got:on?Cc.goal:Cc.ink;g.fillText(n.name,tx,0);g.restore()}
+  const tx=left?-12:12;if(hi&&!moving){g.restore();profLab.push({n,x,y,f:fs,p:n.id===st.goal?7:on?5:3});continue}g.lineWidth=3;g.strokeStyle=Cc.panel;g.strokeText(n.name,tx,0);g.fillStyle=got.has(n.id)?Cc.got:on?Cc.goal:Cc.ink;g.fillText(n.name,tx,0);g.restore()}
  // skill labels with collision avoidance in screen space
  {const zoomed=k>.75,fs=Math.max(9,Math.min(12,9.5*k*1.2));const items=[];
   for(const o of vis){const n=o.n;if(n.prof)continue;const p=n.id===st.goal?5:need.has(n.id)||path.has(n.id)?4:got.has(n.id)?3:open(n)?2:n===tHover?6:zoomed?1:0;if(!p||(moving&&p<3))continue;items.push({...o,p})}
-  items.sort((a,b)=>b.p-a.p);const placed=[];g.textAlign='center';g.textBaseline='alphabetic';
-  for(const o of items){const n=o.n,bold=o.p>=3,f=fs*(o.p>=3&&o.p<6?(st.ptxt??1):(st.txt??1));g.font=(bold?'600 ':'500 ')+f+'px Rubik,sans-serif';const w=g.measureText(n.name).width+6,h=f+4;let pos=null,px=o.x,best=null,bo=1e18;
+  for(const q of profLab)items.push({n:q.n,x:q.x,y:q.y,p:q.p,pf:q.f});items.sort((a,b)=>b.p-a.p);const placed=[...ringBoxes];g.textAlign='center';g.textBaseline='alphabetic';
+  for(const o of items){const n=o.n,bold=o.p>=3,f=o.pf??fs*(o.p>=3&&o.p<6?(st.ptxt??1):(st.txt??1));g.font=(bold?'600 ':'500 ')+f+'px Rubik,sans-serif';const w=g.measureText(n.name).width+6,h=f+4;let pos=null,px=o.x,best=null,bo=1e18;
    const ov=b=>placed.reduce((t,q)=>{const ox=Math.min(b.x+b.w,q.x+q.w)-Math.max(b.x,q.x),oy=Math.min(b.y+b.h,q.y+q.h)-Math.max(b.y,q.y);return ox>0&&oy>0?t+ox*oy:t},0);
-   const hi=o.p>=3,dxs=hi?[0,w*.55+6,-(w*.55+6)]:[0];cand:for(let r=0;r<(hi?4:3);r++)for(const dx of dxs)for(const dy of [f+8+r*h,-9-r*h]){const b={x:o.x+dx-w/2,y:o.y+dy-f,w,h},v=ov(b);if(!v){pos=o.y+dy;px=o.x+dx;placed.push(b);break cand}if(v<bo){bo=v;best={b,y:o.y+dy,x:o.x+dx}}}
-   if(pos===null){if(o.p<4||o.p===6)continue;pos=best.y;px=best.x;placed.push(best.b)}
+   const hi=o.p>=3,dxs=hi?[0,w*.55+6,-(w*.55+6)]:[0],side=o.pf?[[w/2+12,f*.35],[-(w/2+12),f*.35]]:[];cand:for(let r=0;r<(hi?5:3);r++)for(const[dx,dy]of [...(r?[]:side),...side.map(([a,b])=>[a,b+(r%2?1:-1)*Math.ceil(r/2)*h]).filter(()=>r),...dxs.flatMap(dx=>[[dx,f+8+r*h],[dx,-9-r*h]])]){const b={x:o.x+dx-w/2,y:o.y+dy-f,w,h},v=ov(b);if(!v){pos=o.y+dy;px=o.x+dx;placed.push(b);break cand}if(v<bo){bo=v;best={b,y:o.y+dy,x:o.x+dx}}}
+   if(pos===null){if((o.p<4||o.p===6)&&!o.pf)continue;if(o.pf&&o.p<4)continue;pos=best.y;px=best.x;placed.push(best.b)}
    g.globalAlpha=foc&&!path.has(n.id)&&!got.has(n.id)?.4:1;g.lineWidth=3;g.strokeStyle=Cc.panel;g.strokeText(n.name,px,pos);g.fillStyle=got.has(n.id)?Cc.got:path.has(n.id)?Cc.goal:o.p===2?Cc.ink:Cc.mute;g.fillText(n.name,px,pos)}}
  g.globalAlpha=1;tProj=vis}
 let tProj=[];
