@@ -71,6 +71,19 @@ svg.zoomed .sl,.node.got .sl,.node.need .sl,.node.goal .sl,.node:hover .sl,.node
 .ctlCol [hidden]{display:none!important}
 .ctlCol .secTog{align-self:center}
 .ctlCol .secLeg{gap:0 10px;line-height:1.3;padding:4px 8px}
+.qzBtn{background:var(--goal);color:#fff;border-color:transparent;font-weight:600}
+.quiz{width:min(94vw,620px);max-height:90vh;border:1px solid var(--line);border-radius:16px;padding:20px 22px;background:var(--panel);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.quiz::backdrop{background:rgba(0,0,0,.45)}
+.quiz h2{margin:0 0 8px;font-size:20px}.quiz h3{margin:14px 0 10px;font-size:17px;line-height:1.35}.quiz p{margin:6px 0;line-height:1.45}
+.qzModes,.qzOpts.one,.qzRecs{display:flex;flex-direction:column;gap:8px}
+.qzOpts.many{display:flex;flex-wrap:wrap;gap:8px}
+.quiz button{min-height:40px;padding:6px 14px;text-align:left;font-size:15px}
+.qzOpts button[aria-pressed=true]{background:var(--got);color:#fff;border-color:transparent}
+.qzNav{display:flex;gap:8px;justify-content:flex-end;margin-top:16px;flex-wrap:wrap}.qzNav .pri{background:var(--goal);color:#fff;border-color:transparent}
+.qzTop{display:flex;align-items:center;gap:12px;font-size:13px;color:var(--mute)}.qzBar{flex:1;height:6px;border-radius:3px;background:var(--line);overflow:hidden}.qzBar i{display:block;height:100%;background:var(--got)}
+.qzHint{font-size:13px;color:var(--mute)}
+.qzRecs button{display:flex;flex-direction:column;align-items:flex-start;gap:2px}.qzRecs small{color:var(--mute);font-size:12px}
+.qzDirs{display:flex;gap:14px;flex-wrap:wrap}.qzDirs i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
 .rotBox{display:flex;flex-direction:column;align-items:stretch;gap:6px}.rotRow{display:flex;gap:6px;justify-content:center}.rotRow button{flex:1}.rotBox button{background:var(--panel);min-height:36px;padding:0 10px;font-size:15px}.secTog{display:flex;gap:6px;align-items:center;font-size:14px;color:var(--ink)}.secTog input{width:18px;height:18px}.secLeg{display:grid;grid-template-columns:auto;gap:2px 10px;background:color-mix(in srgb,var(--panel) 88%,transparent);padding:6px 8px;border-radius:10px;font-size:12px;color:var(--ink)}.secLeg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
 .hint{font-size:13px;color:var(--mute);padding:6px 0 0}
 .cmp{padding-bottom:40px}.cmp h2{font-size:24px;margin-bottom:6px}
@@ -110,6 +123,7 @@ svg.zoomed .sl,.node.got .sl,.node.need .sl,.node.goal .sl,.node:hover .sl,.node
     <select id="goal"></select>
     <button id="undo" title="Убрать цель: ничего не будет подсвечено" data-i="resetGoal" data-ia="title:resetGoalT">Сброс профессии</button>
     <button id="reset" title="Снять все зелёные отметки изученных навыков" data-i="clearAll" data-ia="title:clearAllT">Снять все отметки</button>
+    <button id="qzBtn" class="qzBtn" data-i="qz_btn">Анкета</button>
     <span id="msg" class="msg" role="status"></span>
   </div>
   <div class="legend">
@@ -144,6 +158,7 @@ ol li small{display:block;color:var(--mute);font-size:14px}ol li b{font-weight:5
   <div class="planCol"><h2 id="planH" data-i="plan">План к цели</h2><p class="pay" id="planPay"></p><p class="yrs" id="planYrs"></p><div id="plan"></div></div>
 </div>
 
+<dialog id="quiz" class="quiz"><div id="qzBody"></div></dialog>
 <script src="data.js"></script>
 <script>
 {
@@ -451,7 +466,57 @@ const ro=new ResizeObserver(()=>{if(!raf)sphereDraw()});ro.observe(cv);
 const start=d=>{if(d&&d.got){st=d;if(st.country&&!C[st.country])st.country='';st.got=st.got.filter(i=>M[i]);if(st.goal&&!M[st.goal])st.goal=''}ROT=+st.rot||0;N.forEach(n=>{[n.x,n.y]=pol(n.a,n.r)});pickAny();layoutRings();draw()};
 h?.ready?h.ready(start):start(h?.data??null);
 if(st.view==='sphere')view('sphere');
+// Questionnaire: three depths; answers are replayed from scratch each step, so "Back" is just dropping the last answer
+{const dlg=document.getElementById('quiz'),body=document.getElementById('qzBody'),PS=[...PRE.s9],P11=[...PRE.s11];
+const SECL=['it','security','law','business','service','transport','engineering','build','agro','science','medicine','education','creative'];
+const LIKE={people:['service','education','business','medicine'],tech:['it','engineering'],hands:['build','transport','engineering','agro'],num:['business','law','science'],art:['creative'],nature:['agro','science','medicine'],order:['security','law']};
+const FIX={simple:['edu','sec','like','yrs','eng','pc','drv','prio'],medium:['edu','sec','like','yrs','eng','pc','drv','prio'],deep:['edu','secK','eng','pc','drv']},CAP={simple:0,medium:30,deep:1e9};
+const Q={edu:{t:'one',o:['edu0','edu9','edu11','eduCol','eduUni']},sec:{t:'many',o:SECL.map(k=>'@'+k)},secK:{t:'many',o:SECL.map(k=>'@'+k)},like:{t:'many',o:Object.keys(LIKE).map(k=>'like'+k[0].toUpperCase()+k.slice(1))},yrs:{t:'one',o:['yrs1','yrs3','yrs6','yrsAny']},eng:{t:'one',o:['eng0','engA','engB','engC']},pc:{t:'one',o:['pc0','pc1','pc2','pc3']},drv:{t:'many',o:['drvB','drvCE','drvD']},prio:{t:'one',o:['prioPay','prioFast','prioMix']}};
+let mode=null,ans=[],sel=new Set(),CL=null,res=null;
+const clos=()=>CL??=Object.fromEntries(N.filter(n=>n.prof).map(p=>{const s=new Set(),go=x=>{if(s.has(x)||!M[x])return;s.add(x);const m=M[x];[...(m.prof?[...m.base,...(m.any||[])]:m.req)].forEach(go)};[...p.base,...(p.any||[])].forEach(go);return[p.id,s]}));
+const add=(g,id)=>{if(!M[id]||g.has(id))return;g.add(id);(M[id].prof?M[id].base:M[id].req).forEach(x=>add(g,x))};
+function replay(){const s={got:new Set(),asked:new Set(),secs:new Set(),likes:new Set(),yrs:'yrsAny',prio:'prioMix',n:0,skillQ:0},fx=FIX[mode];
+ ans.forEach((a,i)=>{const k=i<fx.length?fx[i]:null;s.n++;if(k==='edu'){if(a==='edu9')PS.forEach(x=>add(s.got,x));else if(a!=='edu0')P11.forEach(x=>add(s.got,x))}
+  else if(k==='sec'||k==='secK')a.forEach(x=>s.secs.add(x.slice(1)));else if(k==='like')a.forEach(x=>s.likes.add(x.slice(4).toLowerCase()));else if(k==='yrs')s.yrs=a;else if(k==='prio')s.prio=a;
+  else if(k==='eng'){if(a==='eng0')['eng','engB','lang2','icao4'].forEach(x=>s.got.delete(x));else if(a==='engA')s.got.delete('engB');else add(s.got,'engB')}
+  else if(k==='pc'){if(a==='pc0')['pc','inf11','winDesk'].forEach(x=>s.got.delete(x));else if(a==='pc2')add(s.got,'winDesk');else if(a==='pc3'){add(s.got,'winDesk');add(s.got,'prog')}}
+  else if(k==='drv')a.forEach(x=>add(s.got,{drvB:'drive',drvCE:'driveCE',drvD:'driveD'}[x]));
+  else{s.asked.add(a.id);s.skillQ++;if(a.v==='yes')add(s.got,a.id)}});return s}
+function weights(s){const cl=clos(),W={},secs=s.secs.size?s.secs:new Set(SECL);for(const p of N)if(p.prof&&secs.has(p.sec))cl[p.id].forEach(x=>W[x]=(W[x]||0)+1);return W}
+function cands(s){if(s.skillQ>=CAP[mode])return[];const W=weights(s),secs=s.secs.size?s.secs:new Set(SECL),out=[];
+ for(const n of N){if(s.got.has(n.id)||s.asked.has(n.id))continue;let ok,w=W[n.id]||0;
+  if(n.prof){if(mode!=='deep'||!secs.has(n.sec))continue;ok=n.base.every(x=>s.got.has(x))&&(!n.any||n.any.some(x=>s.got.has(x)));w+=1}
+  else{if(n.lv<2||!w)continue;ok=n.req.every(x=>s.got.has(x))}
+  if(ok&&w)out.push({n,w})}
+ return out.sort((a,b)=>b.w-a.w||(a.n.prof-b.n.prof)||((a.n.lv??9)-(b.n.lv??9)))}
+function recs(s){const yl={yrs1:1,yrs3:3,yrs6:6,yrsAny:1e9}[s.yrs],sw={};SECL.forEach(k=>sw[k]=(s.secs.has(k)?3:0));s.likes.forEach(l=>LIKE[l].forEach(k=>sw[k]+=1));if(!SECL.some(k=>sw[k]))SECL.forEach(k=>sw[k]=1);
+ const pv=id=>payVal(id)||K[id]||1,P=N.filter(n=>n.prof&&!s.got.has(n.id)&&sw[n.sec]>0),mx=Math.max(...P.map(n=>pv(n.id))),[a,b]={prioPay:[4,.15],prioFast:[2,.6],prioMix:[3,.35]}[s.prio];
+ let L=P.map(n=>{const y=yearsTo(n.id,true);return{n,y,sc:sw[n.sec]+a*pv(n.id)/mx-b*y}});const f=L.filter(o=>o.y<=yl);if(f.length)L=f;L.sort((x,y)=>y.sc-x.sc);return L.slice(0,8)}
+const btn=(t,a='',c='')=>`<button type="button" class="${c}" ${a}>${esc(t)}</button>`,lab=o=>o[0]==='@'?T('sec_'+o.slice(1)):T('qz_'+o);
+function render(){if(!mode){body.innerHTML=`<h2>${esc(T('qz_title'))}</h2><p>${esc(T('qz_intro'))}</p><div class="qzModes">${['simple','medium','deep'].map(m=>btn(T('qz_'+m),`data-mode="${m}"`)).join('')}</div><div class="qzNav">${btn(T('qz_close'),'data-act="close"')}</div>`;return}
+ const s=replay(),fx=FIX[mode];
+ if(res){const R=recs(s),dirs=[...new Set(R.map(o=>o.n.sec))].slice(0,3);body.innerHTML=`<h2>${esc(T('qz_done',{n:s.got.size}))}</h2>${R.length?`<h3>${esc(T('qz_dirs'))}</h3><p class="qzDirs">${dirs.map(k=>`<span><i style="background:${SECMID[k]||'#888'}"></i>${esc(T('sec_'+k))}</span>`).join('')}</p><h3>${esc(T('qz_recs'))}</h3><div class="qzRecs">${R.map(o=>`<button type="button" data-goal="${o.n.id}"><b>${esc(o.n.name)}</b><small>${esc(o.y>0?T('qz_recYears',{y:Math.round(o.y*10)/10}):T('qz_recReady'))}${C[st.country]?' · '+esc(pay(o.n.id)):''}</small></button>`).join('')}</div>`:`<p>${esc(T('qz_noRecs'))}</p>`}<div class="qzNav">${btn(T('qz_back'),'data-act="back"')}${btn(T('qz_close'),'data-act="close"','pri')}</div>`;return}
+ let q,k=s.n<fx.length?fx[s.n]:null,cs=null;if(!k){cs=cands(s);if(!cs.length){finish();return}}
+ const tot=mode==='deep'?null:fx.length+CAP[mode],prog=tot?T('qz_q',{n:s.n+1,t:tot}):T('qz_qDeep',{n:s.n+1,t:Math.max(1,(cs?.length??0)+fx.length-s.n)}),pct=tot?100*s.n/tot:Math.min(95,100*s.n/(s.n+(cs?.length??20)));
+ let h=`<div class="qzTop"><span>${esc(prog)}</span><span class="qzBar"><i style="width:${pct}%"></i></span></div>`;
+ if(k){q=Q[k];h+=`<h3>${esc(T('qz_'+k))}</h3><div class="qzOpts ${q.t}">${q.o.map(o=>btn(lab(o),`data-o="${o}" aria-pressed="${sel.has(o)}"`)).join('')}</div>`;if(q.t==='many')h+=`<p class="qzHint">${esc(T('qz_many'))}</p>`}
+ else{const n=cs[0].n;h+=`<h3>${esc(T(n.prof?'qz_prof':'qz_skill',{name:n.name}))}</h3>${D[n.id]?`<p class="qzHint">${esc(D[n.id])}</p>`:''}<div class="qzOpts one">${['yes','no','unk'].map(v=>btn(T('qz_'+v),`data-sk="${n.id}" data-v="${v}"`)).join('')}</div>`}
+ h+=`<div class="qzNav">${btn(T('qz_back'),'data-act="back"'+(ans.length?'':' disabled'))}${k&&Q[k].t==='many'?btn(T('qz_next'),'data-act="next"','pri'):''}${s.n>=fx.length?btn(T('qz_finish'),'data-act="finish"'):''}</div>`;body.innerHTML=h}
+function finish(){const s=replay();res=true;set(()=>{st.got=[...s.got]});render()}
+body.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;
+ if(d.mode){mode=d.mode;ans=[];sel.clear();res=null}
+ else if(d.goal){set(()=>st.goal=d.goal);dlg.close();msg(T('goalSet',{name:M[d.goal].name}));return}
+ else if(d.sk){ans.push({id:d.sk,v:d.v})}
+ else if(d.o){const s=replay(),k=FIX[mode][s.n];if(Q[k].t==='one'){ans.push(d.o);sel.clear()}else{sel.has(d.o)?sel.delete(d.o):sel.add(d.o)}}
+ else if(d.act==='next'){ans.push([...sel]);sel.clear()}
+ else if(d.act==='back'){res=null;const a=ans.pop();sel=new Set(Array.isArray(a)?a:[])}
+ else if(d.act==='finish'){finish();return}
+ else if(d.act==='close'){dlg.close();return}
+ render()});
+document.getElementById('qzBtn').addEventListener('click',()=>{mode=null;ans=[];sel.clear();res=null;render();dlg.showModal()});
+}
 }
 </script>
+
 </body>
 </html>
