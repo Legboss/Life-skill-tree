@@ -471,16 +471,18 @@ if(st.view==='sphere')view('sphere');
 const SECL=['it','security','law','business','service','transport','engineering','build','agro','science','medicine','education','creative'];
 const LIKE={people:['service','education','business','medicine'],tech:['it','engineering'],hands:['build','transport','engineering','agro'],num:['business','law','science'],art:['creative'],nature:['agro','science','medicine'],order:['security','law']};
 const FIX={simple:['edu','sec','like','yrs','eng','pc','drv','prio'],medium:['edu','sec','like','yrs','eng','pc','drv','prio'],deep:['edu','secK','eng','pc','drv']},CAP={simple:0,medium:30,deep:1e9};
-const Q={edu:{t:'one',o:['edu0','edu9','edu11','eduCol','eduUni']},sec:{t:'many',o:SECL.map(k=>'@'+k)},secK:{t:'many',o:SECL.map(k=>'@'+k)},like:{t:'many',o:Object.keys(LIKE).map(k=>'like'+k[0].toUpperCase()+k.slice(1))},yrs:{t:'one',o:['yrs1','yrs3','yrs6','yrsAny']},eng:{t:'one',o:['eng0','engA','engB','engC']},pc:{t:'one',o:['pc0','pc1','pc2','pc3']},drv:{t:'many',o:['drvB','drvCE','drvD']},prio:{t:'one',o:['prioPay','prioFast','prioMix']}};
-let mode=null,ans=[],sel=new Set(),CL=null,res=null;
+const SO={'@it':'it',secSec:'security',secArmy:'security',secLaw:'law',secGov:'law',secBiz:'business',secFin:'business','@service':'service','@transport':'transport','@engineering':'engineering','@build':'build',secAgro:'agro',secNature:'agro','@science':'science','@medicine':'medicine','@education':'education',secArt:'creative',secMedia:'creative'},EXC=new Set(['drv0','pc0']);
+const PCS={pcOffice:['winDesk'],pcSetup:['winDesk'],pcHw:['pcHw'],pcNet:['netBasic'],pcLinux:['linux'],pcGfx:['graphic'],pcVideo:['vedit'],pcWeb:['webBasics'],pcProg:['prog'],pcDb:['sql']};
+const Q={edu:{t:'one',o:['edu0','edu9','edu11','eduCol','eduUni']},sec:{t:'many',o:Object.keys(SO)},secK:{t:'many',o:Object.keys(SO)},like:{t:'many',o:Object.keys(LIKE).map(k=>'like'+k[0].toUpperCase()+k.slice(1))},yrs:{t:'one',o:['yrs1','yrs3','yrs6','yrsAny']},eng:{t:'one',o:['eng0','engA','engB','engC']},pc:{t:'many',o:['pc0','pcBasic',...Object.keys(PCS)]},drv:{t:'many',o:['drv0','drvB','drvCE','drvD']},prio:{t:'one',o:['prioPay','prioFast','prioMix']}};
+let mode=null,ans=[],sel=new Set(),CL=null,res=null,CUR=null;
 const clos=()=>CL??=Object.fromEntries(N.filter(n=>n.prof).map(p=>{const s=new Set(),go=x=>{if(s.has(x)||!M[x])return;s.add(x);const m=M[x];[...(m.prof?[...m.base,...(m.any||[])]:m.req)].forEach(go)};[...p.base,...(p.any||[])].forEach(go);return[p.id,s]}));
 const add=(g,id)=>{if(!M[id]||g.has(id))return;g.add(id);(M[id].prof?M[id].base:M[id].req).forEach(x=>add(g,x))};
 function replay(){const s={got:new Set(),asked:new Set(),secs:new Set(),likes:new Set(),yrs:'yrsAny',prio:'prioMix',n:0,skillQ:0},fx=FIX[mode];
  ans.forEach((a,i)=>{const k=i<fx.length?fx[i]:null;s.n++;if(k==='edu'){if(a==='edu9')PS.forEach(x=>add(s.got,x));else if(a!=='edu0')P11.forEach(x=>add(s.got,x))}
-  else if(k==='sec'||k==='secK')a.forEach(x=>s.secs.add(x.slice(1)));else if(k==='like')a.forEach(x=>s.likes.add(x.slice(4).toLowerCase()));else if(k==='yrs')s.yrs=a;else if(k==='prio')s.prio=a;
+  else if(k==='sec'||k==='secK')a.forEach(x=>SO[x]&&s.secs.add(SO[x]));else if(k==='like')a.forEach(x=>s.likes.add(x.slice(4).toLowerCase()));else if(k==='yrs')s.yrs=a;else if(k==='prio')s.prio=a;
   else if(k==='eng'){if(a==='eng0')['eng','engB','lang2','icao4'].forEach(x=>s.got.delete(x));else if(a==='engA')s.got.delete('engB');else add(s.got,'engB')}
-  else if(k==='pc'){if(a==='pc0')['pc','inf11','winDesk'].forEach(x=>s.got.delete(x));else if(a==='pc2')add(s.got,'winDesk');else if(a==='pc3'){add(s.got,'winDesk');add(s.got,'prog')}}
-  else if(k==='drv')a.forEach(x=>add(s.got,{drvB:'drive',drvCE:'driveCE',drvD:'driveD'}[x]));
+  else if(k==='pc'){if(a.includes('pc0'))['pc','inf11','winDesk'].forEach(x=>s.got.delete(x));else a.forEach(x=>(PCS[x]||[]).forEach(y=>add(s.got,y)))}
+  else if(k==='drv')a.forEach(x=>x!=='drv0'&&add(s.got,{drvB:'drive',drvCE:'driveCE',drvD:'driveD'}[x]));
   else{s.asked.add(a.id);s.skillQ++;if(a.v==='yes')add(s.got,a.id)}});return s}
 function weights(s){const cl=clos(),W={},secs=s.secs.size?s.secs:new Set(SECL);for(const p of N)if(p.prof&&secs.has(p.sec))cl[p.id].forEach(x=>W[x]=(W[x]||0)+1);return W}
 function cands(s){if(s.skillQ>=CAP[mode])return[];const W=weights(s),secs=s.secs.size?s.secs:new Set(SECL),out=[];
@@ -499,17 +501,16 @@ function render(){if(!mode){body.innerHTML=`<h2>${esc(T('qz_title'))}</h2><p>${e
  let q,k=s.n<fx.length?fx[s.n]:null,cs=null;if(!k){cs=cands(s);if(!cs.length){finish();return}}
  const tot=mode==='deep'?null:fx.length+CAP[mode],prog=tot?T('qz_q',{n:s.n+1,t:tot}):T('qz_qDeep',{n:s.n+1,t:Math.max(1,(cs?.length??0)+fx.length-s.n)}),pct=tot?100*s.n/tot:Math.min(95,100*s.n/(s.n+(cs?.length??20)));
  let h=`<div class="qzTop"><span>${esc(prog)}</span><span class="qzBar"><i style="width:${pct}%"></i></span></div>`;
- if(k){q=Q[k];h+=`<h3>${esc(T('qz_'+k))}</h3><div class="qzOpts ${q.t}">${q.o.map(o=>btn(lab(o),`data-o="${o}" aria-pressed="${sel.has(o)}"`)).join('')}</div>`;if(q.t==='many')h+=`<p class="qzHint">${esc(T('qz_many'))}</p>`}
- else{const n=cs[0].n;h+=`<h3>${esc(T(n.prof?'qz_prof':'qz_skill',{name:n.name}))}</h3>${D[n.id]?`<p class="qzHint">${esc(D[n.id])}</p>`:''}<div class="qzOpts one">${['yes','no','unk'].map(v=>btn(T('qz_'+v),`data-sk="${n.id}" data-v="${v}"`)).join('')}</div>`}
- h+=`<div class="qzNav">${btn(T('qz_back'),'data-act="back"'+(ans.length?'':' disabled'))}${k&&Q[k].t==='many'?btn(T('qz_next'),'data-act="next"','pri'):''}${s.n>=fx.length?btn(T('qz_finish'),'data-act="finish"'):''}</div>`;body.innerHTML=h}
+ if(k){q=Q[k];h+=`<h3>${esc(T('qz_'+k))}</h3><div class="qzOpts ${q.t}">${q.o.map(o=>btn(lab(o),`data-o="${o}" aria-pressed="${sel.has(o)}"`)).join('')}</div><p class="qzHint">${esc(T(q.t==='many'?'qz_many':'qz_one'))}</p>`}
+ else{const n=cs[0].n;h+=`<h3>${esc(T(n.prof?'qz_prof':'qz_skill',{name:n.name}))}</h3>${D[n.id]?`<p class="qzHint">${esc(D[n.id])}</p>`:''}<div class="qzOpts one">${['yes','no','unk'].map(v=>btn(T('qz_'+v),`data-o="${v}" aria-pressed="${sel.has(v)}"`)).join('')}</div><p class="qzHint">${esc(T('qz_one'))}</p>`;CUR=n.id}
+ h+=`<div class="qzNav">${btn(T('qz_back'),'data-act="back"'+(ans.length?'':' disabled'))}${btn(T('qz_next'),'data-act="next"'+(sel.size?'':' disabled'),'pri')}${s.n>=fx.length?btn(T('qz_finish'),'data-act="finish"'):''}</div>`;body.innerHTML=h}
 function finish(){const s=replay();res=true;set(()=>{st.got=[...s.got]});render()}
 body.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;
  if(d.mode){mode=d.mode;ans=[];sel.clear();res=null}
  else if(d.goal){set(()=>st.goal=d.goal);dlg.close();msg(T('goalSet',{name:M[d.goal].name}));return}
- else if(d.sk){ans.push({id:d.sk,v:d.v})}
- else if(d.o){const s=replay(),k=FIX[mode][s.n];if(Q[k].t==='one'){ans.push(d.o);sel.clear()}else{sel.has(d.o)?sel.delete(d.o):sel.add(d.o)}}
- else if(d.act==='next'){ans.push([...sel]);sel.clear()}
- else if(d.act==='back'){res=null;const a=ans.pop();sel=new Set(Array.isArray(a)?a:[])}
+ else if(d.o){const s=replay(),k=FIX[mode][s.n],many=k&&Q[k].t==='many';if(!many)sel=new Set([d.o]);else if(sel.has(d.o))sel.delete(d.o);else{if(EXC.has(d.o))sel.clear();else[...sel].forEach(x=>EXC.has(x)&&sel.delete(x));sel.add(d.o)}}
+ else if(d.act==='next'){if(!sel.size)return;const s=replay(),k=FIX[mode][s.n];ans.push(!k?{id:CUR,v:[...sel][0]}:Q[k].t==='many'?[...sel]:[...sel][0]);sel.clear()}
+ else if(d.act==='back'){res=null;const a=ans.pop();sel=new Set(a==null?[]:Array.isArray(a)?a:typeof a==='string'?[a]:[a.v])}
  else if(d.act==='finish'){finish();return}
  else if(d.act==='close'){dlg.close();return}
  render()});
