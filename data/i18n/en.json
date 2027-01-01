@@ -2359,6 +2359,54 @@
   "hostSk": [
    "Event hosting and entertaining",
    "Party scripts, games for children and adults, costumes, working with a microphone and music"
+  ],
+  "fiberSplice": [
+   "Fibre optic installation and splicing",
+   "Fusion splicer and cleaver, closures and patch panels, OTDR, loss measurement"
+  ],
+  "pon": [
+   "FTTx and PON networks (GPON, XGS-PON)",
+   "OLT and ONU, splitters, power budget, designing building and district networks, subscriber connections"
+  ],
+  "dwdm": [
+   "Backbone fibre and DWDM",
+   "Wavelength multiplexing, EDFA amplifiers, OTN, backbone monitoring and protection"
+  ],
+  "fiberMgmt": [
+   "Managing fibre network construction",
+   "Route planning, crews and contractors, budgets, permits, acceptance and documentation of lines"
+  ],
+  "opticsTech": [
+   "Making optical parts",
+   "Working glass and crystals, grinding and polishing lenses and prisms, coatings, interferometer checks"
+  ],
+  "optician": [
+   "Optician (college)",
+   "Eye anatomy, visual acuity tests, refraction, fitting and making glasses, contact lenses"
+  ],
+  "optometry": [
+   "Optometry (bachelor)",
+   "Full vision exams, binocular vision, paediatric optometry, specialty contact lenses, vision rehabilitation"
+  ],
+  "laserCut": [
+   "Laser cutting and engraving",
+   "Layouts in CorelDRAW and AutoCAD, CO₂ and fibre lasers, power and speed settings, laser safety"
+  ],
+  "laserTech": [
+   "Laser equipment (college)",
+   "How lasers work, optical alignment, power supplies and cooling, diagnostics, repair and service"
+  ],
+  "photonics": [
+   "Optics and photonics (bachelor)",
+   "Wave and geometric optics, lasers, optoelectronics, fibre optics, spectroscopy"
+  ],
+  "opticDesign": [
+   "Optical system design (master)",
+   "Zemax and CODE V, aberrations, lenses and telescopes, thermal and laser optics, tolerancing"
+  ],
+  "photonicsPhd": [
+   "PhD: photonics and laser physics",
+   "Original research on lasers, nonlinear and quantum optics, papers, grants"
   ]
  },
  "professions": {
@@ -2890,6 +2938,18 @@
   "P_ceo": "Chief executive officer (CEO)",
   "P_judgeSupreme": "Supreme Court judge",
   "P_courtChair": "Court president",
-  "P_judgeAppeal": "Appeal court judge"
+  "P_judgeAppeal": "Appeal court judge",
+  "P_fiberTech": "Fibre optic splicer",
+  "P_ponEng": "FTTx/PON network engineer",
+  "P_dwdmEng": "Backbone optical network engineer (DWDM)",
+  "P_fiberHead": "Head of fibre network construction",
+  "P_lensMaker": "Optical technician (lens making)",
+  "P_optician": "Optician (eyewear store)",
+  "P_optometrist": "Optometrist",
+  "P_laserOp": "Laser cutting and engraving operator",
+  "P_laserTech": "Laser equipment service engineer",
+  "P_opticsEng": "Optical engineer",
+  "P_opticDesigner": "Optical design engineer",
+  "P_laserSci": "Photonics and laser researcher"
  }
 }

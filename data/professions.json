@@ -3663,6 +3663,148 @@
     "sector": "it"
   },
   {
+    "id": "P_fiberTech",
+    "name": "Монтажник-зварювальник оптоволокна",
+    "requires": [
+      "fiberSplice"
+    ],
+    "payFactor": 1.0,
+    "expYears": 2,
+    "sector": "it"
+  },
+  {
+    "id": "P_ponEng",
+    "name": "Інженер мереж FTTx/PON",
+    "requires": [
+      "pon"
+    ],
+    "payFactor": 1.3,
+    "expYears": 3,
+    "anyOf": [
+      "P_fiberTech",
+      "P_netTech",
+      "P_telecom"
+    ],
+    "sector": "it"
+  },
+  {
+    "id": "P_dwdmEng",
+    "name": "Інженер магістральних оптичних мереж (DWDM)",
+    "requires": [
+      "dwdm"
+    ],
+    "payFactor": 1.55,
+    "expYears": 3,
+    "anyOf": [
+      "P_ponEng",
+      "P_telecom"
+    ],
+    "sector": "it"
+  },
+  {
+    "id": "P_fiberHead",
+    "name": "Керівник будівництва оптичних мереж",
+    "requires": [
+      "fiberMgmt"
+    ],
+    "payFactor": 1.85,
+    "expYears": 3,
+    "anyOf": [
+      "P_ponEng",
+      "P_dwdmEng"
+    ],
+    "sector": "it"
+  },
+  {
+    "id": "P_lensMaker",
+    "name": "Оптик-механік (виготовлення лінз і оптики)",
+    "requires": [
+      "opticsTech"
+    ],
+    "payFactor": 0.95,
+    "expYears": 2,
+    "sector": "engineering"
+  },
+  {
+    "id": "P_optician",
+    "name": "Оптик-консультант салону оптики",
+    "requires": [
+      "optician",
+      "sales"
+    ],
+    "payFactor": 0.9,
+    "expYears": 2,
+    "sector": "medicine"
+  },
+  {
+    "id": "P_optometrist",
+    "name": "Оптометрист",
+    "requires": [
+      "optometry"
+    ],
+    "payFactor": 1.2,
+    "expYears": 3,
+    "sector": "medicine"
+  },
+  {
+    "id": "P_laserOp",
+    "name": "Оператор лазерного різання й гравіювання",
+    "requires": [
+      "laserCut"
+    ],
+    "payFactor": 0.95,
+    "expYears": 2,
+    "sector": "engineering"
+  },
+  {
+    "id": "P_laserTech",
+    "name": "Сервісний інженер лазерного обладнання",
+    "requires": [
+      "laserTech"
+    ],
+    "payFactor": 1.2,
+    "expYears": 3,
+    "anyOf": [
+      "P_laserOp",
+      "P_cncTech"
+    ],
+    "sector": "engineering"
+  },
+  {
+    "id": "P_opticsEng",
+    "name": "Інженер-оптик",
+    "requires": [
+      "photonics"
+    ],
+    "payFactor": 1.3,
+    "expYears": 3,
+    "sector": "engineering"
+  },
+  {
+    "id": "P_opticDesigner",
+    "name": "Інженер-конструктор оптичних систем",
+    "requires": [
+      "opticDesign"
+    ],
+    "payFactor": 1.6,
+    "expYears": 3,
+    "anyOf": [
+      "P_opticsEng",
+      "P_lensMaker"
+    ],
+    "sector": "engineering"
+  },
+  {
+    "id": "P_laserSci",
+    "name": "Науковий співробітник з фотоніки й лазерів",
+    "requires": [
+      "photonicsPhd"
+    ],
+    "payFactor": 1.4,
+    "expYears": 3,
+    "sector": "science"
+  },
+  {
     "id": "P_metrolog",
     "name": "Інженер-метролог",
     "requires": [
@@ -5590,7 +5732,9 @@
       "P_nuke",
       "P_geodesist",
       "P_robot",
-      "P_avtech"
+      "P_avtech",
+      "P_opticsEng",
+      "P_laserTech"
     ],
     "payLike": "P_eng",
     "expYears": 3,
