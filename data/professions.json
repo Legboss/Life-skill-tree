@@ -430,6 +430,104 @@
     "sector": "creative"
   },
   {
+    "id": "P_tvJourn",
+    "name": "Тележурналіст (кореспондент)",
+    "requires": [
+      "tvNews"
+    ],
+    "payFactor": 1.0,
+    "expYears": 3,
+    "sector": "creative"
+  },
+  {
+    "id": "P_tvCam",
+    "name": "Телеоператор",
+    "requires": [
+      "tvCamera"
+    ],
+    "payFactor": 1.0,
+    "expYears": 3,
+    "sector": "creative"
+  },
+  {
+    "id": "P_anchor",
+    "name": "Ведучий новин",
+    "requires": [
+      "anchor"
+    ],
+    "payFactor": 1.3,
+    "expYears": 3,
+    "anyOf": [
+      "P_tvJourn",
+      "P_radioHost"
+    ],
+    "sector": "creative"
+  },
+  {
+    "id": "P_broadcast",
+    "name": "Інженер ефіру (апаратна)",
+    "requires": [
+      "broadcastEng"
+    ],
+    "payFactor": 1.05,
+    "expYears": 3,
+    "sector": "creative"
+  },
+  {
+    "id": "P_liveDir",
+    "name": "Режисер прямого ефіру",
+    "requires": [
+      "broadcastEng",
+      "directing"
+    ],
+    "payFactor": 1.3,
+    "expYears": 3,
+    "anyOf": [
+      "P_broadcast",
+      "P_tvCam"
+    ],
+    "sector": "creative"
+  },
+  {
+    "id": "P_factchecker",
+    "name": "Фактчекер, OSINT-аналітик",
+    "requires": [
+      "factcheck"
+    ],
+    "payFactor": 0.95,
+    "expYears": 3,
+    "sector": "creative"
+  },
+  {
+    "id": "P_newsProducer",
+    "name": "Шеф-редактор новин (випусковий продюсер)",
+    "requires": [
+      "newsProd"
+    ],
+    "payFactor": 1.5,
+    "expYears": 3,
+    "anyOf": [
+      "P_tvJourn",
+      "P_anchor",
+      "P_editor"
+    ],
+    "sector": "creative"
+  },
+  {
+    "id": "P_channelDir",
+    "name": "Генеральний продюсер телеканалу або медіа",
+    "requires": [
+      "mediaMgmt"
+    ],
+    "payFactor": 2.2,
+    "expYears": 3,
+    "anyOf": [
+      "P_newsProducer",
+      "P_editorChief"
+    ],
+    "sector": "creative"
+  },
+  {
     "id": "P_transl",
     "name": "Перекладач",
     "requires": [
@@ -1160,6 +1258,66 @@
     ],
     "payFactor": 1.3,
     "expYears": 2,
+    "sector": "security"
+  },
+  {
+    "id": "P_skud",
+    "name": "Монтажник СКУД і домофонів",
+    "requires": [
+      "skud"
+    ],
+    "payFactor": 0.95,
+    "expYears": 2,
+    "sector": "security"
+  },
+  {
+    "id": "P_fireAlarmTech",
+    "name": "Монтажник пожежної сигналізації",
+    "requires": [
+      "fireAlarm"
+    ],
+    "payFactor": 0.95,
+    "expYears": 2,
+    "sector": "security"
+  },
+  {
+    "id": "P_smartHome",
+    "name": "Інтегратор розумного дому",
+    "requires": [
+      "smartHome"
+    ],
+    "payFactor": 1.15,
+    "expYears": 3,
+    "sector": "engineering"
+  },
+  {
+    "id": "P_lowvService",
+    "name": "Сервісний інженер систем безпеки",
+    "requires": [
+      "lowv"
+    ],
+    "payFactor": 1.15,
+    "expYears": 3,
+    "anyOf": [
+      "P_lowvInst",
+      "P_skud",
+      "P_fireAlarmTech",
+      "P_cctv"
+    ],
+    "sector": "security"
+  },
+  {
+    "id": "P_lowvPM",
+    "name": "Керівник монтажних проєктів (слабкі струми)",
+    "requires": [
+      "lowvMgmt"
+    ],
+    "payFactor": 1.9,
+    "expYears": 3,
+    "anyOf": [
+      "P_lowvDesigner",
+      "P_lowv"
+    ],
     "sector": "security"
   },
   {
@@ -2886,6 +3044,78 @@
     "sector": "security"
   },
   {
+    "id": "P_droneAsm",
+    "name": "Складальник дронів",
+    "requires": [
+      "droneAssembly"
+    ],
+    "payFactor": 0.95,
+    "expYears": 2,
+    "sector": "engineering"
+  },
+  {
+    "id": "P_droneTest",
+    "name": "Інженер-випробувач дронів",
+    "requires": [
+      "droneTech"
+    ],
+    "payFactor": 1.35,
+    "expYears": 3,
+    "anyOf": [
+      "P_droneAsm",
+      "P_drone",
+      "P_milDrone"
+    ],
+    "sector": "engineering",
+    "payLike": "P_drone"
+  },
+  {
+    "id": "P_droneEng",
+    "name": "Інженер-конструктор БпЛА",
+    "requires": [
+      "droneEng"
+    ],
+    "payFactor": 1.6,
+    "expYears": 3,
+    "anyOf": [
+      "P_droneTest",
+      "P_droneAsm",
+      "P_drone"
+    ],
+    "sector": "engineering",
+    "payLike": "P_drone"
+  },
+  {
+    "id": "P_droneFw",
+    "name": "Розробник прошивок для дронів",
+    "requires": [
+      "droneFw"
+    ],
+    "payFactor": 1.87,
+    "expYears": 3,
+    "anyOf": [
+      "P_droneTest",
+      "P_embedded"
+    ],
+    "sector": "it",
+    "payLike": "P_embedded"
+  },
+  {
+    "id": "P_droneProd",
+    "name": "Керівник виробництва дронів",
+    "requires": [
+      "droneProdMgmt"
+    ],
+    "payFactor": 2.29,
+    "expYears": 3,
+    "anyOf": [
+      "P_droneEng",
+      "P_droneFw"
+    ],
+    "sector": "engineering",
+    "payLike": "P_embedded"
+  },
+  {
     "id": "P_officer",
     "name": "Лейтенант (командир взводу)",
     "requires": [
@@ -3650,6 +3880,117 @@
     ],
     "payFactor": 0.95,
     "expYears": 3,
+    "sector": "engineering"
+  },
+  {
+    "id": "P_sdr",
+    "name": "Інженер радіомоніторингу (SDR)",
+    "requires": [
+      "sdr"
+    ],
+    "payFactor": 1.15,
+    "expYears": 3,
+    "anyOf": [
+      "P_radiotech",
+      "P_signaler"
+    ],
+    "sector": "engineering"
+  },
+  {
+    "id": "P_rer",
+    "name": "Оператор РЕР (радіорозвідка)",
+    "requires": [
+      "rer"
+    ],
+    "payFactor": 1.15,
+    "expYears": 2,
+    "sector": "security"
+  },
+  {
+    "id": "P_reb",
+    "name": "Оператор РЕБ",
+    "requires": [
+      "reb"
+    ],
+    "payFactor": 1.15,
+    "expYears": 2,
+    "sector": "security"
+  },
+  {
+    "id": "P_ewEng",
+    "name": "Інженер РЕБ і РЕР",
+    "requires": [
+      "ewEng"
+    ],
+    "payFactor": 1.5,
+    "expYears": 3,
+    "anyOf": [
+      "P_reb",
+      "P_rer",
+      "P_sdr",
+      "P_radiotech"
+    ],
+    "sector": "engineering"
+  },
+  {
+    "id": "P_ewCmd",
+    "name": "Командир підрозділу РЕБ",
+    "requires": [
+      "ewCmd"
+    ],
+    "payFactor": 1.5,
+    "expYears": 3,
+    "anyOf": [
+      "P_reb",
+      "P_rer"
+    ],
+    "sector": "security"
+  },
+  {
+    "id": "P_antennaMaker",
+    "name": "Складальник антен",
+    "requires": [
+      "antennaBuild"
+    ],
+    "payFactor": 0.9,
+    "expYears": 2,
+    "sector": "engineering"
+  },
+  {
+    "id": "P_antennaFitter",
+    "name": "Монтажник антен і щогл",
+    "requires": [
+      "antennaBuild",
+      "rope"
+    ],
+    "payFactor": 0.95,
+    "expYears": 2,
+    "sector": "engineering"
+  },
+  {
+    "id": "P_antennaEng",
+    "name": "Інженер-конструктор антен",
+    "requires": [
+      "antennaEng"
+    ],
+    "payFactor": 1.45,
+    "expYears": 3,
+    "anyOf": [
+      "P_radiotech",
+      "P_antennaMaker",
+      "P_telecom",
+      "P_sdr"
+    ],
+    "sector": "engineering"
+  },
+  {
+    "id": "P_pcbTech",
+    "name": "Монтажник радіоелектронної апаратури (SMD)",
+    "requires": [
+      "pcbAssembly"
+    ],
+    "payFactor": 0.9,
+    "expYears": 2,
     "sector": "engineering"
   },
   {
@@ -4447,7 +4788,9 @@
     "anyOf": [
       "cctv",
       "P_cctv",
-      "P_operator"
+      "P_operator",
+      "P_skud",
+      "P_fireAlarmTech"
     ],
     "sector": "security"
   },
@@ -4455,13 +4798,16 @@
     "id": "P_lowvDesigner",
     "name": "Проєктувальник систем безпеки",
     "requires": [
-      "P_lowv",
       "lowvDesign"
     ],
     "payFactor": 1.5,
     "payLike": "P_lowv",
     "expYears": 3,
-    "sector": "security"
+    "sector": "security",
+    "anyOf": [
+      "P_lowv",
+      "P_lowvService"
+    ]
   },
   {
     "id": "P_lowvChief",
@@ -5734,7 +6080,9 @@
       "P_robot",
       "P_avtech",
       "P_opticsEng",
-      "P_laserTech"
+      "P_laserTech",
+      "P_antennaEng",
+      "P_ewEng"
     ],
     "payLike": "P_eng",
     "expYears": 3,

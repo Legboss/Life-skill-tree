@@ -2407,6 +2407,98 @@
   "photonicsPhd": [
    "PhD: photonics and laser physics",
    "Original research on lasers, nonlinear and quantum optics, papers, grants"
+  ],
+  "sdr": [
+   "SDR and radio monitoring",
+   "HackRF and RTL-SDR, spectrum analysers, GNU Radio, finding and classifying signals"
+  ],
+  "rer": [
+   "Signals intelligence (SIGINT)",
+   "Intercept and direction finding, analysing the radio picture, reports, working with SIGINT systems"
+  ],
+  "reb": [
+   "Electronic warfare (EW)",
+   "Jamming drone control and comms links, trench and mobile systems, frequency bands, safe use"
+  ],
+  "ewEng": [
+   "EW and SIGINT systems engineering",
+   "Designing receivers and transmitters, FPGA and DSP, anechoic chamber testing, upgrading systems"
+  ],
+  "ewCmd": [
+   "Commanding an EW unit",
+   "Planning the electromagnetic picture, coordinating with other units, crews, reporting"
+  ],
+  "antennaBuild": [
+   "Building and installing antennas",
+   "Antenna types, coax and connectors, SWR measurement, masts and mounts, antennas for drones and radio"
+  ],
+  "antennaEng": [
+   "Antenna and microwave design",
+   "Antenna arrays, CST and HFSS, matching, microwave paths, anechoic chamber measurements"
+  ],
+  "pcbAssembly": [
+   "PCB assembly (SMD soldering)",
+   "Soldering station and hot air, SMD parts, stencil and paste, IPC-A-610 quality checks"
+  ],
+  "droneAssembly": [
+   "Drone assembly (production)",
+   "Frame, motors, ESCs, flight controllers, video transmitters, Betaflight flashing, pre-shipping test"
+  ],
+  "droneEng": [
+   "UAV design",
+   "Aerodynamics, composites and 3D printing, propulsion, ArduPilot and PX4 autopilots, flight tests"
+  ],
+  "droneFw": [
+   "Drone firmware and autopilots",
+   "PX4 and ArduPilot, C++, GPS-denied navigation, machine vision, jam-resistant links"
+  ],
+  "droneProdMgmt": [
+   "Managing drone production",
+   "Production planning, component supply, quality control, certification, assembler and engineer teams"
+  ],
+  "skud": [
+   "Access control and intercoms",
+   "Access controllers, readers, turnstiles, IP intercoms, barriers, time tracking"
+  ],
+  "fireAlarm": [
+   "Fire alarm and evacuation systems",
+   "Addressable systems, detectors, fire panels, voice evacuation, building codes, maintenance"
+  ],
+  "smartHome": [
+   "Smart home and building automation",
+   "KNX, Zigbee, Home Assistant, lighting, climate and gate control, scenes"
+  ],
+  "lowvMgmt": [
+   "Managing installation projects",
+   "Estimates and tenders, crews and subcontractors, schedules, handing over to the client"
+  ],
+  "tvNews": [
+   "TV journalism and news",
+   "A story in a day, stand-ups, working with a crew, voice-over, live reports"
+  ],
+  "tvCamera": [
+   "TV camera and live broadcast",
+   "News shooting, multi-camera studio, OB vans and live air, streaming gear"
+  ],
+  "anchor": [
+   "News and on-air presenting",
+   "Teleprompter, working on camera and live, studio interviews, on-air presence"
+  ],
+  "broadcastEng": [
+   "Broadcast engineering",
+   "Control room, vMix and ATEM switchers, on-air graphics, playout, SRT streaming, signal backup"
+  ],
+  "factcheck": [
+   "Fact-checking and OSINT",
+   "Source checks, geolocating photos and video, open data research, countering disinformation"
+  ],
+  "newsProd": [
+   "News producing",
+   "Planning bulletins, chief editing, running order, timing, breaking news"
+  ],
+  "mediaMgmt": [
+   "Running a media company",
+   "Editorial policy, programme schedule, ad revenue, licences, channel or outlet team"
   ]
  },
  "professions": {
@@ -2950,6 +3042,33 @@
   "P_laserTech": "Laser equipment service engineer",
   "P_opticsEng": "Optical engineer",
   "P_opticDesigner": "Optical design engineer",
-  "P_laserSci": "Photonics and laser researcher"
+  "P_laserSci": "Photonics and laser researcher",
+  "P_sdr": "Radio monitoring engineer (SDR)",
+  "P_rer": "SIGINT operator",
+  "P_reb": "EW operator",
+  "P_ewEng": "EW and SIGINT engineer",
+  "P_ewCmd": "EW unit commander",
+  "P_antennaMaker": "Antenna assembler",
+  "P_antennaFitter": "Antenna and mast installer",
+  "P_antennaEng": "Antenna design engineer",
+  "P_pcbTech": "Electronics assembler (SMD)",
+  "P_droneAsm": "Drone assembler",
+  "P_droneTest": "Drone test engineer",
+  "P_droneEng": "UAV design engineer",
+  "P_droneFw": "Drone firmware developer",
+  "P_droneProd": "Drone production manager",
+  "P_skud": "Access control and intercom installer",
+  "P_fireAlarmTech": "Fire alarm installer",
+  "P_smartHome": "Smart home integrator",
+  "P_lowvService": "Security systems service engineer",
+  "P_lowvPM": "Low-voltage installation project manager",
+  "P_tvJourn": "TV reporter",
+  "P_tvCam": "TV camera operator",
+  "P_anchor": "News anchor",
+  "P_broadcast": "Broadcast engineer",
+  "P_liveDir": "Live broadcast director",
+  "P_factchecker": "Fact-checker, OSINT analyst",
+  "P_newsProducer": "News producer (chief editor)",
+  "P_channelDir": "TV channel or media general producer"
  }
 }

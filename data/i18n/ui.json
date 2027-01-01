@@ -4962,5 +4962,140 @@
   "zh": "光学 光纤 激光",
   "ja": "光学 光ファイバー レーザー",
   "ko": "광학 광섬유 레이저"
+ },
+ "kw_P_sdr": {
+  "uk": "радіо sdr ефір спектр моніторинг",
+  "ru": "радио sdr эфир спектр мониторинг",
+  "en": "radio sdr spectrum monitoring"
+ },
+ "kw_P_rer": {
+  "uk": "рер радіорозвідка радіоелектронна військо",
+  "ru": "рэр радиоразведка радиоэлектронная армия",
+  "en": "sigint signals intelligence military"
+ },
+ "kw_P_reb": {
+  "uk": "реб радіоелектронна боротьба глушилка антидрон військо",
+  "ru": "рэб радиоэлектронная борьба глушилка антидрон армия",
+  "en": "ew electronic warfare jamming counter-drone military"
+ },
+ "kw_P_ewEng": {
+  "uk": "реб рер радіо інженер",
+  "ru": "рэб рэр радио инженер",
+  "en": "ew sigint radio engineer"
+ },
+ "kw_P_ewCmd": {
+  "uk": "реб командир військо",
+  "ru": "рэб командир армия",
+  "en": "ew commander military"
+ },
+ "kw_P_antennaMaker": {
+  "uk": "антени антена виробництво збирання",
+  "ru": "антенны антенна производство сборка",
+  "en": "antenna assembly production"
+ },
+ "kw_P_antennaFitter": {
+  "uk": "антени щогли вишки монтажник",
+  "ru": "антенны мачты вышки монтажник",
+  "en": "antenna mast tower installer"
+ },
+ "kw_P_antennaEng": {
+  "uk": "антени нвч радіо інженер",
+  "ru": "антенны свч радио инженер",
+  "en": "antenna rf microwave engineer"
+ },
+ "kw_P_pcbTech": {
+  "uk": "паяння плати smd електроніка виробництво",
+  "ru": "пайка платы smd электроника производство",
+  "en": "soldering pcb smd electronics assembly"
+ },
+ "kw_P_droneAsm": {
+  "uk": "дрони бпла fpv збирання виробництво",
+  "ru": "дроны бпла fpv сборка производство",
+  "en": "drones uav fpv assembly production"
+ },
+ "kw_P_droneTest": {
+  "uk": "дрони бпла випробування тест",
+  "ru": "дроны бпла испытания тест",
+  "en": "drones uav testing"
+ },
+ "kw_P_droneEng": {
+  "uk": "дрони бпла конструктор інженер",
+  "ru": "дроны бпла конструктор инженер",
+  "en": "drones uav design engineer"
+ },
+ "kw_P_droneFw": {
+  "uk": "дрони бпла прошивка програміст px4 ardupilot",
+  "ru": "дроны бпла прошивка программист px4 ardupilot",
+  "en": "drones uav firmware px4 ardupilot developer"
+ },
+ "kw_P_droneProd": {
+  "uk": "дрони бпла виробництво керівник",
+  "ru": "дроны бпла производство руководитель",
+  "en": "drones uav production manager"
+ },
+ "kw_P_skud": {
+  "uk": "скуд домофон турнікет слабкі струми монтажник",
+  "ru": "скуд домофон турникет слаботочка монтажник",
+  "en": "access control intercom low voltage installer"
+ },
+ "kw_P_fireAlarmTech": {
+  "uk": "пожежна сигналізація слабкі струми монтажник",
+  "ru": "пожарная сигнализация слаботочка монтажник",
+  "en": "fire alarm low voltage installer"
+ },
+ "kw_P_smartHome": {
+  "uk": "розумний дім knx автоматизація слабкі струми",
+  "ru": "умный дом knx автоматизация слаботочка",
+  "en": "smart home knx automation"
+ },
+ "kw_P_lowvService": {
+  "uk": "слабкі струми сервіс сигналізація відео скуд",
+  "ru": "слаботочка сервис сигнализация видео скуд",
+  "en": "low voltage service alarm cctv access"
+ },
+ "kw_P_lowvPM": {
+  "uk": "слабкі струми керівник проєктів",
+  "ru": "слаботочка руководитель проектов",
+  "en": "low voltage project manager"
+ },
+ "kw_P_tvJourn": {
+  "uk": "телебачення тб новини журналіст кореспондент",
+  "ru": "телевидение тв новости журналист корреспондент",
+  "en": "tv television news reporter journalist"
+ },
+ "kw_P_tvCam": {
+  "uk": "телебачення тб оператор зйомка",
+  "ru": "телевидение тв оператор съёмка",
+  "en": "tv television camera operator"
+ },
+ "kw_P_anchor": {
+  "uk": "телебачення тб новини ведучий ефір",
+  "ru": "телевидение тв новости ведущий эфир",
+  "en": "tv news anchor presenter"
+ },
+ "kw_P_broadcast": {
+  "uk": "телебачення тб ефір апаратна стрім",
+  "ru": "телевидение тв эфир аппаратная стрим",
+  "en": "tv broadcast control room streaming"
+ },
+ "kw_P_liveDir": {
+  "uk": "телебачення тб режисер ефір трансляція",
+  "ru": "телевидение тв режиссёр эфир трансляция",
+  "en": "tv live director broadcast"
+ },
+ "kw_P_factchecker": {
+  "uk": "новини фактчекінг osint перевірка",
+  "ru": "новости фактчекинг osint проверка",
+  "en": "news fact-checking osint"
+ },
+ "kw_P_newsProducer": {
+  "uk": "телебачення тб новини продюсер редактор",
+  "ru": "телевидение тв новости продюсер редактор",
+  "en": "tv news producer editor"
+ },
+ "kw_P_channelDir": {
+  "uk": "телебачення тб телеканал медіа директор продюсер",
+  "ru": "телевидение тв телеканал медиа директор продюсер",
+  "en": "tv channel media director producer"
  }
 }
