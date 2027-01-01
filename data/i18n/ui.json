@@ -5097,5 +5097,60 @@
   "uk": "телебачення тб телеканал медіа директор продюсер",
   "ru": "телевидение тв телеканал медиа директор продюсер",
   "en": "tv channel media director producer"
+ },
+ "kw_P_satInstaller": {
+  "uk": "супутник антена starlink тарілка монтажник",
+  "ru": "спутник антенна starlink тарелка монтажник",
+  "en": "satellite dish starlink installer"
+ },
+ "kw_P_satOperator": {
+  "uk": "космос супутник центр керування наземна станція",
+  "ru": "космос спутник центр управления наземная станция",
+  "en": "space satellite mission control ground station"
+ },
+ "kw_P_satCommEng": {
+  "uk": "супутниковий зв'язок starlink vsat телепорт",
+  "ru": "спутниковая связь starlink vsat телепорт",
+  "en": "satellite communications starlink vsat teleport"
+ },
+ "kw_P_flightDyn": {
+  "uk": "космос орбіта балістика супутник",
+  "ru": "космос орбита баллистика спутник",
+  "en": "space orbit flight dynamics satellite"
+ },
+ "kw_P_eoAnalyst": {
+  "uk": "супутник знімки карти гіс розвідка",
+  "ru": "спутник снимки карты гис разведка",
+  "en": "satellite imagery earth observation gis"
+ },
+ "kw_P_satEng": {
+  "uk": "космос супутник орбіта",
+  "ru": "космос спутник орбита",
+  "en": "space satellite orbit"
+ },
+ "kw_P_satAvionics": {
+  "uk": "космос супутник бортова електроніка прошивка",
+  "ru": "космос спутник бортовая электроника прошивка",
+  "en": "space satellite avionics flight software"
+ },
+ "kw_P_rocketEng": {
+  "uk": "космос ракета двигун носій",
+  "ru": "космос ракета двигатель носитель",
+  "en": "space rocket propulsion launcher"
+ },
+ "kw_P_launchEng": {
+  "uk": "космос запуск пуск ракета космодром орбіта",
+  "ru": "космос запуск пуск ракета космодром орбита",
+  "en": "space launch rocket spaceport"
+ },
+ "kw_P_spacePM": {
+  "uk": "космос місія керівник супутник",
+  "ru": "космос миссия руководитель спутник",
+  "en": "space mission manager"
+ },
+ "kw_P_spaceSci": {
+  "uk": "космос наука ракети супутники",
+  "ru": "космос наука ракеты спутники",
+  "en": "space research rockets satellites"
  }
 }

@@ -2499,6 +2499,50 @@
   "mediaMgmt": [
    "Running a media company",
    "Editorial policy, programme schedule, ad revenue, licences, channel or outlet team"
+  ],
+  "satInstall": [
+   "Satellite dish and terminal installation",
+   "Dishes and LNBs, Starlink and VSAT terminals, pointing at the satellite, cabling and power"
+  ],
+  "groundStation": [
+   "Ground stations and satellite operations",
+   "Tracking antennas, telemetry and telecommands, pass scheduling, spacecraft health monitoring"
+  ],
+  "satComm": [
+   "Satellite communications",
+   "GEO and LEO orbits, link budget, VSAT and Starlink, Ku and Ka bands, teleports and ground stations"
+  ],
+  "orbital": [
+   "Orbital mechanics",
+   "Kepler's laws, manoeuvres and orbit transfers, Δv budget, STK and GMAT, debris avoidance"
+  ],
+  "earthObs": [
+   "Earth observation",
+   "Satellite imagery, optical and radar data, Sentinel and Landsat, processing in QGIS and Python"
+  ],
+  "satDesign": [
+   "Satellite design (master)",
+   "Bus and payload, power and solar arrays, thermal control, CubeSat, vibration and thermal vacuum tests"
+  ],
+  "satAvionics": [
+   "Satellite avionics and flight software",
+   "On-board computer, radiation tolerance, FreeRTOS, attitude control, ground testing"
+  ],
+  "rocketProp": [
+   "Launch vehicles and rocket engines",
+   "Liquid and solid engines, launcher structure, ascent trajectory, static fire tests"
+  ],
+  "launchOps": [
+   "Launch preparation and operations",
+   "Integrating the satellite with the launcher, pre-launch checks, countdown, launch site safety, licensing"
+  ],
+  "spaceMgmt": [
+   "Space project management",
+   "A mission from idea to orbit, budget and schedule, launch contracts, engineering team"
+  ],
+  "spacePhd": [
+   "PhD: rocket and space technology",
+   "Original research, new engines and materials, papers, science missions"
   ]
  },
  "professions": {
@@ -3069,6 +3113,17 @@
   "P_liveDir": "Live broadcast director",
   "P_factchecker": "Fact-checker, OSINT analyst",
   "P_newsProducer": "News producer (chief editor)",
-  "P_channelDir": "TV channel or media general producer"
+  "P_channelDir": "TV channel or media general producer",
+  "P_satInstaller": "Satellite dish and terminal installer",
+  "P_satOperator": "Satellite operations operator",
+  "P_satCommEng": "Satellite communications engineer",
+  "P_flightDyn": "Flight dynamics engineer",
+  "P_eoAnalyst": "Satellite imagery analyst",
+  "P_satEng": "Satellite design engineer",
+  "P_satAvionics": "Satellite avionics engineer",
+  "P_rocketEng": "Rocket propulsion engineer",
+  "P_launchEng": "Launch operations engineer",
+  "P_spacePM": "Space mission manager",
+  "P_spaceSci": "Space research scientist"
  }
 }

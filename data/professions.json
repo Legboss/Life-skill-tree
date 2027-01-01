@@ -3679,6 +3679,142 @@
     "sector": "engineering"
   },
   {
+    "id": "P_satInstaller",
+    "name": "Монтажник супутникових антен і терміналів",
+    "requires": [
+      "satInstall"
+    ],
+    "payFactor": 0.95,
+    "expYears": 2,
+    "sector": "it"
+  },
+  {
+    "id": "P_satOperator",
+    "name": "Оператор центру керування супутниками",
+    "requires": [
+      "groundStation"
+    ],
+    "payFactor": 1.15,
+    "expYears": 3,
+    "sector": "engineering"
+  },
+  {
+    "id": "P_satCommEng",
+    "name": "Інженер супутникового зв'язку",
+    "requires": [
+      "satComm"
+    ],
+    "payFactor": 1.5,
+    "expYears": 3,
+    "anyOf": [
+      "P_satInstaller",
+      "P_telecom",
+      "P_satOperator",
+      "P_antennaEng"
+    ],
+    "sector": "it"
+  },
+  {
+    "id": "P_flightDyn",
+    "name": "Балістик (фахівець з орбітальної механіки)",
+    "requires": [
+      "orbital",
+      "space"
+    ],
+    "payFactor": 1.4,
+    "expYears": 3,
+    "sector": "science"
+  },
+  {
+    "id": "P_eoAnalyst",
+    "name": "Аналітик супутникових знімків",
+    "requires": [
+      "earthObs"
+    ],
+    "payFactor": 1.1,
+    "expYears": 3,
+    "sector": "science"
+  },
+  {
+    "id": "P_satEng",
+    "name": "Інженер-конструктор супутників",
+    "requires": [
+      "satDesign"
+    ],
+    "payFactor": 1.6,
+    "expYears": 3,
+    "sector": "engineering"
+  },
+  {
+    "id": "P_satAvionics",
+    "name": "Інженер бортових систем супутників",
+    "requires": [
+      "satAvionics"
+    ],
+    "payFactor": 1.9,
+    "expYears": 3,
+    "anyOf": [
+      "P_embedded",
+      "P_satOperator",
+      "P_eln"
+    ],
+    "payLike": "P_embedded",
+    "sector": "engineering"
+  },
+  {
+    "id": "P_rocketEng",
+    "name": "Інженер ракетних двигунів і носіїв",
+    "requires": [
+      "rocketProp"
+    ],
+    "payFactor": 1.7,
+    "expYears": 3,
+    "sector": "engineering"
+  },
+  {
+    "id": "P_launchEng",
+    "name": "Інженер підготовки пусків",
+    "requires": [
+      "launchOps"
+    ],
+    "payFactor": 1.8,
+    "expYears": 3,
+    "anyOf": [
+      "P_satEng",
+      "P_rocketEng",
+      "P_flightDyn"
+    ],
+    "sector": "engineering"
+  },
+  {
+    "id": "P_spacePM",
+    "name": "Керівник космічних місій",
+    "requires": [
+      "spaceMgmt"
+    ],
+    "payFactor": 2.6,
+    "expYears": 3,
+    "anyOf": [
+      "P_satEng",
+      "P_launchEng",
+      "P_satCommEng",
+      "P_rocketEng",
+      "P_satAvionics"
+    ],
+    "payLike": "P_embedded",
+    "sector": "engineering"
+  },
+  {
+    "id": "P_spaceSci",
+    "name": "Науковий співробітник космічного КБ",
+    "requires": [
+      "spacePhd"
+    ],
+    "payFactor": 1.6,
+    "expYears": 3,
+    "sector": "science"
+  },
+  {
     "id": "P_cosmo",
     "name": "Космонавт",
     "requires": [
@@ -3689,7 +3825,10 @@
     "anyOf": [
       "P_kvs",
       "P_eng",
-      "P_leadEng"
+      "P_leadEng",
+      "P_satEng",
+      "P_rocketEng",
+      "P_launchEng"
     ],
     "sector": "science"
   },
