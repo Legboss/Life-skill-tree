@@ -213,8 +213,8 @@
    "Orbits, life support, communications, spacecraft engines"
   ],
   "pilot": [
-   "Flight training",
-   "Flight school, flight hours, navigation, radio"
+   "Flight school (CPL)",
+   "Commercial pilot licence, instrument flying (IFR), multi-engine aircraft, 200 flight hours"
   ],
   "pc": [
    "Computer science (grade 9)",
@@ -409,8 +409,8 @@
    "EASA modules, exams, maintenance experience"
   ],
   "atpl": [
-   "EASA pilot licence",
-   "PPL, then CPL and ATPL, 1500 flight hours"
+   "Airline transport pilot licence (ATPL)",
+   "ATPL theory, multi-crew cooperation (MCC), 1500 flight hours for the full licence"
   ],
   "firstaid": [
    "First aid",
@@ -2543,6 +2543,50 @@
   "spacePhd": [
    "PhD: rocket and space technology",
    "Original research, new engines and materials, papers, science missions"
+  ],
+  "ulPilot": [
+   "Paragliding, hang gliding and ultralights",
+   "Paraglider and paramotor, hang glider, ultralight aircraft, weather for pilots, amateur pilot certificate"
+  ],
+  "ppl": [
+   "Private pilot licence (PPL)",
+   "Flying club, 45 flight hours, VFR navigation, radio calls, Cessna 172 and Diamond DA40, exam"
+  ],
+  "typeRating": [
+   "Type rating (Boeing 737, Airbus A320)",
+   "Rating for a specific aircraft type, full flight simulator, crew procedures, systems and failures"
+  ],
+  "dgr": [
+   "Dangerous goods (DGR)",
+   "IATA DGR rules, cargo classes, paperwork, loading and balance"
+  ],
+  "heliLic": [
+   "Helicopter pilot licence (CPL-H)",
+   "Robinson R44, Mi-8 and AW139, hovering, autorotation, off-field landings"
+  ],
+  "agroAvia": [
+   "Agricultural aviation",
+   "Crop spraying from aircraft and helicopters, low-level flying, agrochemistry, safety"
+  ],
+  "milFlight": [
+   "Military flight school",
+   "Air Force university, basic training on L-39, navigation, tactics, combat employment"
+  ],
+  "fighter": [
+   "Fighter combat training",
+   "Su-27, MiG-29, F-16, interception, air combat, formation flying"
+  ],
+  "milHeli": [
+   "Army aviation (combat helicopters)",
+   "Mi-8, Mi-24, troop insertion, casualty evacuation, nap-of-the-earth flying"
+  ],
+  "milTransport": [
+   "Military transport aviation",
+   "An-26, An-32, C-130, airdrops, cargo, night flying"
+  ],
+  "testPilotSk": [
+   "Test pilot school",
+   "Test programmes, edge-of-envelope flying, telemetry, reports for designers"
   ]
  },
  "professions": {
@@ -3124,6 +3168,20 @@
   "P_rocketEng": "Rocket propulsion engineer",
   "P_launchEng": "Launch operations engineer",
   "P_spacePM": "Space mission manager",
-  "P_spaceSci": "Space research scientist"
+  "P_spaceSci": "Space research scientist",
+  "P_tandemPilot": "Tandem paraglider pilot",
+  "P_pplPilot": "Flying club pilot (PPL)",
+  "P_clubInstr": "Flying club instructor",
+  "P_agroPilot": "Agricultural pilot",
+  "P_cargoPilot": "Cargo aircraft captain",
+  "P_bizPilot": "Business jet pilot",
+  "P_heliPilot": "Helicopter pilot",
+  "P_heliMed": "Air ambulance pilot",
+  "P_milPilot": "Military pilot (lieutenant)",
+  "P_fighterPilot": "Fighter pilot",
+  "P_milHeliPilot": "Army aviation helicopter pilot",
+  "P_milTransPilot": "Military transport pilot",
+  "P_squadCmd": "Squadron commander",
+  "P_testPilot": "Test pilot"
  }
 }

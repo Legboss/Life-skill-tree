@@ -5152,5 +5152,75 @@
   "uk": "космос наука ракети супутники",
   "ru": "космос наука ракеты спутники",
   "en": "space research rockets satellites"
+ },
+ "kw_P_tandemPilot": {
+  "uk": "параплан дельтаплан пілот аматор небо",
+  "ru": "параплан дельтаплан пилот любитель небо",
+  "en": "paraglider tandem pilot hobby"
+ },
+ "kw_P_pplPilot": {
+  "uk": "пілот аероклуб аматор літак ppl",
+  "ru": "пилот аэроклуб любитель самолёт ppl",
+  "en": "pilot flying club private ppl"
+ },
+ "kw_P_clubInstr": {
+  "uk": "пілот інструктор аероклуб",
+  "ru": "пилот инструктор аэроклуб",
+  "en": "flight instructor flying club"
+ },
+ "kw_P_agroPilot": {
+  "uk": "пілот агроавіація поля кукурузник",
+  "ru": "пилот агроавиация поля кукурузник",
+  "en": "agricultural crop spraying pilot"
+ },
+ "kw_P_cargoPilot": {
+  "uk": "пілот вантажна авіація карго",
+  "ru": "пилот грузовая авиация карго",
+  "en": "cargo pilot captain freighter"
+ },
+ "kw_P_bizPilot": {
+  "uk": "пілот бізнес-джет приватна авіація",
+  "ru": "пилот бизнес-джет частная авиация",
+  "en": "business jet corporate pilot"
+ },
+ "kw_P_heliPilot": {
+  "uk": "пілот вертоліт гелікоптер",
+  "ru": "пилот вертолёт геликоптер",
+  "en": "helicopter pilot"
+ },
+ "kw_P_heliMed": {
+  "uk": "пілот вертоліт санавіація швидка",
+  "ru": "пилот вертолёт санавиация скорая",
+  "en": "air ambulance helicopter pilot"
+ },
+ "kw_P_milPilot": {
+  "uk": "льотчик військовий пілот зсу повітряні сили",
+  "ru": "лётчик военный пилот всу воздушные силы",
+  "en": "military pilot air force"
+ },
+ "kw_P_fighterPilot": {
+  "uk": "льотчик винищувач f-16 військовий",
+  "ru": "лётчик истребитель f-16 военный",
+  "en": "fighter pilot f-16 military"
+ },
+ "kw_P_milHeliPilot": {
+  "uk": "льотчик вертоліт мі-8 мі-24 військовий",
+  "ru": "лётчик вертолёт ми-8 ми-24 военный",
+  "en": "military helicopter pilot"
+ },
+ "kw_P_milTransPilot": {
+  "uk": "льотчик транспортна авіація ан-26 військовий",
+  "ru": "лётчик транспортная авиация ан-26 военный",
+  "en": "military transport pilot"
+ },
+ "kw_P_squadCmd": {
+  "uk": "льотчик командир ескадрилья військовий",
+  "ru": "лётчик командир эскадрилья военный",
+  "en": "squadron commander air force"
+ },
+ "kw_P_testPilot": {
+  "uk": "льотчик випробувач пілот",
+  "ru": "лётчик испытатель пилот",
+  "en": "test pilot"
  }
 }
