@@ -472,27 +472,29 @@ if(st.view==='sphere')view('sphere');
 // Questionnaire: three depths; answers are replayed from scratch each step, so "Back" is just dropping the last answer
 {const dlg=document.getElementById('quiz'),body=document.getElementById('qzBody'),PS=[...PRE.s9],P11=[...PRE.s11];
 const SECL=['it','security','law','business','service','transport','engineering','build','agro','science','medicine','education','creative'];
-const LIKE={people:['service','education','business','medicine'],tech:['it','engineering'],hands:['build','transport','engineering','agro'],num:['business','law','science'],art:['creative'],nature:['agro','science','medicine'],order:['security','law']};
-const FIX={simple:['edu','sec','like','yrs','eng','pc','drv','prio'],medium:['edu','sec','like','yrs','eng','pc','drv','prio'],deep:['edu','secK','eng','pc','drv']},CAP={simple:0,medium:30,deep:1e9};
-const SO={'@it':'it',secSec:'security',secArmy:'security',secLaw:'law',secGov:'law',secBiz:'business',secFin:'business','@service':'service','@transport':'transport','@engineering':'engineering','@build':'build',secAgro:'agro',secNature:'agro','@science':'science','@medicine':'medicine','@education':'education',secArt:'creative',secMedia:'creative'},EXC=new Set(['drv0','pc0']);
+const LIKE={people:['service','education','business','medicine'],tech:['it','engineering'],hands:['build','transport','engineering','agro'],num:['business','law','science'],art:['creative'],nature:['agro','science','medicine'],order:['security','law'],move:['transport','security'],sci:['science','engineering','medicine'],teach:['education','medicine','service']};
+const FIX={simple:['edu','sec','like','yrs','eng','pc','drv','mil','prio'],medium:['edu','sec','like','yrs','eng','pc','drv','mil','prio'],deep:['edu','secK','eng','pc','drv','mil']},CAP={simple:0,medium:30,deep:1e9};
+const SO={'@it':'it',secSec:'security',secArmy:'security',secLaw:'law',secGov:'law',secBiz:'business',secFin:'business','@service':'service','@transport':'transport','@engineering':'engineering','@build':'build',secAgro:'agro',secNature:'agro','@science':'science','@medicine':'medicine','@education':'education',secArt:'creative',secMedia:'creative',secAvia:['transport','security'],secSpace:['engineering','science'],secRadio:['engineering','it']},EXC=new Set(['drv0','pc0']);
 const PCS={pcOffice:['winDesk'],pcSetup:['winDesk'],pcHw:['pcHw'],pcNet:['netBasic'],pcLinux:['linux'],pcGfx:['graphic'],pcVideo:['vedit'],pcWeb:['webBasics'],pcProg:['prog'],pcDb:['sql']};
-const Q={edu:{t:'one',o:['edu0','edu9','edu11','eduCol','eduUni']},sec:{t:'many',o:Object.keys(SO)},secK:{t:'many',o:Object.keys(SO)},like:{t:'many',o:Object.keys(LIKE).map(k=>'like'+k[0].toUpperCase()+k.slice(1))},yrs:{t:'one',o:['yrs1','yrs3','yrs6','yrsAny']},eng:{t:'one',o:['eng0','engA','engB','engC']},pc:{t:'many',o:['pc0','pcBasic',...Object.keys(PCS)]},drv:{t:'many',o:['drv0','drvB','drvCE','drvD']},prio:{t:'one',o:['prioPay','prioFast','prioMix']}};
+const Q={edu:{t:'one',o:['edu0','edu9','eduPtu','edu11','eduCol','eduUni','eduMag']},mil:{t:'one',o:['mil0','milConscript','milContract']},sec:{t:'many',o:Object.keys(SO)},secK:{t:'many',o:Object.keys(SO)},like:{t:'many',o:Object.keys(LIKE).map(k=>'like'+k[0].toUpperCase()+k.slice(1))},yrs:{t:'one',o:['yrs1','yrs3','yrs6','yrsAny']},eng:{t:'one',o:['eng0','engA','engB','engC']},pc:{t:'many',o:['pc0','pcBasic',...Object.keys(PCS)]},drv:{t:'many',o:['drv0','drvB','drvCE','drvD']},prio:{t:'one',o:['prioPay','prioFast','prioMix']}};
 let mode=null,ans=[],sel=new Set(),CL=null,res=null,CUR=null;
 const clos=()=>CL??=Object.fromEntries(N.filter(n=>n.prof).map(p=>{const s=new Set(),go=x=>{if(s.has(x)||!M[x])return;s.add(x);const m=M[x];[...(m.prof?[...m.base,...(m.any||[])]:m.req)].forEach(go)};[...p.base,...(p.any||[])].forEach(go);return[p.id,s]}));
 const add=(g,id)=>{if(!M[id]||g.has(id))return;g.add(id);(M[id].prof?M[id].base:M[id].req).forEach(x=>add(g,x))};
 function replay(){const s={got:new Set(),asked:new Set(),secs:new Set(),likes:new Set(),yrs:'yrsAny',prio:'prioMix',n:0,skillQ:0},fx=FIX[mode];
- ans.forEach((a,i)=>{const k=i<fx.length?fx[i]:null;s.n++;if(k==='edu'){if(a==='edu9')PS.forEach(x=>add(s.got,x));else if(a!=='edu0')P11.forEach(x=>add(s.got,x))}
-  else if(k==='sec'||k==='secK')a.forEach(x=>SO[x]&&s.secs.add(SO[x]));else if(k==='like')a.forEach(x=>s.likes.add(x.slice(4).toLowerCase()));else if(k==='yrs')s.yrs=a;else if(k==='prio')s.prio=a;
+ ans.forEach((a,i)=>{const k=i<fx.length?fx[i]:null;s.n++;if(k==='edu'){if(a==='edu9'||a==='eduPtu')PS.forEach(x=>add(s.got,x));else if(a!=='edu0')P11.forEach(x=>add(s.got,x))}
+  else if(k==='sec'||k==='secK')a.forEach(x=>[SO[x]].flat().forEach(y=>y&&s.secs.add(y)));else if(k==='mil'){if(a!=='mil0')add(s.got,'milTrain');if(a==='milContract')add(s.got,'firstaid')}else if(k==='like')a.forEach(x=>s.likes.add(x.slice(4).toLowerCase()));else if(k==='yrs')s.yrs=a;else if(k==='prio')s.prio=a;
   else if(k==='eng'){if(a==='eng0')['eng','engB','lang2','icao4'].forEach(x=>s.got.delete(x));else if(a==='engA')s.got.delete('engB');else add(s.got,'engB')}
   else if(k==='pc'){if(a.includes('pc0'))['pc','inf11','winDesk'].forEach(x=>s.got.delete(x));else a.forEach(x=>(PCS[x]||[]).forEach(y=>add(s.got,y)))}
   else if(k==='drv')a.forEach(x=>x!=='drv0'&&add(s.got,{drvB:'drive',drvCE:'driveCE',drvD:'driveD'}[x]));
-  else{s.asked.add(a.id);s.skillQ++;if(a.v==='yes')add(s.got,a.id)}});return s}
-function weights(s){const cl=clos(),W={},secs=s.secs.size?s.secs:new Set(SECL);for(const p of N)if(p.prof&&secs.has(p.sec))cl[p.id].forEach(x=>W[x]=(W[x]||0)+1);return W}
-function cands(s){if(s.skillQ>=CAP[mode])return[];const W=weights(s),secs=s.secs.size?s.secs:new Set(SECL),out=[];
+  else{s.asked.add(a.id);s.skillQ++;if(a.v==='yes'||a.v==='some')add(s.got,a.id)}});return s}
+function weights(s,all){const cl=clos(),W={},secs=s.secs.size&&!all?s.secs:new Set(SECL);for(const p of N)if(p.prof&&secs.has(p.sec))cl[p.id].forEach(x=>W[x]=(W[x]||0)+1);return W}
+function cands(s,all){if(s.skillQ>=CAP[mode])return[];const W=weights(s,all),secs=s.secs.size&&!all?s.secs:new Set(SECL),out=[];
  for(const n of N){if(s.got.has(n.id)||s.asked.has(n.id))continue;let ok,w=W[n.id]||0;
   if(n.prof){if(mode!=='deep'||!secs.has(n.sec))continue;ok=n.base.every(x=>s.got.has(x))&&(!n.any||n.any.some(x=>s.got.has(x)));w+=1}
   else{if(n.lv<2||!w)continue;ok=n.req.every(x=>s.got.has(x))}
   if(ok&&w)out.push({n,w})}
+ // the medium questionnaire keeps going in other fields when the chosen ones run out
+ if(!out.length&&!all&&mode==='medium'&&s.secs.size)return cands(s,true);
  return out.sort((a,b)=>b.w-a.w||(a.n.prof-b.n.prof)||((a.n.lv??9)-(b.n.lv??9)))}
 function recs(s){const yl={yrs1:1,yrs3:3,yrs6:6,yrsAny:1e9}[s.yrs],sw={};SECL.forEach(k=>sw[k]=(s.secs.has(k)?3:0));s.likes.forEach(l=>LIKE[l].forEach(k=>sw[k]+=1));if(!SECL.some(k=>sw[k]))SECL.forEach(k=>sw[k]=1);
  const pv=id=>payVal(id)||K[id]||1,P=N.filter(n=>n.prof&&!s.got.has(n.id)&&sw[n.sec]>0),mx=Math.max(...P.map(n=>pv(n.id))),[a,b]={prioPay:[4,.15],prioFast:[2,.6],prioMix:[3,.35]}[s.prio];
@@ -505,7 +507,7 @@ function render(){if(!mode){body.innerHTML=`<h2>${esc(T('qz_title'))}</h2><p>${e
  const tot=mode==='deep'?null:fx.length+CAP[mode],prog=tot?T('qz_q',{n:s.n+1,t:tot}):T('qz_qDeep',{n:s.n+1,t:Math.max(1,(cs?.length??0)+fx.length-s.n)}),pct=tot?100*s.n/tot:Math.min(95,100*s.n/(s.n+(cs?.length??20)));
  let h=`<div class="qzTop"><span>${esc(prog)}</span><span class="qzBar"><i style="width:${pct}%"></i></span></div>`;
  if(k){q=Q[k];h+=`<h3>${esc(T('qz_'+k))}</h3><div class="qzOpts ${q.t}">${q.o.map(o=>btn(lab(o),`data-o="${o}" aria-pressed="${sel.has(o)}"`)).join('')}</div><p class="qzHint">${esc(T(q.t==='many'?'qz_many':'qz_one'))}</p>`}
- else{const n=cs[0].n;h+=`<h3>${esc(T(n.prof?'qz_prof':'qz_skill',{name:n.name}))}</h3>${D[n.id]?`<p class="qzHint">${esc(D[n.id])}</p>`:''}<div class="qzOpts one">${['yes','no','unk'].map(v=>btn(T('qz_'+v),`data-o="${v}" aria-pressed="${sel.has(v)}"`)).join('')}</div><p class="qzHint">${esc(T('qz_one'))}</p>`;CUR=n.id}
+ else{const n=cs[0].n;h+=`<h3>${esc(T(n.prof?'qz_prof':'qz_skill',{name:n.name}))}</h3>${D[n.id]?`<p class="qzHint">${esc(D[n.id])}</p>`:''}<div class="qzOpts one">${['yes','some','no','unk'].map(v=>btn(T('qz_'+v),`data-o="${v}" aria-pressed="${sel.has(v)}"`)).join('')}</div><p class="qzHint">${esc(T('qz_one'))}</p>`;CUR=n.id}
  h+=`<div class="qzNav">${btn(T('qz_back'),'data-act="back"'+(ans.length?'':' disabled'))}${btn(T('qz_next'),'data-act="next"'+(sel.size?'':' disabled'),'pri')}${s.n>=fx.length?btn(T('qz_finish'),'data-act="finish"'):''}</div>`;body.innerHTML=h}
 function finish(){const s=replay();res=true;set(()=>{st.got=[...s.got]});render()}
 body.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;

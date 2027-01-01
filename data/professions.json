@@ -509,7 +509,8 @@
     "anyOf": [
       "P_tvJourn",
       "P_anchor",
-      "P_editor"
+      "P_editor",
+      "P_factchecker"
     ],
     "sector": "creative"
   },
@@ -778,7 +779,11 @@
     ],
     "payFactor": 1.6,
     "expYears": 3,
-    "sector": "transport"
+    "sector": "transport",
+    "anyOf": [
+      "P_pplPilot",
+      "P_clubInstr"
+    ]
   },
   {
     "id": "P_cargoPilot",
@@ -3218,7 +3223,11 @@
     ],
     "payFactor": 0.95,
     "expYears": 2,
-    "sector": "engineering"
+    "sector": "engineering",
+    "anyOf": [
+      "P_pcbTech",
+      "P_antennaMaker"
+    ]
   },
   {
     "id": "P_droneTest",
@@ -3977,9 +3986,15 @@
     "requires": [
       "spacePhd"
     ],
-    "payFactor": 1.6,
+    "payFactor": 1.75,
     "expYears": 3,
-    "sector": "science"
+    "sector": "science",
+    "anyOf": [
+      "P_satEng",
+      "P_rocketEng",
+      "P_flightDyn",
+      "P_eoAnalyst"
+    ]
   },
   {
     "id": "P_cosmo",
@@ -4287,7 +4302,8 @@
       "P_radiotech",
       "P_antennaMaker",
       "P_telecom",
-      "P_sdr"
+      "P_sdr",
+      "P_antennaFitter"
     ],
     "sector": "engineering"
   },
@@ -4393,7 +4409,11 @@
     ],
     "payFactor": 1.2,
     "expYears": 3,
-    "sector": "medicine"
+    "sector": "medicine",
+    "anyOf": [
+      "P_optician",
+      "P_lensMaker"
+    ]
   },
   {
     "id": "P_laserOp",
@@ -4449,9 +4469,14 @@
     "requires": [
       "photonicsPhd"
     ],
-    "payFactor": 1.4,
+    "payFactor": 1.65,
     "expYears": 3,
-    "sector": "science"
+    "sector": "science",
+    "anyOf": [
+      "P_opticsEng",
+      "P_opticDesigner",
+      "P_laserTech"
+    ]
   },
   {
     "id": "P_metrolog",
@@ -5114,7 +5139,8 @@
     "sector": "security",
     "anyOf": [
       "P_lowv",
-      "P_lowvService"
+      "P_lowvService",
+      "P_smartHome"
     ]
   },
   {
